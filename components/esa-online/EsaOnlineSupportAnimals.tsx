@@ -9,6 +9,8 @@ const ANIMALS = [
     title: "Emotional Support Dog Letter",
     description:
       "Request a professional consultation to determine whether a dog is suitable for your emotional and mental health needs. When appropriate, a letter may be issued to support your housing accommodation request.",
+    href: "/esa-letter-for-dog/",
+    cta: "Start My Dog ESA Evaluation",
   },
   {
     image: "/esa-online/esa-letter-online-esaletterdiffernt-emotionalsupportcat.webp",
@@ -16,6 +18,8 @@ const ANIMALS = [
     title: "Emotional Support Cat Letter",
     description:
       "Undergo a professional consultation to determine whether a cat may be appropriate for your emotional and mental health needs. When appropriate, documentation may be issued in support of your housing accommodation request.",
+    href: "/pricing/",
+    cta: "Apply ESA Letter Now",
   },
 ];
 
@@ -42,7 +46,7 @@ export function EsaOnlineSupportAnimals() {
               <div className="flex flex-col items-center text-center sm:items-start sm:text-left justify-center gap-4 p-5 sm:p-6 xl:p-8">
                 <h3 className="heading-h3 font-heading font-bold text-primary max-w-[300px]">{a.title}</h3>
                 <p className="body text-body-text">{a.description}</p>
-                <CtaButton href="/pricing/">Apply ESA Letter Now</CtaButton>
+                <CtaButton href={a.href}>{a.cta}</CtaButton>
               </div>
             </div>
           ))}
