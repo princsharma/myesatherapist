@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import wpImageMap from "./data/wpImageMap.json";
+import { getVideoTestimonialBySlug } from "./data/videoTestimonials";
 
 const ALIASES: Record<string, string> = {
   "/home": "/",
@@ -218,8 +219,9 @@ export function proxy(request: NextRequest) {
   const post = /^\/blog\/(esa-guide|esa-training|qualifying-conditions)\/([a-z0-9-]+)\/.+$/.exec(key);
   if (post) return redirectTo(request, `/blog/${post[1]}/${post[2]}/`);
 
-  // Old client video pages → testimonials hub
-  if (/^\/video-testimonials\/[a-z0-9-]+$/.test(key)) return redirectTo(request, "/video-testimonials/");
+  // Old client video URLs that are not a real story → testimonials hub
+  const videoStory = /^\/video-testimonials\/([a-z0-9-]+)$/.exec(key);
+  if (videoStory && !getVideoTestimonialBySlug(videoStory[1])) return redirectTo(request, "/video-testimonials/");
 
   // Contributor page not built yet: temporary redirect so it can go live later.
   if (key === "/author/kiera-conrad") {
