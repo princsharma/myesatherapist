@@ -1,4 +1,5 @@
 import { ExitIntentPopup } from "@/components/common/ExitIntentPopup";
+import { LiveChat } from "@/components/common/LiveChat";
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import Script from "next/script";
@@ -156,6 +157,9 @@ export default function RootLayout({
   if (typeof window === 'undefined') return;
   window.Tawk_API = window.Tawk_API || {};
   window.Tawk_LoadStart = new Date();
+  window.Tawk_API.onLoad = function () {
+    if (window.Tawk_API.hideWidget) window.Tawk_API.hideWidget();
+  };
   var origError = console.error;
   var origWarn = console.warn;
   if (!origError || origError.__tawkFiltered) return;
@@ -204,10 +208,25 @@ function loadGtm(){
   j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
   f.parentNode.insertBefore(j,f);
 }
+function loadLiveChat(openAfter){
+  if (w.__esaLiveChat) return;
+  w.__esaLiveChat = true;
+  var lc=d.createElement(s);
+  lc.async=true;
+  lc.src='https://ongoweightloss.com/widget/livechat.js';
+  lc.setAttribute('data-org','esa');
+  lc.setAttribute('data-brand','My ESA Therapist');
+  lc.setAttribute('data-launcher','hidden');
+  lc.setAttribute('data-open-selector','.met-live-chat');
+  if (openAfter) lc.onload=function(){ if (w.OngocareLiveChat) w.OngocareLiveChat.open(); };
+  (d.body||d.head).appendChild(lc);
+}
 var events=['pointerdown','mousemove','keydown','touchstart','scroll'];
-function onInteract(){
+function onInteract(event){
   events.forEach(function(e){w.removeEventListener(e,onInteract);});
+  var fromChat=event&&event.target&&event.target.closest&&event.target.closest('.met-live-chat');
   loadGtm();
+  loadLiveChat(!!fromChat);
 }
 events.forEach(function(e){w.addEventListener(e,onInteract,{passive:true,once:true});});
 })(window,document,'script','dataLayer','GTM-MRLDDQG');`,
@@ -246,6 +265,7 @@ events.forEach(function(e){w.addEventListener(e,onInteract,{passive:true,once:tr
         <StateSelectModal />
         <EsaEligibilityModal />
         <ExitIntentPopup />
+        <LiveChat />
       </body>
     </html>
   );
