@@ -20,7 +20,7 @@ export function LiveChat() {
       <div
         className={`met-live-chat fixed right-3 bottom-[max(0.75rem,env(safe-area-inset-bottom))] z-[95] print:hidden${greeting ? " is-greeting" : ""}`}
       >
-        <span className="met-chat-bubble">Wondering if you qualify?</span>
+        <span className="met-chat-bubble">Need help? We're here to chat!</span>
         <button type="button" aria-label="Chat with My ESA Therapist" className="met-buddy">
           <svg viewBox="0 0 100 100" className="h-[68px] w-[68px]" aria-hidden="true">
             <g className="met-ear met-ear-left">
