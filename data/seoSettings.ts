@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { VIDEO_TESTIMONIALS } from "./videoTestimonials";
 
 export type SheetRobots = "image" | "full";
 export type SheetOgType = "website" | "article";
@@ -648,6 +649,22 @@ export const SEO_SETTINGS: Record<string, SheetSeo> = {
     "ogType": "article"
   },
 };
+
+for (const story of VIDEO_TESTIMONIALS) {
+  const brand = " | My ESA Therapist";
+  const title = `${story.name}'s ESA Letter Story${brand}`;
+  const description = story.youtubeSummary.replace(/\s+/g, " ").trim();
+  const trimmed =
+    description.length <= 155
+      ? description
+      : `${description.slice(0, 154).replace(/\s+\S*$/, "").trim()}.`;
+  SEO_SETTINGS[`/video-testimonials/${story.slug}/`] = {
+    title: title.length <= 60 ? title : `${story.name}'s ESA Story${brand}`,
+    description: trimmed,
+    robots: "full",
+    ogType: "website",
+  };
+}
 
 export function sheetRobots(kind: SheetRobots): Metadata["robots"] {
   return {

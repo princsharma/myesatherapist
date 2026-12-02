@@ -23,26 +23,28 @@ const FACTORS = [
 export function EsaOnlineEligible() {
   return (
     <section className="w-full bg-white relative overflow-hidden">
-      <div className="hidden lg:block absolute inset-y-0 right-0 w-[min(47.7%,687px)]">
-        <div className="absolute left-[2%] top-[50%] z-20 w-[min(5vw,73px)] h-[min(5vw,73px)] -translate-y-1/2">
+      <div className="hidden lg:block absolute inset-y-0 right-0 w-[min(47.7%,687px)] overflow-hidden [container-type:size]">
+        <div className="absolute bottom-0 left-0 h-[max(100cqh,calc(100cqw*960/687))] w-[max(100cqw,calc(100cqh*687/960))]">
           <Image
             quality={90}
-            src="/about-us/about-us-legimateesasection-hearticon.webp"
-            alt="Heart"
-            width={73}
-          sizes="73px"
-            height={73}
-            className="object-contain filter drop-shadow-[0px_1px_4px_rgba(0,0,0,0.25)]"
+            src="/esa-online/esa-letter-online-whatmaybeeligible.webp"
+            alt="Woman reading her ESA letter with her pets beside her"
+            fill
+            className="object-fill"
+            sizes="(min-width: 1440px) 687px, 48vw"
           />
+          <div className="absolute left-[9.4%] top-[48%] z-20 w-[min(5vw,73px)] h-[min(5vw,73px)] -translate-x-1/2 -translate-y-1/2">
+            <Image
+              quality={90}
+              src="/about-us/about-us-legimateesasection-hearticon.webp"
+              alt="Heart"
+              width={73}
+              sizes="73px"
+              height={73}
+              className="object-contain filter drop-shadow-[0px_1px_4px_rgba(0,0,0,0.25)]"
+            />
+          </div>
         </div>
-        <Image
-            quality={90}
-          src="/esa-online/esa-letter-online-whatmaybeeligible.webp"
-          alt="Woman reading her ESA letter with her pets beside her"
-          fill
-          className="object-cover object-left-bottom"
-          sizes="(min-width: 1440px) 687px, 48vw"
-        />
       </div>
 
       <div className="relative z-10 mx-auto max-w-[1440px] px-4 sm:px-8 lg:pl-[min(5.56vw,80px)] lg:pr-0 pb-14 sm:pb-20 lg:py-[min(4.5vw,65px)]">

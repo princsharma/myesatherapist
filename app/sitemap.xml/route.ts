@@ -2,6 +2,7 @@ import { STATES_DATA } from "@/data/statesData";
 import { BLOG_POSTS } from "@/data/blogsData";
 import { AUTHORS_DATA } from "@/data/authorsData";
 import { DOCTORS_DATA } from "@/data/doctorsData";
+import { VIDEO_TESTIMONIALS } from "@/data/videoTestimonials";
 import { SITE_URL } from "@/lib/site";
 
 export const revalidate = 3600;
@@ -98,6 +99,14 @@ function buildEntries(): SitemapEntry[] {
   }
   for (const doctor of DOCTORS_DATA) {
     entries.push({ path: `/esa-doctors/${doctor.slug}/`, changefreq: "monthly", priority: 0.5 });
+  }
+  for (const story of VIDEO_TESTIMONIALS) {
+    entries.push({
+      path: `/video-testimonials/${story.slug}/`,
+      changefreq: "monthly",
+      priority: 0.5,
+      lastmod: parseDate(story.isoDate),
+    });
   }
 
   const seen = new Set<string>();

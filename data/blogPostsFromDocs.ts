@@ -273,7 +273,7 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
     },
     introParagraphs: [
       "Emotional support animals (ESAs) can make a real difference for people dealing with certain mental health conditions or disabilities. Their companionship may offer comfort, emotional reassurance, and support with everyday challenges. However, simply having a pet doesn't make it an emotional support animal. A person must first be evaluated to determine whether they meet the requirements for an eligible disability and that the animal provides support in managing the disability.",
-      "If you're wondering how to get an [ESA letter for housing](/esa-letter-for-housing/), you may be able to complete the evaluation online through a qualified healthcare professional. Knowing who to contact, what information you may need, and how the process works can help you get started without confusion.",
+      "If you're wondering how to get an ESA letter for housing, you may be able to complete the evaluation online through a qualified healthcare professional. Knowing who to contact, what information you may need, and how the process works can help you get started without confusion.",
     ],
     introImage: {
       src: "/blog-images/how-to-get-an-esa-letter-online/reviewing-esa-housing-letter.webp",
@@ -303,7 +303,7 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
         id: "howdoget",
         title: "How Do I Get an ESA Letter Online?",
         paragraphs: [
-          "[Getting an ESA letter online](/esa-letter-online/) can be convenient for people who prefer remote consultations, have difficulty leaving their home, or do not have access to an in-person provider. Here is how the process generally works.",
+          "Getting an ESA letter online can be convenient for people who prefer remote consultations, have difficulty leaving their home, or do not have access to an in-person provider. Here is how the process generally works.",
         ],
         subsections: [
           {

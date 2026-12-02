@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { serializeLd } from "@/lib/site";
 import { cn } from "@/lib/utils";
+import { getVideoTestimonialBySlug } from "@/data/videoTestimonials";
 
 const CANONICAL_ORIGIN = "https://myesatherapist.com";
 
@@ -71,7 +72,11 @@ function isStateLetter(segment: string) {
   return segment.startsWith("esa-letter-") && !LETTER_PRODUCTS.includes(segment);
 }
 
-function labelFor(segment: string) {
+function labelFor(segment: string, parent?: string) {
+  if (parent === "video-testimonials") {
+    const story = getVideoTestimonialBySlug(segment);
+    if (story) return `${story.name}'s ESA Story`;
+  }
   if (isStateLetter(segment)) {
     return titleCase(segment.slice("esa-letter-".length));
   }
@@ -104,7 +109,8 @@ export function SiteBreadcrumbs({
   } else {
     segments.forEach((segment, index) => {
       const path = `/${segments.slice(0, index + 1).join("/")}/`;
-      crumbs.push({ name: labelFor(segment), path, short: SHORT[segment] });
+      const parent = index > 0 ? segments[index - 1] : undefined;
+      crumbs.push({ name: labelFor(segment, parent), path, short: SHORT[segment] });
     });
   }
 

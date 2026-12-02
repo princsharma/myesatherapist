@@ -1,3 +1,5 @@
+import { VIDEO_TESTIMONIALS, type VideoTestimonial } from "../videoTestimonials";
+
 export const videoTestimonialsSchemas = [
   {
     "@context": "https://schema.org",
@@ -104,3 +106,59 @@ export const videoTestimonialsSchemas = [
 ];
 
 export const videoTestimonialsSchema = videoTestimonialsSchemas;
+
+const collection = videoTestimonialsSchemas[0] as {
+  mainEntity: { itemListElement: { name: string; item?: string }[] };
+};
+for (const item of collection.mainEntity.itemListElement) {
+  const story = VIDEO_TESTIMONIALS.find((entry) => item.name.startsWith(`${entry.name} `) || item.name.startsWith(`${entry.name}—`));
+  if (story) item.item = `https://myesatherapist.com/video-testimonials/${story.slug}/`;
+}
+
+export function videoTestimonialPageSchema(story: VideoTestimonial) {
+  const pageUrl = `https://myesatherapist.com/video-testimonials/${story.slug}/`;
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": pageUrl,
+        url: pageUrl,
+        name: `${story.name}'s ESA Letter Story`,
+        description: story.youtubeSummary,
+        isPartOf: { "@id": "https://myesatherapist.com/#website" },
+        about: { "@id": "https://myesatherapist.com/#organization" },
+        breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
+        mainEntity: { "@id": `${pageUrl}#video` },
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${pageUrl}#breadcrumb`,
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: "https://myesatherapist.com/" },
+          { "@type": "ListItem", position: 2, name: "Video Testimonials", item: "https://myesatherapist.com/video-testimonials/" },
+          { "@type": "ListItem", position: 3, name: `${story.name}'s ESA Story`, item: pageUrl },
+        ],
+      },
+      {
+        "@type": "VideoObject",
+        "@id": `${pageUrl}#video`,
+        name: story.youtubeTitle,
+        description: story.youtubeSummary,
+        thumbnailUrl: story.thumbnail,
+        uploadDate: `${story.isoDate}T00:00:00-05:00`,
+        embedUrl: `https://www.youtube.com/embed/${story.videoId}`,
+        contentUrl: `https://www.youtube.com/watch?v=${story.videoId}`,
+        url: pageUrl,
+        publisher: { "@id": "https://myesatherapist.com/#organization" },
+        review: {
+          "@type": "Review",
+          reviewBody: story.quote,
+          author: { "@type": "Person", name: story.name },
+          reviewRating: { "@type": "Rating", ratingValue: String(story.rating), bestRating: "5" },
+          publisher: { "@id": "https://myesatherapist.com/#organization" },
+        },
+      },
+    ],
+  };
+}
