@@ -5,14 +5,25 @@ import path from "path";
 // production environment on launch day to lift it (no code change needed).
 const allowIndexing = process.env.ALLOW_INDEXING === "true";
 
+// Present on every response, including images and static files. These clear the
+// Screaming Frog security warnings without changing how the pages render.
+const securityHeaders = [
+  { key: "X-Content-Type-Options", value: "nosniff" },
+  { key: "X-Frame-Options", value: "SAMEORIGIN" },
+  { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+];
+
 const nextConfig: NextConfig = {
   trailingSlash: true,
   async headers() {
     const noindex = [{ key: "X-Robots-Tag", value: "noindex, nofollow" }];
     // Before launch everything is noindex. After launch only the real domain is
     // indexable; staging and *.vercel.app hosts stay noindex.
-    if (!allowIndexing) return [{ source: "/:path*", headers: noindex }];
+    if (!allowIndexing) {
+      return [{ source: "/:path*", headers: [...securityHeaders, ...noindex] }];
+    }
     return [
+      { source: "/:path*", headers: securityHeaders },
       {
         source: "/:path*",
         missing: [{ type: "host", value: "myesatherapist.com" }],
