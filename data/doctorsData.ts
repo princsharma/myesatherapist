@@ -392,7 +392,7 @@ export const DOCTORS_DATA: DoctorProfile[] = [
       eyebrow: "Ready to Take the Next Step?",
       title: "Explore Your ESA Evaluation With Dr. Patel",
       description:
-        "Take the next step with a personalized telehealth consultation. Dr. Patel\nwill review your concerns, health history, and individual circumstances as\npart of the evaluation process.",
+        "Take the next step with a personalized telehealth consultation. Dr.\u00A0Patel will review your concerns, health history, and individual circumstances as part of the evaluation process.",
       buttonText: "Begin Your Evaluation",
       buttonHref: "/pricing/",
     },
