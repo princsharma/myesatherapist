@@ -840,11 +840,18 @@ h5, h6 { font-size: 20px !important; line-height: 28px !important; }
   0%, 92%, 100% { transform: scaleY(1); }
   95% { transform: scaleY(0.1); }
 }
+.met-live-chat {
+  display: flex;
+  align-items: center;
+}
 .met-chat-bubble {
   position: absolute;
   right: calc(100% + 8px);
-  bottom: 12px;
-  max-width: min(210px, calc(100vw - 108px));
+  top: 58%;
+  display: flex;
+  align-items: center;
+  width: max-content;
+  max-width: min(280px, calc(100vw - 92px));
   border-radius: 16px;
   border: 1px solid #EAE5DC;
   background: #fff;
@@ -852,14 +859,14 @@ h5, h6 { font-size: 20px !important; line-height: 28px !important; }
   font-family: inherit;
   font-size: 13px;
   font-weight: 700;
-  line-height: 1.3;
+  line-height: 1;
   color: #1A3D4F;
   text-align: left;
   white-space: nowrap;
   box-shadow: 0 8px 18px rgba(26, 61, 79, 0.12);
   opacity: 0;
   visibility: hidden;
-  transform: translateX(6px);
+  transform: translate(6px, -50%);
   pointer-events: none;
   transition: opacity 0.25s ease, transform 0.3s ease, visibility 0.25s;
 }
@@ -868,16 +875,17 @@ h5, h6 { font-size: 20px !important; line-height: 28px !important; }
 .met-live-chat:focus-within .met-chat-bubble {
   opacity: 1;
   visibility: visible;
-  transform: none;
+  transform: translateY(-50%);
   pointer-events: auto;
 }
 .met-chat-bubble::after {
   content: "";
   position: absolute;
   right: -6px;
-  bottom: 12px;
+  top: 50%;
   width: 11px;
   height: 11px;
+  margin-top: -5.5px;
   background: #fff;
   border-right: 1px solid #EAE5DC;
   border-bottom: 1px solid #EAE5DC;
@@ -885,5 +893,5 @@ h5, h6 { font-size: 20px !important; line-height: 28px !important; }
 }
 @media (prefers-reduced-motion: reduce) {
   .met-ear, .met-buddy-eyes { animation: none; }
-  .met-chat-bubble { transition: none; transform: none; }
+  .met-chat-bubble { transition: none; transform: translateY(-50%); }
 }

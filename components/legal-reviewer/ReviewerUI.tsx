@@ -348,7 +348,7 @@ export function SidebarDivider() {
 export function SidebarSection({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <div className="flex flex-col gap-4">
-      <h3 className="heading-h3 text-background/40">{title}</h3>
+      <h2 className="heading-h2 text-background/40">{title}</h2>
       {children}
     </div>
   );

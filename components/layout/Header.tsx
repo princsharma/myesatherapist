@@ -333,18 +333,13 @@ export function Header() {
               </CtaButton>
             ) : (
               <>
-                <button
-                  type="button"
-                  onClick={() => openEsaEligibilityChecker()}
-                  className="group/chk hidden items-center gap-2 text-base font-semibold text-[#1D6E72] xl:inline-flex"
+                <CtaButton
+                  href="https://survey.myesatherapist.com/esa/login/"
+                  showIcon={false}
+                  className="hidden h-[52px] w-auto px-6 text-[16px] xl:inline-flex"
                 >
-                  <span className="grid size-9 place-items-center rounded-full bg-background transition-colors group-hover/chk:bg-accent group-hover/chk:text-[#1A3D4F]">
-                    <ClipboardCheck aria-hidden className="size-[18px]" />
-                  </span>
-                  <span className="underline decoration-transparent decoration-2 underline-offset-4 transition-colors group-hover/chk:decoration-gold-600">
-                    Am I eligible?
-                  </span>
-                </button>
+                  Login
+                </CtaButton>
                 <CtaButton href="#pricing" forceStateModal className="h-[52px] w-auto text-[16px]">
                   Start Your ESA Evaluation
                 </CtaButton>
