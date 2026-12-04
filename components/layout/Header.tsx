@@ -338,7 +338,7 @@ export function Header() {
                   showIcon={false}
                   className="hidden h-[52px] w-auto px-6 text-[16px] xl:inline-flex"
                 >
-                  Login
+                  Patient Portal
                 </CtaButton>
                 <CtaButton href="#pricing" forceStateModal className="h-[52px] w-auto text-[16px]">
                   Start Your ESA Evaluation

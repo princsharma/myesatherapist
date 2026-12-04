@@ -9,6 +9,8 @@ export async function GET() {
     "Disallow: /api/",
     "Disallow: /admin/",
     "Disallow: /private/",
+    "Disallow: /*?_rsc=",
+    "Disallow: /*&_rsc=",
     "",
     `Sitemap: ${SITE_URL}/sitemap.xml`,
     "",
