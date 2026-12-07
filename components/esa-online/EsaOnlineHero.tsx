@@ -22,9 +22,13 @@ export function EsaOnlineHero({
   showStats = false,
   refundText = "Not approved after your ESA evaluation? You get a full refund!",
   desktopHeight = 723,
+  desktopImageClassName = "object-cover object-center",
+  contentClassName = "max-w-[640px]",
+  descriptionClassName = "max-w-[320px] sm:max-w-[626px]",
+  layout = "overlay",
 }: {
   title?: string;
-  description?: string;
+  description?: React.ReactNode;
   buttonText?: string;
   image?: string;
   imageAlt?: string;
@@ -34,9 +38,85 @@ export function EsaOnlineHero({
   showStats?: boolean;
   refundText?: string;
   desktopHeight?: number;
+  desktopImageClassName?: string;
+  contentClassName?: string;
+  descriptionClassName?: string;
+  layout?: "overlay" | "split";
 } = {}) {
   const stacked = Boolean(imageMobile && imageTablet);
   const height = showStats ? 820 : desktopHeight;
+  const split = layout === "split";
+
+  const copy = (
+    <div className={`flex w-full flex-col gap-5 ${contentClassName} ${showStats ? "items-center sm:items-start" : "mx-auto items-center lg:mx-0 lg:items-start"}`}>
+      {showStats && (
+        <HeroStatPills stats={STATS} className="hidden sm:grid" />
+      )}
+      <h1 className="heading-h1 text-primary max-w-[320px] sm:max-w-[620px]">{title}</h1>
+      <p className={`body-large text-body-text ${descriptionClassName}`}>{description}</p>
+      <CtaButton href={buttonHref} variant={showStats ? "accent" : undefined} className="w-auto min-w-[240px]">
+        {buttonText}
+      </CtaButton>
+      {showStats && <p className="body-small text-body-text max-w-[280px] sm:max-w-none">{refundText}</p>}
+      {showStats && <HeroStatPills stats={STATS} className="sm:hidden" />}
+      {(showStats || !stacked) && <ReviewBadges />}
+    </div>
+  );
+
+  if (split) {
+    return (
+      <section className="w-full bg-background">
+        <div className="mx-auto grid w-full max-w-[1440px] lg:min-h-[632px] lg:grid-cols-[minmax(320px,760px)_minmax(0,1fr)] lg:items-center">
+          <div className="flex flex-col items-center px-5 py-10 text-center sm:px-8 lg:items-start lg:py-16 lg:pl-[82px] lg:pr-10 lg:text-left">
+            {copy}
+          </div>
+          <div className="relative min-h-[280px] min-w-0 overflow-hidden sm:min-h-[420px] lg:min-h-[632px] lg:self-stretch">
+            {stacked ? (
+              <>
+                <BreakpointImage
+                  media="(max-width: 639px)"
+                  quality={90}
+                  src={imageMobile!}
+                  alt=""
+                  fill
+                  className="object-cover object-top sm:hidden"
+                  sizes="100vw"
+                />
+                <BreakpointImage
+                  media="(min-width: 640px) and (max-width: 1023px)"
+                  quality={90}
+                  src={imageTablet!}
+                  alt=""
+                  fill
+                  className="hidden object-cover object-center sm:block lg:hidden"
+                  sizes="100vw"
+                />
+                <BreakpointImage
+                  media="(min-width: 1024px)"
+                  quality={90}
+                  src={image}
+                  alt={imageAlt}
+                  fill
+                  className={`hidden lg:block ${desktopImageClassName}`}
+                  sizes="(min-width: 1024px) 60vw, 1px"
+                />
+              </>
+            ) : (
+              <BreakpointImage
+                media="(min-width: 0px)"
+                quality={90}
+                src={image}
+                alt={imageAlt}
+                fill
+                className={desktopImageClassName}
+                sizes="(min-width: 1024px) 60vw, 100vw"
+              />
+            )}
+          </div>
+        </div>
+      </section>
+    );
+  }
 
   return (
     <section className="relative w-full overflow-hidden bg-background">
@@ -67,7 +147,7 @@ export function EsaOnlineHero({
               src={image}
               alt={imageAlt}
               fill
-              className="hidden object-cover object-center lg:block"
+              className={`hidden lg:block ${desktopImageClassName}`}
               sizes="(min-width: 1024px) 100vw, 1px"
             />
           </>
@@ -100,19 +180,7 @@ export function EsaOnlineHero({
           } as React.CSSProperties
         }
       >
-        <div className={`flex w-full max-w-[640px] flex-col gap-5 ${showStats ? "items-center sm:items-start" : "mx-auto items-center lg:mx-0 lg:items-start"}`}>
-          {showStats && (
-            <HeroStatPills stats={STATS} className="hidden sm:grid" />
-          )}
-          <h1 className="heading-h1 text-primary max-w-[320px] sm:max-w-[620px]">{title}</h1>
-          <p className="body-large text-body-text max-w-[320px] sm:max-w-[626px]">{description}</p>
-          <CtaButton href={buttonHref} variant={showStats ? "accent" : undefined} className="w-auto min-w-[240px]">
-            {buttonText}
-          </CtaButton>
-          {showStats && <p className="body-small text-body-text max-w-[280px] sm:max-w-none">{refundText}</p>}
-          {showStats && <HeroStatPills stats={STATS} className="sm:hidden" />}
-          {(showStats || !stacked) && <ReviewBadges />}
-        </div>
+        {copy}
       </div>
     </section>
   );

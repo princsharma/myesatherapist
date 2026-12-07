@@ -156,6 +156,15 @@ function MobileSheet({ open, close, isPsd }: { open: boolean; close: () => void;
             <ClipboardCheck aria-hidden className="size-[18px]" /> Check My Eligibility, Free
           </button>
         )}
+        {!isPsd && (
+          <a
+            href="https://survey.myesatherapist.com/esa/login/"
+            onClick={close}
+            className="cta3d cta3d--outline flex h-[50px] w-full items-center justify-center text-base"
+          >
+            Patient Portal
+          </a>
+        )}
         <CtaButton
           href="#pricing"
           centerLabel
@@ -189,8 +198,7 @@ export function Header() {
 
   const isPsd = pathname === "/psd-letter/";
   const isDoctors = pathname === "/esa-doctors/";
-  const isLegalReviewer =
-    pathname?.includes("legal-reviewer") || pathname?.includes("reviewer") || pathname?.includes("contributors");
+  const isLegalReviewer = pathname?.includes("legal-reviewer") || pathname?.includes("/reviewer");
 
   const close = useCallback(() => {
     setMenu(null);
@@ -336,7 +344,7 @@ export function Header() {
                 <CtaButton
                   href="https://survey.myesatherapist.com/esa/login/"
                   showIcon={false}
-                  className="hidden h-[52px] w-auto px-6 text-[16px] xl:inline-flex"
+                  className="h-[52px] w-auto px-5 text-[16px] xl:px-6"
                 >
                   Patient Portal
                 </CtaButton>
