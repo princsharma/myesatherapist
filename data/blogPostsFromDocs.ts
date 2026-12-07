@@ -780,7 +780,7 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
     faqs: [
       {
         q: "At What Age Should You Start Socializing an ESA?",
-        a: "It is usually easier to start socializing an animal when it is young, as long as it is ready for safe interactions. But that doesn't mean older pets cannot learn. They can also get used to new people and surroundings with time and patience. Just make sure the process suits your pet's age, health, and comfort level. Sometimes an older or adopted animal may have had previous bad experiences with certain people or objects. Recognizing when your animal is having a stress reaction can help you take steps to minimize their distress.",
+        a: "It is usually easier to start socializing an animal when it is young, as long as it is ready for safe interactions. But that doesn't mean older pets cannot learn. They can also get used to new people and surroundings with time and patience. Just make sure the process suits your pet's age, health, and comfort level.",
       },
       {
         q: "How Long Does It Take to Socialize an ESA?",
@@ -867,7 +867,7 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
         title: "Can a Landlord Call Your Therapist to Verify an ESA Letter?",
         paragraphs: [
           "A landlord may contact the therapist named on an ESA letter to confirm they issued it and that their credentials are valid, but that does not mean the therapist can share private details about the tenant.",
-          "Under [HIPAA](/hipaa-compliance/), covered healthcare providers generally cannot share a patient's medical information without their permission, unless a legal exception applies. So, a therapist may refuse to discuss the letter or even confirm the treatment relationship without the tenant's consent.",
+          "Under HIPAA, covered healthcare providers generally cannot share a patient's medical information without their permission, unless a legal exception applies. So, a therapist may refuse to discuss the letter or even confirm the treatment relationship without the tenant's consent.",
           "A landlord also cannot use this as a reason to ask about the tenant's diagnosis, treatment, or medical history. If verification is needed, the tenant can ask their therapist for limited written or verbal permission to confirm the legitimacy of the document.",
         ],
         calloutBox: {
@@ -879,7 +879,7 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
         title: "What Can a Landlord Legally Verify on an ESA Letter?",
         paragraphs: [
           "When a tenant requests an ESA accommodation, a landlord can check whether the supporting letter is genuine and provides enough information to explain the need for the animal. Understanding [how to verify an ESA letter](/blog/esa-guide/how-to-verify-an-esa-letter/) can also help tenants confirm that their documentation contains the necessary details before submitting it to a landlord.",
-          "Under the [Fair Housing Act (FHA)](/blog/esa-guide/hud-guidance-for-emotional-support-animals/), landlords can ask for reliable disability-related information when the disability or need for an assistance animal is not obvious.",
+          "Under the Fair Housing Act (FHA), landlords can ask for reliable disability-related information when the disability or need for an assistance animal is not obvious.",
           "They may check:",
         ],
         listItems: [
@@ -945,7 +945,7 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
           {
             title: "Get Legal Advice If Needed",
             paragraphs: [
-              "If your landlord demands full medical records or [denies a qualifying accommodation](/blog/esa-guide/can-landlords-deny-emotional-support-animals/) without a valid reason, contact a fair housing organization, disability rights organization, or housing attorney.",
+              "If your landlord demands full medical records or denies a qualifying accommodation without a valid reason, contact a fair housing organization, disability rights organization, or housing attorney.",
             ],
           },
         ],
@@ -960,7 +960,7 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
       paragraphs: [
         "Having an emotional support animal means dealing with both housing rules and personal privacy. A landlord can check your ESA letter and the healthcare professional's credentials, but that doesn't mean they can access your private medical information.",
         "If your landlord wants to contact your therapist, ask what they need to confirm. You can work with your therapist to provide the required details without sharing your diagnosis, treatment history, or other personal health information.",
-        "Knowing how the [Fair Housing Act](/blog/esa-guide/hud-guidance-for-emotional-support-animals/) and [HIPAA](/hipaa-compliance/) protect you can help you handle these requests with more confidence and keep your medical information private.",
+        "Knowing how the Fair Housing Act and HIPAA protect you can help you handle these requests with more confidence and keep your medical information private.",
       ],
     },
     faqs: [
@@ -974,11 +974,11 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
       },
       {
         q: "Can a Landlord Charge a Pet Deposit While Checking an ESA Letter?",
-        a: "Generally, no. A qualifying assistance animal is not treated as an ordinary pet under the FHA. Housing providers generally cannot charge [pet deposits, pet fees, or additional pet rent](/blog/esa-guide/esa-pet-rent-and-deposits/) for an assistance animal, including while evaluating a reasonable accommodation request.",
+        a: "Generally, no. A qualifying assistance animal is not treated as an ordinary pet under the FHA. Housing providers generally cannot charge pet deposits, pet fees, or additional pet rent for an assistance animal, including while evaluating a reasonable accommodation request.",
       },
       {
         q: "Does an ESA Letter Expire After 12 Months?",
-        a: "There is no universal federal FHA rule requiring every ESA letter to be renewed annually. However, a housing provider may request [updated information](/esa-letter-renewal/) in certain circumstances when reasonably necessary to evaluate an accommodation request. State and local requirements may also differ.",
+        a: "There is no universal federal FHA rule requiring every ESA letter to be renewed annually. However, a housing provider may request updated information in certain circumstances when reasonably necessary to evaluate an accommodation request. State and local requirements may also differ.",
       },
       {
         q: "Can a Landlord Ask for a Copy of My ESA Letter Again?",
@@ -1072,7 +1072,7 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
             listItems: [
               "They must hold a valid and active professional license.",
               "They must be licensed to provide services where the client is located and have valid training and expertise to provide ESA evaluations.",
-              "They must conduct a clinical evaluation to assess the need for an ESA wherein they meet in-person or over a [HIPAA-compliant](/hipaa-compliance/) audio-video communication software.",
+              "They must conduct a clinical evaluation to assess the need for an ESA wherein they meet in-person or over a HIPAA-compliant audio-video communication software.",
               "They must include their professional license details in the documentation, including the state they are licensed in as well as their license number.",
             ],
             afterListParagraphs: [
@@ -1123,7 +1123,7 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
             listItems: [
               "Be qualified to assess and diagnose disabilities.",
               "Complete a disability assessment pursuant to an emotional support animal accommodation.",
-              "Conduct at least two sessions with the individual, either in person or remotely via [HIPAA-compliant](/hipaa-compliance/) audio-video software.",
+              "Conduct at least two sessions with the individual, either in person or remotely via HIPAA-compliant audio-video software.",
               "Complete a clinical evaluation at least 30 days before issuing the ESA documentation.",
               "Hold an active license and include their license number and professional license type in the documentation, including their state of licensure and license number.",
             ],
@@ -1192,7 +1192,7 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
       },
       {
         q: "Does an ESA letter automatically qualify someone for housing protection?",
-        a: "No. An ESA letter does not automatically guarantee approval of a housing accommodation. The individual must have a qualifying disability-related need, and the request is subject to applicable fair housing requirements. The [Fair Housing Act](/blog/esa-guide/hud-guidance-for-emotional-support-animals/) provides the federal framework for reasonable accommodation requests involving assistance animals.",
+        a: "No. An ESA letter does not automatically guarantee approval of a housing accommodation. The individual must have a qualifying disability-related need, and the request is subject to applicable fair housing requirements. The Fair Housing Act provides the federal framework for reasonable accommodation requests involving assistance animals.",
       },
     ],
     faqSectionTitle: "Frequently Asked Questions",
@@ -1260,9 +1260,9 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
         id: "legitimate",
         title: "What is a Legitimate ESA Letter?",
         paragraphs: [
-          "An ESA letter is provided by a state-licensed healthcare professional, such as a therapist, psychologist, social worker, or physician. It confirms that you have a mental or emotional health condition and that an emotional support animal helps with your disability symptoms. Under the [Fair Housing Act (FHA)](/blog/esa-guide/hud-guidance-for-emotional-support-animals/), landlords can ask for reliable documentation showing the need for an assistance animal. An ESA letter issued by a state-licensed professional is commonly used for this purpose.",
+          "An ESA letter is provided by a state-licensed healthcare professional, such as a therapist, psychologist, social worker, or physician. It confirms that you have a mental or emotional health condition and that an emotional support animal helps with your disability symptoms. Under the Fair Housing Act (FHA), landlords can ask for reliable documentation showing the need for an assistance animal. An ESA letter issued by a state-licensed professional is commonly used for this purpose.",
           "What matters most is [who can write an ESA letter](/blog/esa-guide/who-can-write-an-esa-letter/). The professional must be actively licensed and should have evaluated your disability and living situation before making a recommendation.",
-          "In some U.S. states, like [California](/esa-letter-california/), for example, a minimum [30-day therapeutic relationship](/blog/esa-guide/30-day-esa-letter-rule/) is mandatory between the provider and the individual requesting an ESA. So, if an ESA letter comes from someone who hasn't properly assessed you or met the state-specific requirements, it may not be legitimate. If you are applying for an ESA letter for the first time, then examining a legitimate [ESA letter sample](/blog/esa-guide/esa-letter-sample/) could possibly be of help.",
+          "In some U.S. states, like California, for example, a minimum 30-day therapeutic relationship is mandatory between the provider and the individual requesting an ESA. So, if an ESA letter comes from someone who hasn't properly assessed you or met the state-specific requirements, it may not be legitimate. If you are applying for an ESA letter for the first time, then examining a legitimate [ESA letter sample](/blog/esa-guide/esa-letter-sample/) could possibly be of help.",
         ],
       },
       {
@@ -1282,7 +1282,7 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
           {
             title: "No Live Assessment With a Licensed Professional",
             paragraphs: [
-              "Some websites ask you to complete a short quiz, then offer an ESA letter. But filling out a form isn't the same as speaking with a state-licensed professional. A legitimate evaluation involves a licensed professional reviewing your situation, usually through an in-person or [HIPAA-compliant](/hipaa-compliance/) audio-video consultation.",
+              "Some websites ask you to complete a short quiz, then offer an ESA letter. But filling out a form isn't the same as speaking with a state-licensed professional. A legitimate evaluation involves a licensed professional reviewing your situation, usually through an in-person or HIPAA-compliant audio-video consultation.",
               "If nobody takes the time to understand your needs, question whether the service is genuine or not. Do more research on the providers who work for the service, and read reviews from other individuals who have used the service.",
             ],
           },
@@ -1296,7 +1296,7 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
           {
             title: 'Selling ESA "Certificates" or "Registrations"',
             paragraphs: [
-              "Some websites make it sound like you need to register your pet or buy an ESA certificate to make it an emotional support animal. That's not how it works. There is [no official national ESA registry](/blog/esa-guide/is-esa-registration-legit/) or certificate card recognized under U.S. law.",
+              "Some websites make it sound like you need to register your pet or buy an ESA certificate to make it an emotional support animal. That's not how it works. There is no official national ESA registry or certificate card recognized under U.S. law.",
               "Paying for an [ESA registration](/blog/esa-guide/is-esa-registration-legit/), certificate, vest, or badge does not give your animal any special housing rights, protections, or exemptions. These websites often use the idea of official registration to make people spend money on things they don't actually need. Again, there is no state, federal, or national registry for ESAs.",
             ],
           },
@@ -1310,7 +1310,7 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
           {
             title: "The Provider Isn't Licensed in Your State",
             paragraphs: [
-              "A provider's license is an important part of [verifying an ESA letter](/blog/esa-guide/how-to-verify-an-esa-letter/). The professional evaluating you should generally be licensed to practice in the state where you live. Some states also have a [30-day ESA letter rule](/blog/esa-guide/30-day-esa-letter-rule/), which requires a provider to establish a therapeutic relationship with the client for at least 30 days before issuing an ESA letter.",
+              "A provider's license is an important part of verifying an ESA letter. The professional evaluating you should generally be licensed to practice in the state where you live. Some states also have a [30-day ESA letter rule](/blog/esa-guide/30-day-esa-letter-rule/), which requires a provider to establish a therapeutic relationship with the client for at least 30 days before issuing an ESA letter.",
               "You can check the provider's license through your state's licensing board website before using the letter, as well as through the [National Provider Identifier (NPI) registry](https://npiregistry.cms.hhs.gov/). This is a registry of all licensed healthcare providers in the United States that is free to use.",
             ],
           },
@@ -1331,7 +1331,7 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
           {
             title: "Claims That the Letter Works Everywhere",
             paragraphs: [
-              "Be careful with websites that claim an ESA letter will get your animal access to every place, including airlines, restaurants, and other public spaces. That's not how ESA laws work. Under the [ADA](/blog/esa-guide/esa-vs-service-animal/), emotional support animals are not considered service animals and do not have the same public access rights as service animals. Legitimate ESA letters only support requests for housing accommodation.",
+              "Be careful with websites that claim an ESA letter will get your animal access to every place, including airlines, restaurants, and other public spaces. That's not how ESA laws work. Under the ADA, emotional support animals are not considered service animals and do not have the same public access rights as service animals. Legitimate ESA letters only support requests for housing accommodation.",
               "Airlines are also no longer required to treat ESAs as service animals. Any website promising access everywhere is giving you the wrong impression; ESAs have no public access rights.",
             ],
           },
@@ -1357,7 +1357,7 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
           "**It Makes Things Harder for Others:** Fake letters can make landlords more suspicious of ESA requests overall, including those from people who genuinely need an assistance animal.",
         ],
         afterListParagraphs: [
-          "There are also state-specific rules about how ESA letters can be issued. For example, [Louisiana](/esa-letter-louisiana/) has requirements (a [30-day therapeutic relationship](/blog/esa-guide/30-day-esa-letter-rule/) with at least 2 sessions) around the professional relationship between the provider and the client before an ESA letter can be issued. So, it's worth checking your [state's laws](/esa-laws/) before getting a letter online.",
+          "There are also state-specific rules about how ESA letters can be issued. For example, Louisiana has requirements (a 30-day therapeutic relationship with at least 2 sessions) around the professional relationship between the provider and the client before an ESA letter can be issued. So, it's worth checking your state's laws before getting a letter online.",
         ],
       },
       {
@@ -1400,7 +1400,7 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
       },
       {
         q: "Can my landlord check if my ESA letter is fake?",
-        a: "Yes. [Landlords can verify](/blog/esa-guide/can-landlord-contact-therapist-verify-esa-letter/) the provider's license, and a fake letter can get your request denied. In some states, misrepresenting a pet as an assistance animal can also lead to legal penalties and fees.",
+        a: "Yes. Landlords can verify the provider's license, and a fake letter can get your request denied. In some states, misrepresenting a pet as an assistance animal can also lead to legal penalties and fees.",
       },
     ],
     faqSectionTitle: "Frequently Asked Questions",

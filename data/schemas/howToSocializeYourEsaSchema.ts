@@ -114,7 +114,7 @@ export const howToSocializeYourEsaSchema = {
           "name": "At What Age Should You Start Socializing an ESA?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It is usually easier to start socializing an animal when it is young, as long as it is ready for safe interactions. But that doesn't mean older pets cannot learn. They can also get used to new people and surroundings with time and patience. Just make sure the process suits your pet's age, health, and comfort level. Sometimes an older or adopted animal may have had previous bad experiences with certain people or objects. Recognizing when your animal is having a stress reaction can help you take steps to minimize their distress.",
+            "text": "It is usually easier to start socializing an animal when it is young, as long as it is ready for safe interactions. But that doesn't mean older pets cannot learn. They can also get used to new people and surroundings with time and patience. Just make sure the process suits your pet's age, health, and comfort level.",
           },
         },
         {

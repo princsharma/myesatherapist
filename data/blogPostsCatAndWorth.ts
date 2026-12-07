@@ -56,7 +56,7 @@ export function catAndWorthPosts({
       },
       introParagraphs: [
         "Cats can be lovely companions for people who need emotional support. Having a cat around can bring comfort on difficult days. But sharing your home with an emotional support animal (ESA) also means taking care of its daily needs. This includes providing a safe and comfortable space, maintaining a daily routine, and teaching a few [basic training commands](/blog/esa-training/8-basic-obedience-commands-every-esa-should-know/) and hygiene habits.",
-        "Emotional support cat training is not about teaching a cat special tasks or making it behave like a [service animal](/blog/esa-guide/esa-vs-service-animal/), which can perform specific tasks to support someone with a disability. It is about helping your cat feel comfortable at home and develop good everyday habits to alleviate stress for both the animal and the owner. This includes using the litter box, scratching in appropriate places, and getting used to being handled gently by humans.",
+        "Emotional support cat training is not about teaching a cat special tasks or making it behave like a service animal, which can perform specific tasks to support someone with a disability. It is about helping your cat feel comfortable at home and develop good everyday habits to alleviate stress for both the animal and the owner. This includes using the litter box, scratching in appropriate places, and getting used to being handled gently by humans.",
         "Whether you have recently brought an ESA cat home or you want to work on your cat's typical habits, small steps can make a difference. With time, patience, and a little consistency, your cat can learn to feel more at ease in your home.",
       ],
       introImage: {
@@ -152,7 +152,7 @@ export function catAndWorthPosts({
             {
               title: "Protect Your Apartment Furniture",
               paragraphs: [
-                "If you're renting, a few extra precautions can help prevent damage. Use removable furniture covers or scratching guards to protect sofas, carpets, and door frames. Also, understanding [ESA pet rent and deposits](/blog/esa-guide/esa-pet-rent-and-deposits/) is important. Under the [Fair Housing Act (FHA)](/blog/esa-guide/hud-guidance-for-emotional-support-animals/), landlords generally cannot charge pet rent, pet fees, or pet deposits for an approved emotional support animal (ESA) as a reasonable accommodation. However, tenants may still be responsible for damage caused by their animal.",
+                "If you're renting, a few extra precautions can help prevent damage. Use removable furniture covers or scratching guards to protect sofas, carpets, and door frames. Also, understanding [ESA pet rent and deposits](/blog/esa-guide/esa-pet-rent-and-deposits/) is important. Under the Fair Housing Act (FHA), landlords generally cannot charge pet rent, pet fees, or pet deposits for an approved emotional support animal (ESA) as a reasonable accommodation. However, tenants may still be responsible for damage caused by their animal.",
                 "Regular nail trimming can also reduce accidental scratches. If you're unsure how to do it, ask a veterinarian or groomer for help. Some cats tolerate having their nails cut at home by their owners, and others do better having it done by a vet or groomer. When in doubt, get advice from your vet.",
               ],
             },
@@ -207,7 +207,7 @@ export function catAndWorthPosts({
         paragraphs: [
           "Training an emotional support cat comes down to consistency, building trust between you and the animal, and teaching a few good everyday habits. Keeping the litter box clean, providing scratching posts, and getting your cat comfortable with gentle handling can make life easier for both of you.",
           "Remember that every cat is different. Some pick up new habits quickly, while others need more time. Be patient, use treats and praise to encourage good behavior, and let your cat adjust at its own pace. A little consistency and care can go a long way in helping your ESA cat feel safe and settled at home. It is normal for a newly adopted or purchased animal to need time to adjust to its new environment.",
-          "Disclaimer: This is general educational information and not a substitute for veterinary or behavior advice.",
+          "**Disclaimer:** This is general educational information and not a substitute for veterinary or behavior advice.",
         ],
       },
       faqs: [
@@ -229,7 +229,7 @@ export function catAndWorthPosts({
         },
         {
           q: "Can a Landlord Reject a Cat ESA Rental Because It Is Not Fully Trained?",
-          a: "Not automatically. Under the [Fair Housing Act (FHA)](/blog/esa-guide/hud-guidance-for-emotional-support-animals/), a qualifying ESA is not treated like an ordinary pet. However, a [landlord may deny an accommodation](/blog/esa-guide/can-landlords-deny-emotional-support-animals/) in certain situations, such as when there is a genuine safety risk or a history of substantial property damage. A cat does not have to be perfectly trained to qualify as an ESA. However, the animal must be reasonably safe for other people, animals, and property.",
+          a: "Not automatically. Under the Fair Housing Act (FHA), a qualifying ESA is not treated like an ordinary pet. However, a landlord may deny an accommodation in certain situations, such as when there is a genuine safety risk or a history of substantial property damage. A cat does not have to be perfectly trained to qualify as an ESA. However, the animal must be reasonably safe for other people, animals, and property.",
         },
       ],
       faqSectionTitle: "Frequently Asked Questions",
@@ -274,9 +274,9 @@ export function catAndWorthPosts({
           "No. You may be able to reuse your existing ESA letter when moving, as long as it still accurately supports your disability-related needs. However, you should submit a new accommodation request to your new landlord, who may review the documentation under applicable federal, state, and local laws. Pet fee protections can vary depending on those laws. Certain states may require a reassessment or an updated letter depending on the amount of time that has passed since the initial assessment.",
       },
       introParagraphs: [
-        "Imagine a situation. There are two renters, Gloria and Essie, looking for a rental apartment in [New York](/esa-letter-new-york/). Both have their pets with them. They broke a deal at $1,500 rent per month. Everything seems fine until the lease comes in. Here is where things get interesting. Is an ESA letter worth it when one renter has to pay extra pet deposits while the other doesn't?",
+        "Imagine a situation. There are two renters, Gloria and Essie, looking for a rental apartment in New York. Both have their pets with them. They broke a deal at $1,500 rent per month. Everything seems fine until the lease comes in. Here is where things get interesting. Is an ESA letter worth it when one renter has to pay extra pet deposits while the other doesn't?",
         "Gloria's landlord allows pets, but the lease has additional charges. $300 one-time fee, $250 refundable pet deposit, and $40 monthly pet fee. On the other hand, Essie's landlord charged nothing extra. Same $1500 rent, same type of pet, but no fees, one-time deposits, or monthly rent. The difference? Essie had a mental health condition and a disability-related need for emotional support from her animal. After consulting a licensed mental health professional (LMHP), she learned that she qualified for an ESA, and a valid [ESA letter for housing](/esa-letter-for-housing/) was issued.",
-        "Under the federal housing law, that changes how landlords can treat her animal. ESAs are not considered pets and therefore are not eligible for pet restrictions or pet fees. It is important to clarify whether an ESA letter is worth it financially. Let us look at the [ESA letter cost](/pricing/) vs pet rent to find out what is true!",
+        "Under the federal housing law, that changes how landlords can treat her animal. ESAs are not considered pets and therefore are not eligible for pet restrictions or pet fees. It is important to clarify whether an ESA letter is worth it financially. Let us look at the ESA letter cost vs pet rent to find out what is true!",
       ],
       introImage: {
         src: "/blog-images/is-esa-letter-worth-it/comparing-rent-and-an-esa-letter.webp",
@@ -373,7 +373,7 @@ export function catAndWorthPosts({
           "It may be worth pursuing an ESA evaluation to determine if you have a genuine disability-related need for an ESA. While the evaluation comes with a cost, it saves you from recurring monthly fees and one-time deposits.",
           "As the comparison showed above, even a $40 monthly pet fee adds up to $480 over a year. Add a one-time pet fee and pet screening cost, and the expenses can become even higher. An [online ESA letter](/esa-letter-online/) could cost between $100 and $500, but it is a one-time assessment expense rather than a monthly rental charge.",
           "If you are considering an ESA for housing accommodations, start by understanding your eligibility and speaking with a licensed mental health professional (LMHP). However, remember that a mental health diagnosis alone is not enough. An LMHP has to assess you and your disability symptoms and the animal's role in managing your symptoms and confirm it as being a helpful part of your treatment plan. Also, the letter does not guarantee that every housing accommodation request will be approved.",
-          "Disclaimer: This content is for informative purposes only and is not legal or financial advice. Laws and fees vary by state and landlord",
+          "**Disclaimer:** This content is for informative purposes only and is not legal or financial advice. Laws and fees vary by state and landlord",
         ],
       },
       faqs: [
@@ -395,7 +395,7 @@ export function catAndWorthPosts({
         },
         {
           q: "Is an ESA letter a one-time investment for housing?",
-          a: "The ESA evaluation is usually a one-time expense, depending on your state and local laws. But there is no universal guarantee that one letter will fulfill every housing provider's requirements indefinitely. Usually there is no expiration date for an ESA letter, but landlords may ask for [updated documentation](/esa-letter-renewal/) issued within the last 12 months to ensure the letter accurately reflects an individual's disability needs.",
+          a: "The ESA evaluation is usually a one-time expense, depending on your state and local laws. But there is no universal guarantee that one letter will fulfill every housing provider's requirements indefinitely. Usually there is no expiration date for an ESA letter, but landlords may ask for updated documentation issued within the last 12 months to ensure the letter accurately reflects an individual's disability needs.",
         },
       ],
       faqSectionTitle: "Frequently Asked Questions",

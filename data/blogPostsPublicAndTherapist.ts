@@ -117,7 +117,7 @@ export function publicAndTherapistPosts({
           listItems: [
             "**Stay Calm & Polite:** Don't try to argue with the staff. Anger can lead to unwanted trouble. Instead, try to stay calm and do not lose patience.",
             "**Ask About the Animal Policies:** Politely ask whether the establishment allows pets or ESAs. Ask politely about the policy and respect the answer. Do not imply the animal is a service animal, as this can bring financial and legal consequences.",
-            "**Understand Your Rights:** You may ask whether the business will make an exception for your ESA, but the business owner, manager, or staff can say no, and you should accept that. Remember, having an ESA letter does not create automatic public access rights. Purchasing a [vest, certificate, or registration number](/blog/esa-guide/is-esa-registration-legit/) does not grant you or your ESA additional legal rights.",
+            "**Understand Your Rights:** You may ask whether the business will make an exception for your ESA, but the business owner, manager, or staff can say no, and you should accept that. Remember, having an ESA letter does not create automatic public access rights. Purchasing a vest, certificate, or registration number does not grant you or your ESA additional legal rights.",
             "**Check State & Local Laws:** If you believe that entry refusal violates your rights, it is important to check your applicable state and local laws. Reach out to a local disability rights organization or disability attorney with questions.",
             "**Look for Pet-Friendly Alternatives:** If the establishment does not allow pets, do not get agitated. Instead, look for other pet-friendly establishments that are open to welcoming your ESA.",
           ],
@@ -137,7 +137,7 @@ export function publicAndTherapistPosts({
       faqs: [
         {
           q: "Can I take my ESA to Walmart?",
-          a: "No. Walmart does not generally allow ESAs in its stores. According to Walmart's animal policy, it allows service animals that are recognized under the [Americans with Disabilities Act (ADA)](/blog/esa-guide/esa-vs-service-animal/), but does not allow pets or ESAs. Check Walmart's current policy or ask your local store before you go.",
+          a: "No. Walmart does not generally allow ESAs in its stores. According to Walmart's animal policy, it allows service animals that are recognized under the Americans with Disabilities Act (ADA), but does not allow pets or ESAs. Check Walmart's current policy or ask your local store before you go.",
         },
         {
           q: "Can I be fined for taking my ESA into a place that does not allow pets?",
@@ -145,7 +145,7 @@ export function publicAndTherapistPosts({
         },
         {
           q: "Can a public establishment ask for my ESA letter?",
-          a: "Yes. A public establishment may ask for your ESA letter. However, an ESA letter does not guarantee access to public places. For [trained service animals](/blog/esa-guide/esa-vs-service-animal/), businesses cannot generally require a letter or other documentation as a condition of entry. But for emotional support animals, which are not treated the same as a service animal, it is up to the establishment whether to allow or disallow entry. Remember, it is best to call the business beforehand and ask about their animal policies.",
+          a: "Yes. A public establishment may ask for your ESA letter. However, an ESA letter does not guarantee access to public places. For trained service animals, businesses cannot generally require a letter or other documentation as a condition of entry. But for emotional support animals, which are not treated the same as a service animal, it is up to the establishment whether to allow or disallow entry. Remember, it is best to call the business beforehand and ask about their animal policies.",
         },
         {
           q: "Can I file a complaint if a business does not allow my ESA on its premises?",
@@ -226,7 +226,7 @@ export function publicAndTherapistPosts({
             "However, having a disability diagnosis, mental health symptoms, or simply consulting a therapist does not make somebody eligible for an ESA. The therapist must conduct an appropriate ESA assessment and determine whether an ESA is appropriate or not for that person's specific situation.",
           ],
           calloutBox: {
-            text: "Note: There is [no official ESA registry](/blog/esa-guide/is-esa-registration-legit/) or certificate in the United States. An ESA letter supports a housing request under the [Fair Housing Act (FHA)](/blog/esa-guide/hud-guidance-for-emotional-support-animals/) but does not guarantee approval for the accommodation request.",
+            text: "Note: There is no official ESA registry or certificate in the United States. An ESA letter supports a housing request under the Fair Housing Act (FHA) but does not guarantee approval for the accommodation request.",
           },
         },
         {
@@ -289,7 +289,7 @@ export function publicAndTherapistPosts({
               title: "If Your Therapist Determines You Qualify for an ESA",
               paragraphs: [
                 "If your therapist determines that you have a disability-related need for an emotional support animal, and your current pet fulfills that need, they may issue an ESA letter. You can look at an [ESA letter sample](/blog/esa-guide/esa-letter-sample/) to see what the documentation looks like and what details it may include.",
-                "Individuals can then use the letter to support a reasonable accommodation request for their ESAs, subject to [Fair Housing Act](/blog/esa-guide/hud-guidance-for-emotional-support-animals/) requirements. However, remember that housing providers can evaluate each request and an ESA letter does not guarantee approval for the request.",
+                "Individuals can then use the letter to support a reasonable accommodation request for their ESAs, subject to Fair Housing Act requirements. However, remember that housing providers can evaluate each request and an ESA letter does not guarantee approval for the request.",
               ],
             },
             {
@@ -301,7 +301,7 @@ export function publicAndTherapistPosts({
             },
           ],
           afterSubsectionsParagraphs: [
-            "Content Disclaimer: An ESA can provide comfort as a part of daily life. It does not treat, replace, or cancel out professional treatment, medication, or other professional mental health support. This content is for general information purposes. It is not legal or medical advice.",
+            "**Content Disclaimer:** An ESA can provide comfort as a part of daily life. It does not treat, replace, or cancel out professional treatment, medication, or other professional mental health support. This content is for general information purposes. It is not legal or medical advice.",
           ],
         },
       ],
@@ -312,11 +312,11 @@ export function publicAndTherapistPosts({
         },
         {
           q: "Will my therapist need to contact my landlord before issuing an ESA letter?",
-          a: "No. Your therapist does not need to contact your landlord before issuing your ESA letter. You are responsible for submitting the letter to your landlord when requesting reasonable accommodation. Your therapist should reach out to you first if your [landlord contacts them](/blog/esa-guide/can-landlord-contact-therapist-verify-esa-letter/) for further information.",
+          a: "No. Your therapist does not need to contact your landlord before issuing your ESA letter. You are responsible for submitting the letter to your landlord when requesting reasonable accommodation. Your therapist should reach out to you first if your landlord contacts them for further information.",
         },
         {
           q: "Does an ESA letter expire if I continue seeing the same therapist?",
-          a: "Not necessarily. There is no federal expiration date for ESA letters, but landlords may ask for current documentation issued within the [past 12 months](/esa-letter-renewal/) and some state rules apply. Check your state's rules and ask your housing provider.",
+          a: "Not necessarily. There is no federal expiration date for ESA letters, but landlords may ask for current documentation issued within the past 12 months and some state rules apply. Check your state's rules and ask your housing provider.",
         },
         {
           q: "Can I get an ESA letter for more than one emotional support animal?",
