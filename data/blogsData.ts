@@ -52,6 +52,7 @@ export interface BlogSubsection {
 export interface BlogComparisonRow {
   mayDeny: string;
   cannotDeny: string;
+  third?: string;
 }
 
 export interface BlogSampleLetter {
@@ -119,6 +120,7 @@ export interface BlogSection {
   comparisonTable?: {
     col1Header: string;
     col2Header: string;
+    col3Header?: string;
     rows: BlogComparisonRow[];
     keyTakeaway?: string;
   };
@@ -164,6 +166,7 @@ export interface BlogArticle {
   metaDescription?: string;
   ogDescription?: string;
   ogTitle?: string;
+  ogImageAlt?: string;
   shortDescription: string;
   category: string;
   author: {

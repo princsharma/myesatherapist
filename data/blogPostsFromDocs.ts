@@ -1,6 +1,12 @@
 import type { BlogArticle } from "./blogsData";
 import { areOnlineEsaLettersLegitSchema } from "./schemas/areOnlineEsaLettersLegitSchema";
+import { canLandlordContactTherapistSchema } from "./schemas/canLandlordContactTherapistSchema";
 import { howToGetAnEsaLetterOnlineSchema } from "./schemas/howToGetAnEsaLetterOnlineSchema";
+import { esaLetterScamsSchema } from "./schemas/esaLetterScamsSchema";
+import { howToSocializeYourEsaSchema } from "./schemas/howToSocializeYourEsaSchema";
+import { catAndWorthPosts } from "./blogPostsCatAndWorth";
+import { publicAndTherapistPosts } from "./blogPostsPublicAndTherapist";
+import { thirtyDayEsaRuleSchema } from "./schemas/thirtyDayEsaRuleSchema";
 import { trainEsaAroundGuestsSchema } from "./schemas/trainEsaAroundGuestsSchema";
 
 const EVALUATION_HREF = "https://myesatherapist.videovisitmd.com/f/vshop-signIN?straitTo=schedule";
@@ -8,7 +14,7 @@ const EVALUATION_HREF = "https://myesatherapist.videovisitmd.com/f/vshop-signIN?
 const allyson = {
   name: "Allyson Valley",
   title: "Mental Health Writer & Research Contributor",
-  credentials: "Licensed Professional Counselor (LPC-MHSP)",
+  credentials: "Ph.D., LPC",
   image: "/blogs/blogs-trustbar-author.webp",
   bio: "I’m a Licensed Professional Counselor (LPC-MHSP), Ph.D. in Counselor Education & Supervision, with over six years of experience leading and delivering care across crisis services, behavioral health programs, and healthcare systems.",
   role: "Written by",
@@ -37,6 +43,7 @@ const bottomCta = {
 };
 
 const published = "November 27, 2026";
+const publishedDec = "December 7, 2026";
 
 export const DOC_BLOG_POSTS: BlogArticle[] = [
   {
@@ -632,4 +639,775 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
     faqSectionId: "faqs",
     bottomCta,
   },
+  {
+    id: "how-to-socialize-your-esa",
+    slug: "how-to-socialize-your-esa",
+    categorySlug: "esa-training",
+    url: "/blog/esa-training/how-to-socialize-your-esa/",
+    canonicalUrl: "https://myesatherapist.com/blog/esa-training/how-to-socialize-your-esa/",
+    schema: howToSocializeYourEsaSchema,
+    title: "How to Socialize Your ESA: Dogs, Cats, and Small Animals",
+    cardTitle: "How to Socialize Your ESA: Dogs, Cats, and Small Animals",
+    metaTitle: "How to Socialize Your ESA: Dogs, Cats & Small Animals | My ESA Therapist",
+    metaDescription:
+      "Learn how to socialize your ESA dog, cat, or small animal: go at their pace, reward calm behavior, spot stress signs, and know when to get help.",
+    ogTitle: "How to Socialize Your ESA: Tips for Dogs, Cats, and Small Animals",
+    ogDescription:
+      "Help your ESA feel safe around new people, places, and animals, without forcing interactions. Practical tips for every type of ESA.",
+    ogImageAlt: "Woman sitting on the floor with a dog, a cat and a rabbit relaxing around her",
+    shortDescription:
+      "Socializing your ESA helps it feel safe and comfortable around new people, animals, sounds, and surroundings. Whether you have a dog, cat, rabbit, or another small animal, the socializing approach should suit its personality and comfort level. Learn practical ways to socialize your ESA, manage fear or anxiety, and help it adjust to everyday situations without forcing interactions.",
+    keyHighlights: [
+      "Socializing an ESA means helping it feel safe around people, sounds, and places, not forcing it to interact with everyone.",
+      "For a dog, start with short walks, let it meet people slowly, and practice basic commands with praise and treats.",
+      "Cats and small animals need time, a quiet place to hide, and the chance to approach people when they are ready.",
+      "Trembling, hiding, panting, or trying to get away are signs to stop and give the animal space.",
+      "Socializing an ESA does not give it the same public access rights as a trained service animal.",
+    ],
+    category: "ESA Training",
+    author: allyson,
+    reviewedBy: { ...maxPhillips, date: publishedDec },
+    publishDate: publishedDec,
+    lastUpdated: publishedDec,
+    cardImage: "/blog-images/how-to-socialize-your-esa/woman-on-floor-with-dog-cat-and-rabbit.webp",
+    ...heroes,
+    questionCallout: {
+      question: "How often should I socialize my ESA?",
+      answer:
+        "Try to socialize your ESA daily through short, positive interactions. Gradually introduce them to new people, sounds, and surroundings without forcing interactions. Watch for signs of distress, such as pulling away, hissing, or raised fur. Respecting your animal's comfort level helps prevent stress and unwanted reactions.",
+    },
+    introParagraphs: [
+      "Having an [emotional support animal (ESA)](/blog/esa-guide/emotional-support-animal/) can bring emotional comfort and companionship to everyday life. It could be a dog that stays by your side when things get difficult, a cat that curls up next to you at the end of a long day, or a small pet whose company makes you feel less alone. Every animal has its own way of offering companionship.",
+      "But having an ESA also means looking after its physical and emotional needs. Your pet should feel at ease around other people, appropriately adjust to different surroundings, and behave comfortably in everyday situations. This is why consistent socialization practice matters.",
+      "Learning how to socialize an ESA is not about making your pet interact with everyone it meets; it is about helping your animal feel safe and comfortable in different situations. The process may look different for each pet, too. Socializing a dog, cat, rabbit, or other small animal requires an approach that suits its nature and personality.",
+    ],
+    introImage: {
+      src: "/blog-images/how-to-socialize-your-esa/woman-on-floor-with-dog-cat-and-rabbit.webp",
+      alt: "Woman sitting on the floor with a dog, a cat and a rabbit relaxing around her",
+      width: 1600,
+      height: 900,
+      fullWidth: true,
+    },
+    tocItems: [
+      { id: "whatitmeans", label: "What Does It Mean to Socialize an ESA?" },
+      { id: "socializedog", label: "How to Socialize an ESA Dog?" },
+      { id: "socializecat", label: "How to Socialize an ESA Cat?" },
+      { id: "smallanimals", label: "How to Socialize Small Animals Like Rabbits and Guinea Pigs?" },
+      { id: "calminpublic", label: "How Can You Keep Your ESA Calm in Public?" },
+      { id: "afraid", label: "What If Your ESA Is Afraid of People or Other Animals?" },
+      { id: "finalthoughts", label: "Final Thoughts" },
+      { id: "faqs", label: "Frequently Asked Questions" },
+    ],
+    sections: [
+      {
+        id: "whatitmeans",
+        title: "What Does It Mean to Socialize an ESA?",
+        paragraphs: [
+          "ESA socialization means getting your animal used to different people, sounds, places, and everyday situations. Over time, this can help your pet feel less nervous in unfamiliar surroundings and become more comfortable with daily interactions with other people or animals.",
+          "For example, a dog may need to get used to apartment noises, visitors, or walks around the neighborhood. A cat might take time to feel comfortable around new people or changes at home. Smaller animals may need gentle handling and a quiet space to feel safe.",
+          "The idea is not to make your ESA friendly with everyone it meets; some animals are naturally shy and prefer staying close to their owners. That is completely fine. What matters is that your pet feels safe and can handle everyday situations without unnecessary stress. Being able to interact safely with other animals, people, and property is crucial.",
+        ],
+      },
+      {
+        id: "socializedog",
+        title: "How to Socialize an ESA Dog?",
+        paragraphs: [
+          "Dogs regularly come across new people, animals, and surroundings, particularly when out on walks or going potty. Start with short walks in familiar places and gradually introduce new experiences.",
+        ],
+        listItems: [
+          "**Meet New People Slowly:** Let your dog approach visitors when comfortable. Do not force interactions. It may take more time and practice to become accustomed to people who move suddenly or talk loudly, such as children.",
+          "**Practice Basic Commands:** Teach these [8 basic obedience commands](/blog/esa-training/8-basic-obedience-commands-every-esa-should-know/) like sit, stay, and come to encourage good behavior. Consistent practice every day with positive reinforcement such as praise and treats will go a long way in teaching safe behavior.",
+          "**Reward Calm Behavior:** Use treats and praise when your dog stays relaxed around unfamiliar people or sounds. Positive reinforcement such as this is the most effective way to change behavior.",
+        ],
+        afterListParagraphs: [
+          "Apartment living can expose dogs to unfamiliar noises, neighbors, elevators, and visitors. Help your dog get used to these experiences gradually. Start with quieter shared spaces, maintain regular walks, and reward them for staying calm when they hear noises outside your door. You may practice exposing your dog to certain noises, such as the sound of knocking, the doorbell, etc. in order to help train them to stay calm even when the noise occurs.",
+          "Check our guide on [how to prepare your ESA for rental housing](/blog/esa-training/prepare-esa-for-rental-housing/).",
+        ],
+      },
+      {
+        id: "socializecat",
+        title: "How to Socialize an ESA Cat?",
+        paragraphs: [
+          "Cats usually take their time getting comfortable around new people and unfamiliar surroundings. Rather than pushing them to interact, let them adjust at their own pace.",
+          "Here are a few ways to help your cat feel more comfortable:",
+        ],
+        listItems: [
+          "Let your cat approach visitors when it feels ready. Don't force it to be around strangers. It may take multiple visits for a cat to become familiar with someone who doesn't live in the home. Check our guide to [train your ESA to behave around guests](/blog/esa-training/train-esa-around-guests-and-strangers/).",
+          "Introduce new sounds slowly so your cat has time to get used to them. This may include medical devices, alarms, etc.",
+          "Offer treats and play with toys to help create positive experiences, particularly if they seem energetic and playful.",
+          "Keep a quiet hiding spot where your cat can retreat whenever it feels overwhelmed. The cat should have access to this spot anytime they need it.",
+        ],
+        afterListParagraphs: [
+          "Some cats may take weeks or even longer to warm up to new people. Be patient and respect their boundaries. The more comfortable they feel, the easier it becomes for them to adjust to new situations.",
+        ],
+      },
+      {
+        id: "smallanimals",
+        title: "How to Socialize Small Animals Like Rabbits and Guinea Pigs?",
+        paragraphs: [
+          "Rabbits and guinea pigs can get scared easily, especially around loud noises, sudden movements, or unfamiliar people. They need a little extra patience and a calm environment to feel safe.",
+          "Start by spending time near their enclosure so they can get used to your presence. You can also offer suitable treats to help them associate you with positive experiences. Avoid picking them up suddenly, and let them come closer when they feel comfortable. It can be helpful to do activities you normally do, such as reading a book, scrolling on your phone, or watching television.",
+          "Always give them a quiet place to hide when they feel scared or need some time alone. With gentle handling and regular interaction, they can gradually become more comfortable around you. Providing supervised exposure with small children and other pets can also help build familiarity and a sense of safety for all involved.",
+        ],
+      },
+      {
+        id: "calminpublic",
+        title: "How Can You Keep Your ESA Calm in Public?",
+        paragraphs: [
+          "Some ESAs feel uneasy in crowded or noisy places. If you take your pet outside, start with quieter surroundings. Once it gets comfortable, you can slowly introduce it to busier places. It may be helpful to simply start by stepping outside with your pet and letting them familiarize themselves with the outside world close to home.",
+          "Pay attention to how your animal reacts. Trembling, hiding, excessive panting, hair standing on end, or trying to get away can be signs that it feels stressed. Give your pet some space and don't continue the outing if it seems overwhelmed. It's okay to go home or go back inside at any time.",
+          "One thing to remember is that ESAs do not automatically have public access rights under the Americans with Disabilities Act (ADA). Socializing your animal does not give it the same legal access rights as a trained service animal. In other words, public places such as restaurants and stores may not allow you to enter with your ESA.",
+        ],
+      },
+      {
+        id: "afraid",
+        title: "What If Your ESA Is Afraid of People or Other Animals?",
+        paragraphs: [
+          "Not every animal feels comfortable around strangers or other pets. Your ESA might bark, hide, growl, or try to move away when it feels threatened. Avoid scolding or forcing it to interact, as this can make the situation more stressful and potentially cause harm.",
+          "Try to understand what is making your pet uncomfortable. It could be loud noises, unfamiliar animals, or being approached too quickly. Animals can be particularly sensitive to scent, sound, and lighting. Once you know the trigger, introduce similar situations slowly and give your pet time to adjust.",
+          "If the fear or unwanted behavior continues, talk to a veterinarian or a qualified animal behavior professional. They can help you understand your pet's behavior and find a suitable way to manage it. When in doubt, consult with an expert.",
+        ],
+      },
+    ],
+    finalThoughts: {
+      id: "finalthoughts",
+      title: "Final Thoughts",
+      paragraphs: [
+        "Socializing an ESA takes time, patience, and regular effort. Every animal is different, so what works for a dog may not work for a cat or a small pet. Give your animal enough time to get used to new situations without rushing the process. Practice recognizing the signs of distress in your animal so you can remove them from stressful situations when possible and help keep everyone safe.",
+        "You don't have to make your ESA friendly with everyone. The important thing is to help your pet feel safe and comfortable in its surroundings while respecting its natural behavior and boundaries.",
+      ],
+    },
+    faqs: [
+      {
+        q: "At What Age Should You Start Socializing an ESA?",
+        a: "It is usually easier to start socializing an animal when it is young, as long as it is ready for safe interactions. But that doesn't mean older pets cannot learn. They can also get used to new people and surroundings with time and patience. Just make sure the process suits your pet's age, health, and comfort level. Sometimes an older or adopted animal may have had previous bad experiences with certain people or objects. Recognizing when your animal is having a stress reaction can help you take steps to minimize their distress.",
+      },
+      {
+        q: "How Long Does It Take to Socialize an ESA?",
+        a: "Every animal is different, so there is no set time for socialization. Some pets get comfortable with new situations within a few days, while others take weeks or even months. Give your ESA time to adjust and keep positively introducing new experiences. Remember to positively reinforce behavior you want to see more of with treats and praise.",
+      },
+      {
+        q: "Can Two ESAs Be Socialized to Live Together?",
+        a: "Yes, two ESAs can learn to live under the same roof. However, don't rush their first meeting. Let them get familiar with each other slowly and make sure both have separate food and water bowls, resting spots, and enough personal space. A veterinarian or animal behavior expert can give specific advice on socializing two animals, particularly if they have not been around other animals before.",
+      },
+      {
+        q: "Should You Take Your ESA to Dog Parks or Pet-Friendly Events?",
+        a: "That depends on how comfortable your pet feels around other animals and people. Dog parks and crowded pet-friendly events can be stressful for some animals. If your ESA gets nervous in busy places, there is no need to take it there. Start with quieter surroundings and see how it responds.",
+      },
+      {
+        q: "Does an ESA Need Professional Behavior Training?",
+        a: "No. Federal law does not require ESAs to have professional behavior training or a special training certificate. However, basic obedience training can be helpful for dogs. If your pet shows signs of fear, aggression, or other difficult behaviors, a veterinarian or animal behavior professional can help.",
+      },
+    ],
+    faqSectionTitle: "Frequently Asked Questions",
+    faqSectionSubtitle: "",
+    faqSectionId: "faqs",
+    bottomCta,
+  },
+  {
+    id: "can-landlord-contact-therapist-verify-esa-letter",
+    slug: "can-landlord-contact-therapist-verify-esa-letter",
+    categorySlug: "esa-guide",
+    url: "/blog/esa-guide/can-landlord-contact-therapist-verify-esa-letter/",
+    canonicalUrl: "https://myesatherapist.com/blog/esa-guide/can-landlord-contact-therapist-verify-esa-letter/",
+    schema: canLandlordContactTherapistSchema,
+    title: "Can a Landlord Contact Your Therapist to Verify an ESA Letter?",
+    cardTitle: "Can a Landlord Contact Your Therapist to Verify an ESA Letter?",
+    metaTitle: "ESA Letter Verification: Can a Landlord Call Your Therapist? | My ESA Therapist",
+    metaDescription:
+      "Can a landlord call your therapist about your ESA letter? Learn what they can verify, what HIPAA protects, and how to handle verification requests.",
+    ogTitle: "Can Your Landlord Call Your Therapist About Your ESA Letter?",
+    ogDescription:
+      "A landlord can verify your ESA letter, but not your diagnosis or records. See what's allowed, what HIPAA protects, and how to respond.",
+    ogImageAlt: "",
+    shortDescription:
+      "A landlord can contact the healthcare professional named on an ESA letter to verify its authenticity and the provider's credentials. However, this does not give them access to your private medical information, including your diagnosis and treatment history. Learn what landlords can legally verify, how HIPAA protects your privacy, and how to handle ESA verification requests without disclosing unnecessary personal details.",
+    keyHighlights: [
+      "A landlord can contact the professional named on an ESA letter to confirm they issued it and that their credentials are valid.",
+      "That contact does not give the landlord your diagnosis, treatment history, or medical records.",
+      "Under HIPAA, a therapist generally cannot share medical information without your permission.",
+      "A landlord may check the provider's credentials, the letter's authenticity, the professional relationship, the need for the ESA, and the type of animal.",
+      "You can answer a reasonable verification request and still keep your personal health information private.",
+    ],
+    category: "ESA Guide",
+    author: allyson,
+    reviewedBy: { ...maxPhillips, date: publishedDec },
+    publishDate: publishedDec,
+    lastUpdated: publishedDec,
+    cardImage: "/blog-images/can-landlord-contact-therapist-verify-esa-letter/tenant-on-phone-with-esa-letter.webp",
+    ...heroes,
+    questionCallout: {
+      question: "Can a landlord verify an ESA letter without my consent?",
+      answer:
+        "Yes. A landlord may check an ESA letter's authenticity and verify the healthcare professional's publicly available license information without your consent. However, they cannot access your diagnosis, medical records, or treatment history without proper written authorization. Your therapist must follow applicable confidentiality rules per the Health Insurance Portability and Accountability Act (HIPAA) when responding to verification requests.",
+    },
+    introParagraphs: [
+      "Getting an emotional support animal (ESA) letter can help tenants obtain housing accommodation. But when a landlord wants to check the legitimacy of an [ESA letter for housing](/esa-letter-for-housing/), it can raise a few concerns. Can they call your therapist? Can they ask about your diagnosis, mental health history, or request medical records?",
+      "People usually have this question in mind: Can my landlord call my therapist to verify a letter? Yes, a landlord can try to contact the healthcare professional to check the document. However, that does not mean the therapist can share your private medical information. There is a very limited amount of information the therapist can release to the landlord without further written authorization from you, the client.",
+      "Landlords can ask for supporting documentation when the disability or need for an ESA is not obvious, but they cannot use this process to dig into a tenant's medical history. Knowing what they can and cannot ask for can help tenants protect their privacy during the accommodation process.",
+    ],
+    introImage: {
+      src: "/blog-images/can-landlord-contact-therapist-verify-esa-letter/tenant-on-phone-with-esa-letter.webp",
+      alt: "",
+      width: 1600,
+      height: 900,
+      fullWidth: true,
+    },
+    tocItems: [
+      { id: "canlandlordcall", label: "Can a Landlord Call Your Therapist to Verify an ESA Letter?" },
+      { id: "whatcanverify", label: "What Can a Landlord Legally Verify on an ESA Letter?" },
+      { id: "limits", label: "What Are the Limits on Landlord ESA Verification?" },
+      { id: "whattodo", label: "What Should You Do If Your Landlord Wants to Contact Your Therapist?" },
+      { id: "finalthoughts", label: "In Conclusion" },
+      { id: "faqs", label: "Frequently Asked Questions" },
+    ],
+    sections: [
+      {
+        id: "canlandlordcall",
+        title: "Can a Landlord Call Your Therapist to Verify an ESA Letter?",
+        paragraphs: [
+          "A landlord may contact the therapist named on an ESA letter to confirm they issued it and that their credentials are valid, but that does not mean the therapist can share private details about the tenant.",
+          "Under [HIPAA](/hipaa-compliance/), covered healthcare providers generally cannot share a patient's medical information without their permission, unless a legal exception applies. So, a therapist may refuse to discuss the letter or even confirm the treatment relationship without the tenant's consent.",
+          "A landlord also cannot use this as a reason to ask about the tenant's diagnosis, treatment, or medical history. If verification is needed, the tenant can ask their therapist for limited written or verbal permission to confirm the legitimacy of the document.",
+        ],
+        calloutBox: {
+          text: "Note: A landlord may check an ESA letter, but that does not give them access to the tenant's private medical information.",
+        },
+      },
+      {
+        id: "whatcanverify",
+        title: "What Can a Landlord Legally Verify on an ESA Letter?",
+        paragraphs: [
+          "When a tenant requests an ESA accommodation, a landlord can check whether the supporting letter is genuine and provides enough information to explain the need for the animal. Understanding [how to verify an ESA letter](/blog/esa-guide/how-to-verify-an-esa-letter/) can also help tenants confirm that their documentation contains the necessary details before submitting it to a landlord.",
+          "Under the [Fair Housing Act (FHA)](/blog/esa-guide/hud-guidance-for-emotional-support-animals/), landlords can ask for reliable disability-related information when the disability or need for an assistance animal is not obvious.",
+          "They may check:",
+        ],
+        listItems: [
+          "**Provider's Credentials:** Check that the documentation was issued by a licensed mental health professional [who can write an ESA letter](/blog/esa-guide/who-can-write-an-esa-letter/).",
+          "**Letter Authenticity:** Whether the document was actually issued by the professional named on it.",
+          "**Professional Relationship:** Whether the provider has enough personal knowledge of the tenant to support the request.",
+          "**Need for the ESA:** Whether the letter explains how the animal provides support related to the tenant's disability.",
+          "**Animal Details:** What type of animal the tenant is requesting to keep as an ESA.",
+        ],
+        afterListParagraphs: [
+          "These checks help landlords review an ESA request. They do not give them the right to demand a tenant's complete medical records or personal health history.",
+        ],
+      },
+      {
+        id: "limits",
+        title: "What Are the Limits on Landlord ESA Verification?",
+        paragraphs: [
+          "Landlords can ask for information to review an ESA request, but their questions should stay focused on the need for the animal. They cannot use the process to dig into a tenant's private life.",
+          "Generally, landlords cannot:",
+        ],
+        listItems: [
+          "**Demand a Diagnosis:** Require tenants to disclose whether they have anxiety, depression, PTSD, or another condition. If your landlord is asking you directly for this information, you do not have a legal obligation to disclose it. Consult with a local disability rights organization for further support if needed.",
+          "**Ask for Complete Medical Records:** Demand therapy notes, prescriptions, or hospital records including diagnoses and treatment plans.",
+          "**Question Treatment Details:** Ask about medications, therapy sessions, or past treatments when they are not needed to review the request for an ESA.",
+          "**Request Unrelated Personal Details:** Use the ESA process to investigate matters unrelated to the accommodation.",
+          "**Share Private Information:** Disclose a tenant's disability-related information unnecessarily, including to other tenants and on social media.",
+        ],
+        afterListParagraphs: [
+          "Tenants can provide the information needed for an ESA request without handing over their entire medical history.",
+        ],
+      },
+      {
+        id: "whattodo",
+        title: "What Should You Do If Your Landlord Wants to Contact Your Therapist?",
+        paragraphs: [
+          "If your landlord wants to speak with your therapist, first find out what they need to confirm. You can cooperate with reasonable requests without sharing your entire medical history.",
+        ],
+        subsections: [
+          {
+            title: "Ask What They Need to Verify",
+            paragraphs: [
+              "Find out whether they want to check the letter's authenticity, the provider's credentials, or something else.",
+            ],
+          },
+          {
+            title: "Check Your ESA Letter",
+            paragraphs: [
+              "Make sure the letter has accurate provider details, credentials, a signature, and contact information supporting your housing request. If you don't know what a legitimate ESA letter looks like, check our [ESA letter sample](/blog/esa-guide/esa-letter-sample/).",
+            ],
+          },
+          {
+            title: "Speak with Your Therapist",
+            paragraphs: [
+              "If further confirmation is needed, ask whether your therapist can verify the letter with your limited written permission.",
+            ],
+          },
+          {
+            title: "Keep Everything in Writing",
+            paragraphs: [
+              "Save emails and messages about the request. This gives you a record if any questions or disagreements come up later.",
+            ],
+          },
+          {
+            title: "Get Legal Advice If Needed",
+            paragraphs: [
+              "If your landlord demands full medical records or [denies a qualifying accommodation](/blog/esa-guide/can-landlords-deny-emotional-support-animals/) without a valid reason, contact a fair housing organization, disability rights organization, or housing attorney.",
+            ],
+          },
+        ],
+        afterSubsectionsParagraphs: [
+          "You can respond to reasonable verification requests while still keeping your personal health information private.",
+        ],
+      },
+    ],
+    finalThoughts: {
+      id: "finalthoughts",
+      title: "In Conclusion",
+      paragraphs: [
+        "Having an emotional support animal means dealing with both housing rules and personal privacy. A landlord can check your ESA letter and the healthcare professional's credentials, but that doesn't mean they can access your private medical information.",
+        "If your landlord wants to contact your therapist, ask what they need to confirm. You can work with your therapist to provide the required details without sharing your diagnosis, treatment history, or other personal health information.",
+        "Knowing how the [Fair Housing Act](/blog/esa-guide/hud-guidance-for-emotional-support-animals/) and [HIPAA](/hipaa-compliance/) protect you can help you handle these requests with more confidence and keep your medical information private.",
+      ],
+    },
+    faqs: [
+      {
+        q: "Can a Landlord Reject an ESA Letter Without Calling the Therapist?",
+        a: "Yes. A landlord does not have to contact a therapist to evaluate an ESA request. They can review the documentation provided and determine whether it contains reliable information supporting the accommodation. They may request additional relevant information if necessary.",
+      },
+      {
+        q: "Can a Landlord Require an ESA Letter From a Therapist in the Same State?",
+        a: "Not automatically. The Fair Housing Act does not establish a universal rule requiring every ESA letter to come from a healthcare professional located in the tenant's state. However, the professional must have appropriate qualifications and comply with applicable state licensing requirements.",
+      },
+      {
+        q: "Can a Landlord Charge a Pet Deposit While Checking an ESA Letter?",
+        a: "Generally, no. A qualifying assistance animal is not treated as an ordinary pet under the FHA. Housing providers generally cannot charge [pet deposits, pet fees, or additional pet rent](/blog/esa-guide/esa-pet-rent-and-deposits/) for an assistance animal, including while evaluating a reasonable accommodation request.",
+      },
+      {
+        q: "Does an ESA Letter Expire After 12 Months?",
+        a: "There is no universal federal FHA rule requiring every ESA letter to be renewed annually. However, a housing provider may request [updated information](/esa-letter-renewal/) in certain circumstances when reasonably necessary to evaluate an accommodation request. State and local requirements may also differ.",
+      },
+      {
+        q: "Can a Landlord Ask for a Copy of My ESA Letter Again?",
+        a: "A landlord may ask for relevant documentation if they reasonably need it to evaluate an accommodation request. However, they should not repeatedly demand unnecessary information or use documentation requests to delay or discourage a qualifying accommodation.",
+      },
+    ],
+    faqSectionTitle: "Frequently Asked Questions",
+    faqSectionSubtitle: "",
+    faqSectionId: "faqs",
+    bottomCta,
+  },
+  {
+    id: "30-day-esa-letter-rule",
+    slug: "30-day-esa-letter-rule",
+    categorySlug: "esa-guide",
+    url: "/blog/esa-guide/30-day-esa-letter-rule/",
+    canonicalUrl: "https://myesatherapist.com/blog/esa-guide/30-day-esa-letter-rule/",
+    schema: thirtyDayEsaRuleSchema,
+    title: "The 30-Day ESA Letter Rule: Which States Require a 30-Day Provider Relationship?",
+    cardTitle: "The 30-Day ESA Letter Rule: Which States Require a 30-Day Provider Relationship?",
+    metaTitle: "30-Day ESA Letter Rule: Which States Require It? (2026 Guide) - My ESA Therapist",
+    metaDescription:
+      "Do you have to wait 30 days for an ESA letter? See which states require a 30-day provider relationship and what each state's law says.",
+    ogTitle: "The 30-Day ESA Rule: Which States Require It?",
+    ogDescription:
+      "Five states have rules on how long a provider must know you before writing an ESA letter. See what applies where you live.",
+    shortDescription:
+      "California, Arkansas, Iowa, Louisiana, and Montana have specific time-based requirements for getting an ESA letter. The 30-day ESA rule requires a licensed mental health professional to establish a clinical relationship with an individual for 30 days before issuing ESA documentation. The rules vary by state, with some requiring additional consultations and clinical evaluations. Understanding these laws can help you prepare for the ESA evaluation process, particularly in these states.",
+    keyHighlights: [
+      "California, Arkansas, Iowa, Louisiana, and Montana have time-based rules for ESA letters.",
+      "The 30-day rule means a licensed professional must have a relationship with you for at least 30 days before issuing a letter.",
+      "Meeting that timeline does not by itself make someone eligible. A clinical evaluation is still required.",
+      "The details differ by state. California does not set a minimum number of visits, while Louisiana requires at least two sessions.",
+      "Not everyone who applies will qualify. The decision depends on the evaluation and that state's rules.",
+    ],
+    category: "ESA Guide",
+    author: allyson,
+    reviewedBy: { ...maxPhillips, date: publishedDec },
+    publishDate: publishedDec,
+    lastUpdated: publishedDec,
+    cardImage: "/blog-images/30-day-esa-letter-rule/calendar-and-telehealth-esa-visit.webp",
+    ...heroes,
+    questionCallout: {
+      question: "Can I switch therapists during the 30-day ESA waiting period?",
+      answer:
+        "Yes, you can switch therapists during the 30-day ESA waiting period. However, the new therapist may need to establish a separate professional relationship with you, which could restart the 30-day period. Speak with both providers before switching, as the rules vary by state and depend on the existing clinical relationship.",
+    },
+    introParagraphs: [
+      "Getting an Emotional Support Animal (ESA) letter involves more than simply asking a healthcare provider to sign and issue one. A few states require individuals to have an ongoing relationship with a licensed mental health professional. This relationship must be in place before they can receive an ESA letter.",
+      "This is often called the 30-day ESA rule. The purpose is to prevent misleading documentation and make sure a thorough clinical evaluation has happened and that the letter writer adequately understands the individual's disability symptoms and needs. However, the 30-day requirements are not exactly the same in every state.",
+      "Currently, 5 states have specific laws covering the provider relationship or waiting period for ESA letters. These are California, Arkansas, Iowa, Louisiana, and Montana. If you are planning to get an ESA letter for residence in these states, knowing these [state ESA laws](/esa-laws/) can help you understand the process and what requirements may apply to you.",
+    ],
+    introImage: {
+      src: "/blog-images/30-day-esa-letter-rule/calendar-and-telehealth-esa-visit.webp",
+      alt: "The 30-Day ESA Letter Rule: Which States Require a 30-Day Provider Relationship?",
+      width: 1600,
+      height: 900,
+      fullWidth: true,
+    },
+    tocItems: [
+      { id: "whatitmeans", label: "What Does the 30-Day ESA Rule Mean?" },
+      { id: "whichstates", label: "Which States Require a 30-Day ESA Relationship Requirement?" },
+      { id: "waitingperiod", label: "What Should You Expect During the ESA Letter Waiting Period?" },
+      { id: "finalthoughts", label: "Final Thoughts" },
+      { id: "faqs", label: "Frequently Asked Questions" },
+    ],
+    sections: [
+      {
+        id: "whatitmeans",
+        title: "What Does the 30-Day ESA Rule Mean?",
+        paragraphs: [
+          "The 30-day ESA rule requires a licensed mental health professional (LMHP) to establish a relationship with a client prior to recommending an ESA. This relationship must last at least 30 days before an ESA letter can be issued. This gives the provider time to understand the person's mental health needs. It also helps the LMHP to decide whether an emotional support animal may be helpful for the individual's specific situation.",
+          "However, just adhering to the 30-day relationship does not automatically make someone eligible for an ESA. The person must still go through a clinical evaluation exploring their disability symptoms. Only after that can a provider determine whether they have a disability-related need for an ESA.",
+          "The requirements also vary across the five states. Some specify a minimum number of sessions, while others focus on the length of time of the provider-client relationship",
+        ],
+      },
+      {
+        id: "whichstates",
+        title: "Which States Require a 30-Day ESA Relationship Requirement?",
+        paragraphs: [
+          "In the following five states, providers must have a 30-day relationship with clients before issuing an ESA letter.",
+        ],
+        subsections: [
+          {
+            title: "California",
+            paragraphs: [
+              "California introduced its ESA documentation rules through Assembly Bill 468 (AB 468). California AB 468 took effect on January 1, 2022.",
+              "Under [California Health and Safety Code Section 122318](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=122318.&lawCode=HSC), healthcare practitioners must have an established therapeutic relationship with a client for at least 30 days. They must meet this requirement before providing an [ESA letter in California](/esa-letter-california/).",
+              "The law also sets a few requirements for healthcare professionals:",
+            ],
+            listItems: [
+              "They must hold a valid and active professional license.",
+              "They must be licensed to provide services where the client is located and have valid training and expertise to provide ESA evaluations.",
+              "They must conduct a clinical evaluation to assess the need for an ESA wherein they meet in-person or over a [HIPAA-compliant](/hipaa-compliance/) audio-video communication software.",
+              "They must include their professional license details in the documentation, including the state they are licensed in as well as their license number.",
+            ],
+            afterListParagraphs: [
+              "California does not set a minimum number of appointments during these 30 days. The law there instead focuses on the length of the professional relationship rather than the number of visits.",
+            ],
+          },
+          {
+            title: "Arkansas",
+            paragraphs: [
+              "Arkansas introduced its ESA documentation requirements through Act 268 of 2023. These rules are covered under [Arkansas Code Section 20-14-1003](https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2023R%2FPublic%2FACT268.pdf).",
+              "Under this law, healthcare providers must have an established relationship with a client for at least 30 days. They must meet this requirement before issuing an [ESA letter in Arkansas](/esa-letter-arkansas/).",
+              "The law also requires providers to:",
+            ],
+            listItems: [
+              "Hold an active professional license in the state the individual applying resides in.",
+              "Be authorized to provide services in the relevant jurisdiction.",
+              "Conduct a clinical evaluation at least once a year to update documentation.",
+              "Reassess the client's need for an emotional support dog when renewing documentation yearly.",
+              "Explain the penalties for falsely presenting an animal as a service animal to the individual applying for the ESA.",
+            ],
+            afterListParagraphs: [
+              "Arkansas also makes an exception to the 30-day requirement for individuals with verified homelessness.",
+              "For anyone seeking an ESA letter in Arkansas, a single online consultation may not be enough. The provider and individual client must meet the state's relationship requirement and complete an appropriate clinical evaluation.",
+            ],
+          },
+          {
+            title: "Iowa",
+            paragraphs: [
+              "Iowa also has a 30-day provider relationship requirement for ESA housing documentation.",
+              "Under [Iowa Code Section 216.8C](https://www.legis.iowa.gov/docs/code/216.8C.pdf), licensed healthcare professionals must include information about the length of their relationship with a client when preparing written findings for an [ESA letter in Iowa](/esa-letter-iowa/).",
+              "The provider must also:",
+            ],
+            listItems: [
+              "Confirm whether the individual has a disability.",
+              "Determine whether the individual has a disability-related need for an emotional support animal.",
+              "Describe the assistance the emotional support animal provides, if applicable.",
+              "Confirm whether the provider-client relationship has lasted at least 30 days.",
+              "Confirm whether they were familiar with the individual and their disability before preparing the findings.",
+            ],
+          },
+          {
+            title: "Louisiana",
+            paragraphs: [
+              "Louisiana introduced its ESA documentation rules through [Act 558 of 2024](https://www.legis.la.gov/legis/ViewDocument.aspx?d=1382297), also known as the Louisiana Support and Service Animal Integrity Act (House Bill 407).",
+              "Under Louisiana Revised Statutes Section 46:1974, healthcare providers must have an established therapeutic relationship with an individual for at least 30 days before issuing an [ESA letter in Louisiana](/esa-letter-louisiana/).",
+              "The law also requires providers to:",
+            ],
+            listItems: [
+              "Be qualified to assess and diagnose disabilities.",
+              "Complete a disability assessment pursuant to an emotional support animal accommodation.",
+              "Conduct at least two sessions with the individual, either in person or remotely via [HIPAA-compliant](/hipaa-compliance/) audio-video software.",
+              "Complete a clinical evaluation at least 30 days before issuing the ESA documentation.",
+              "Hold an active license and include their license number and professional license type in the documentation, including their state of licensure and license number.",
+            ],
+            afterListParagraphs: [
+              "Louisiana requires both a 30-day therapeutic relationship and at least two sessions. A single evaluation followed by a 30-day wait may not meet these requirements.",
+            ],
+          },
+          {
+            title: "Montana",
+            paragraphs: [
+              "Montana covers ESA documentation under [Montana Code Annotated Section 70-24-114](https://mca.legmt.gov/bills/mca/title_0700/chapter_0240/part_0010/section_0140/0700-0240-0010-0140.html).",
+              "The law sets certain requirements for healthcare practitioners who provide documentation for tenants seeking emotional support animal accommodations.",
+              "Under this provision, a qualified healthcare practitioner must adhere to the following before issuing an [ESA letter in Montana](/esa-letter-montana/):",
+            ],
+            listItems: [
+              "Have a professional relationship with the tenant for at least 30 days.",
+              "Complete a clinical evaluation to assess the individual's need for an emotional support animal.",
+              "Provide services within the scope of their professional license or certificate.",
+            ],
+            afterListParagraphs: [
+              "The law also explains who qualifies as a healthcare practitioner. This includes mental health professionals who meet the stated requirements.",
+              "Landlords in Montana can also ask for supporting documentation when a tenant's disability-related need for an ESA is not obvious. However, they cannot require the tenant to disclose their diagnosis or provide medical records, such as progress notes or treatment plans.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "waitingperiod",
+        title: "What Should You Expect During the ESA Letter Waiting Period?",
+        paragraphs: [
+          "The 30-day waiting period gives a healthcare professional time to understand the individual's disability needs. It is also an opportunity to assess whether an emotional support animal may be appropriate as part of that person's disability treatment plan.",
+          "During this time, the process may include:",
+        ],
+        listItems: [
+          "Discussing the individual's mental health concerns and how they affect daily life.",
+          "Reviewing relevant health and personal history, such as symptoms and limitations.",
+          "Assessing whether an emotional support animal may help with disability-related needs.",
+          "Attending follow-up sessions, if required.",
+          "Building an ongoing therapeutic relationship with the provider.",
+        ],
+        afterListParagraphs: [
+          "Not everyone who applies for an ESA letter will qualify. The decision depends on the provider's clinical evaluation and the applicable state requirements.",
+        ],
+      },
+    ],
+    finalThoughts: {
+      id: "finalthoughts",
+      title: "Final Thoughts",
+      paragraphs: [
+        "Understanding the 30-day ESA rule can help individuals avoid confusion when seeking emotional support animal documentation. California, Arkansas, Louisiana, and Montana have specific requirements for a 30-day provider relationship. Iowa takes a different approach by requiring professionals to document whether that relationship has existed for at least 30 days.",
+        "Before starting an ESA evaluation, check the requirements that apply in your state. Most importantly, choose a properly licensed mental health professional who can conduct a genuine assessment rather than relying on [online registrations or instant ESA letters and certificates](/blog/esa-guide/are-online-esa-letters-legit/). Ensure your provider is actively licensed in your state of residence.",
+      ],
+    },
+    faqs: [
+      {
+        q: "Does the 30-day rule mean you need 30 therapy sessions?",
+        a: "No. The requirement generally concerns the length of the provider relationship, not 30 separate appointments. Louisiana is an exception in that it specifically requires at least two sessions.",
+      },
+      {
+        q: "Can You Get an ESA Letter Without Waiting 30 Days?",
+        a: "Not in specific states. In California, Arkansas, Iowa, Louisiana, and Montana, providers must meet the applicable 30-day relationship requirements before issuing ESA documentation. The exact requirements vary by state, so check your state's rules before starting the process.",
+      },
+      {
+        q: "Does the 30-day ESA rule apply to online evaluations?",
+        a: "Online evaluations can be used where permitted by state law and professional licensing requirements. Louisiana expressly allows remote sessions. The provider must still meet the applicable relationship, evaluation, and documentation requirements. For an online evaluation, the software must have audio-video capabilities and be HIPAA-compliant to ensure privacy and confidentiality.",
+      },
+      {
+        q: "Does an ESA letter automatically qualify someone for housing protection?",
+        a: "No. An ESA letter does not automatically guarantee approval of a housing accommodation. The individual must have a qualifying disability-related need, and the request is subject to applicable fair housing requirements. The [Fair Housing Act](/blog/esa-guide/hud-guidance-for-emotional-support-animals/) provides the federal framework for reasonable accommodation requests involving assistance animals.",
+      },
+    ],
+    faqSectionTitle: "Frequently Asked Questions",
+    faqSectionSubtitle: "",
+    faqSectionId: "faqs",
+    bottomCta,
+  },
+  {
+    id: "esa-letter-scams",
+    slug: "esa-letter-scams",
+    categorySlug: "esa-guide",
+    url: "/blog/esa-guide/esa-letter-scams/",
+    canonicalUrl: "https://myesatherapist.com/blog/esa-guide/esa-letter-scams/",
+    schema: esaLetterScamsSchema,
+    title: "ESA Letter Scams: 10 Red Flags to Watch For",
+    cardTitle: "ESA Letter Scams: 10 Red Flags to Watch For",
+    metaTitle: "ESA Letter Scams: 10 Red Flags to Watch For | My ESA Therapist",
+    metaDescription:
+      "Not sure if an ESA website is legit? Check these 10 red flags, learn how to verify a provider's license, and see how to get a real ESA letter.",
+    ogTitle: "ESA Letter Scams: 10 Red Flags to Check Before You Pay",
+    ogDescription:
+      "Instant approvals, fake registries, and unlicensed providers can sink your housing request. Learn the warning signs of an ESA scam.",
+    shortDescription:
+      "An ESA letter scam can cost you money and time and put your housing accommodation request at risk. Before choosing an ESA service, look out for red flags such as instant approvals, guaranteed letters, fake registrations, unlicensed providers, and hidden fees. Always verify the professional's license, understand the evaluation process, and check the service's credibility before paying anything.",
+    keyHighlights: [
+      "A legitimate ESA letter comes from a licensed professional who has evaluated your situation.",
+      "Instant letters, guaranteed approval, and a short quiz with no live assessment are warning signs.",
+      "There is no official national ESA registry. Certificates, vests, and registrations do not create housing rights.",
+      "The letter should show the provider's name, license type, license number, state, signature, and date.",
+      "An ESA letter supports a housing request. It does not give access to stores, restaurants, or airlines.",
+    ],
+    category: "ESA Guide",
+    author: allyson,
+    reviewedBy: { ...maxPhillips, date: publishedDec },
+    publishDate: publishedDec,
+    lastUpdated: publishedDec,
+    cardImage: "/blog-images/esa-letter-scams/reviewing-an-esa-letter.webp",
+    ...heroes,
+    questionCallout: {
+      question: "What happens if my ESA letter has incorrect information?",
+      answer:
+        "If your ESA letter contains incorrect information, contact the healthcare professional who issued it and request a corrected version. Errors in your name, the provider's credentials, license number, or accommodation request details could raise questions during landlord verification. Absolutely avoid editing the letter yourself. If you have already submitted it, inform your landlord that you are obtaining a correction and provide the updated document once available.",
+    },
+    introParagraphs: [
+      "Search online for an emotional support animal letter, and you'll find hundreds of websites promising approval in minutes. Many are real. Many are not. An ESA letter scam can cost you money, get your housing request denied, and even leave you with legal trouble. It is important to do your research and choose a legitimate, reputable ESA provider.",
+      "Even in the advanced digital world of today, people usually fall for these traps. Both tenants with ESAs and landlords leasing out their houses can fall for ESA scams. These scams are not limited to fake documentation. They can also involve misleading claims, financial losses, or fraudulent services. This guide breaks down the 10 biggest red flags of illegitimate ESA providers so you can better protect yourself and obtain a legitimate assessment.",
+    ],
+    introImage: {
+      src: "/blog-images/esa-letter-scams/reviewing-an-esa-letter.webp",
+      alt: "ESA Letter Scams: 10 Red Flags to Watch For",
+      width: 1600,
+      height: 900,
+      fullWidth: true,
+    },
+    tocItems: [
+      { id: "legitimate", label: "What is a Legitimate ESA Letter?" },
+      { id: "redflags", label: "10 Red Flags of an ESA Letter Scam" },
+      { id: "trouble", label: "Why a Fake ESA Letter Can Get You Into Trouble" },
+      { id: "howto", label: "How to Get a Legitimate ESA Letter?" },
+      { id: "finalthoughts", label: "Final Thoughts" },
+      { id: "faqs", label: "Frequently Asked Questions" },
+    ],
+    sections: [
+      {
+        id: "legitimate",
+        title: "What is a Legitimate ESA Letter?",
+        paragraphs: [
+          "An ESA letter is provided by a state-licensed healthcare professional, such as a therapist, psychologist, social worker, or physician. It confirms that you have a mental or emotional health condition and that an emotional support animal helps with your disability symptoms. Under the [Fair Housing Act (FHA)](/blog/esa-guide/hud-guidance-for-emotional-support-animals/), landlords can ask for reliable documentation showing the need for an assistance animal. An ESA letter issued by a state-licensed professional is commonly used for this purpose.",
+          "What matters most is [who can write an ESA letter](/blog/esa-guide/who-can-write-an-esa-letter/). The professional must be actively licensed and should have evaluated your disability and living situation before making a recommendation.",
+          "In some U.S. states, like [California](/esa-letter-california/), for example, a minimum [30-day therapeutic relationship](/blog/esa-guide/30-day-esa-letter-rule/) is mandatory between the provider and the individual requesting an ESA. So, if an ESA letter comes from someone who hasn't properly assessed you or met the state-specific requirements, it may not be legitimate. If you are applying for an ESA letter for the first time, then examining a legitimate [ESA letter sample](/blog/esa-guide/esa-letter-sample/) could possibly be of help.",
+        ],
+      },
+      {
+        id: "redflags",
+        title: "10 Red Flags of an ESA Letter Scam",
+        paragraphs: [
+          "Now that we know what a legitimate ESA letter looks like, let us move forward with the top 10 red flags to watch out for and avoid when pursuing an ESA letter evaluation.",
+        ],
+        subsections: [
+          {
+            title: 'Promises of an "Instant ESA Letter"',
+            paragraphs: [
+              "Be careful with websites that promise an ESA letter in five minutes without asking much about you. Getting a legitimate letter isn't that simple. A licensed mental health professional needs to understand your situation before deciding whether an ESA is appropriate, and write a letter tailored to you and your situation.",
+              "Some legitimate ESA letter websites and platforms may provide a letter within 24 to 48 hours after the assessment, but approval without any proper evaluation is a warning sign.",
+            ],
+          },
+          {
+            title: "No Live Assessment With a Licensed Professional",
+            paragraphs: [
+              "Some websites ask you to complete a short quiz, then offer an ESA letter. But filling out a form isn't the same as speaking with a state-licensed professional. A legitimate evaluation involves a licensed professional reviewing your situation, usually through an in-person or [HIPAA-compliant](/hipaa-compliance/) audio-video consultation.",
+              "If nobody takes the time to understand your needs, question whether the service is genuine or not. Do more research on the providers who work for the service, and read reviews from other individuals who have used the service.",
+            ],
+          },
+          {
+            title: "Guaranteed Approval",
+            paragraphs: [
+              "Watch out for websites that promise 100% approval or claim that everyone qualifies for an ESA letter. No licensed professional can make that promise, especially before evaluating someone. After reviewing your situation, they may decide that an ESA recommendation isn't appropriate. That's part of a proper evaluation: a determination of whether an ESA would be a beneficial part of your disability treatment plan.",
+              "A website that guarantees approval regardless of your circumstances is selling an empty promise, not offering a genuine assessment.",
+            ],
+          },
+          {
+            title: 'Selling ESA "Certificates" or "Registrations"',
+            paragraphs: [
+              "Some websites make it sound like you need to register your pet or buy an ESA certificate to make it an emotional support animal. That's not how it works. There is [no official national ESA registry](/blog/esa-guide/is-esa-registration-legit/) or certificate card recognized under U.S. law.",
+              "Paying for an [ESA registration](/blog/esa-guide/is-esa-registration-legit/), certificate, vest, or badge does not give your animal any special housing rights, protections, or exemptions. These websites often use the idea of official registration to make people spend money on things they don't actually need. Again, there is no state, federal, or national registry for ESAs.",
+            ],
+          },
+          {
+            title: "No Licensed Provider Information",
+            paragraphs: [
+              "Before accepting an ESA letter, check the name and signature of the person who issued it. The letter should have the provider's name, license type, license number, state of licensure, and contact information. It should also be dated, signed, and printed on professional letterhead.",
+              "If you can't find these details or have no way to verify the provider's license, take that as a warning sign that the letter may not be legitimate.",
+            ],
+          },
+          {
+            title: "The Provider Isn't Licensed in Your State",
+            paragraphs: [
+              "A provider's license is an important part of [verifying an ESA letter](/blog/esa-guide/how-to-verify-an-esa-letter/). The professional evaluating you should generally be licensed to practice in the state where you live. Some states also have a [30-day ESA letter rule](/blog/esa-guide/30-day-esa-letter-rule/), which requires a provider to establish a therapeutic relationship with the client for at least 30 days before issuing an ESA letter.",
+              "You can check the provider's license through your state's licensing board website before using the letter, as well as through the [National Provider Identifier (NPI) registry](https://npiregistry.cms.hhs.gov/). This is a registry of all licensed healthcare providers in the United States that is free to use.",
+            ],
+          },
+          {
+            title: "Unclear or Hidden Pricing",
+            paragraphs: [
+              "Some websites show a very low price to get your attention, but the cost goes up once you start the ESA process. These could include additional charges for processing, faster delivery, or registry listing. Before paying, check what the price you're paying actually covers.",
+              "A genuine service should be clear about its fees from the beginning. If the website keeps adding charges or won't tell you the total cost, think twice before using it. It is standard for the assessment to cost money; some providers may also charge for the letter writing time or the letter itself. Talk with your service or letter provider before paying to ensure you have a full understanding of all the fees involved and what exactly you are paying for.",
+            ],
+          },
+          {
+            title: "Fake Reviews and Fake Credentials",
+            paragraphs: [
+              "Not every five-star review tells the full story. Some websites display generic testimonials, repeated reviews, or professional credentials that are difficult to verify. Take a little time to look into the company before trusting it. You may look on multiple websites, or even social media, to read legitimate testimony from other individuals who have used the service.",
+              'Search its name along with terms like "scam," "complaints," or "BBB" (Better Business Bureau). You can also check independent review platforms instead of relying only on testimonials published directly on the company\'s website.',
+            ],
+          },
+          {
+            title: "Claims That the Letter Works Everywhere",
+            paragraphs: [
+              "Be careful with websites that claim an ESA letter will get your animal access to every place, including airlines, restaurants, and other public spaces. That's not how ESA laws work. Under the [ADA](/blog/esa-guide/esa-vs-service-animal/), emotional support animals are not considered service animals and do not have the same public access rights as service animals. Legitimate ESA letters only support requests for housing accommodation.",
+              "Airlines are also no longer required to treat ESAs as service animals. Any website promising access everywhere is giving you the wrong impression; ESAs have no public access rights.",
+            ],
+          },
+          {
+            title: "No Refund Policy or Customer Support",
+            paragraphs: [
+              "Before paying for an ESA evaluation, check whether the website has a clear refund policy and a way to contact its support team. What happens if the professional decides you don't qualify for an ESA? Can you reach someone if there's a problem with your payment or evaluation?",
+              "If the website has no proper contact information, avoids explaining its refund terms, or makes it difficult to get help, it's better to look elsewhere.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "trouble",
+        title: "Why a Fake ESA Letter Can Get You Into Trouble",
+        paragraphs: [
+          "Getting a fake ESA letter may seem like an easy way to avoid the effort of going through a proper evaluation process, but it can cause problems later. For example:",
+        ],
+        listItems: [
+          "**Your Housing Request May Be Denied:** Landlords can question or verify the documents you submit. If the letter isn't legitimate, they may reject your request.",
+          "**You Could Lose Money:** Many scam websites don't offer refunds, even when their documents turn out to be useless.",
+          "**You May Face Legal Consequences:** Some states, including Florida, have laws against ESA misrepresentation. Under [Florida Statutes § 817.265](https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0800-0899%2F0817%2FSections%2F0817.265.html), knowingly providing fraudulent ESA documentation or falsely claiming a disability-related need for an emotional support animal is a second-degree misdemeanor. These violations can lead to legal penalties.",
+          "**It Makes Things Harder for Others:** Fake letters can make landlords more suspicious of ESA requests overall, including those from people who genuinely need an assistance animal.",
+        ],
+        afterListParagraphs: [
+          "There are also state-specific rules about how ESA letters can be issued. For example, [Louisiana](/esa-letter-louisiana/) has requirements (a [30-day therapeutic relationship](/blog/esa-guide/30-day-esa-letter-rule/) with at least 2 sessions) around the professional relationship between the provider and the client before an ESA letter can be issued. So, it's worth checking your [state's laws](/esa-laws/) before getting a letter online.",
+        ],
+      },
+      {
+        id: "howto",
+        title: "How to Get a Legitimate ESA Letter?",
+        paragraphs: ["Follow these steps to stay safe:"],
+        listItems: [
+          "**Talk to Your Existing Healthcare Provider:** If you already see a therapist or doctor, ask whether an ESA letter is appropriate for your situation. See if they are able to provide an evaluation and letter (if applicable) or if they have trusted referral sources for this service.",
+          "**If Using an Online Service, Verify It:** Confirm it connects you with licensed professionals in your state and includes a real evaluation.",
+          "**Check the License:** Look up the provider on your state licensing board's website, ensuring they are licensed in the state you reside in and that their license is active.",
+          "**Read the Letter Carefully:** It should include the provider's license details, a signature, the date, and a statement that you have a qualifying condition and would benefit from the animal.",
+          "**Understand Your Rights:** Know what housing laws cover and what they don't, so you can respond confidently if a landlord asks questions or seeks further information.",
+        ],
+      },
+    ],
+    finalThoughts: {
+      id: "finalthoughts",
+      title: "Final Thoughts",
+      paragraphs: [
+        "An emotional support animal can make a real difference in the life of someone dealing with anxiety, depression, PTSD, or other mental health conditions. Unfortunately, some websites need to make money through fake letters and misleading promises. It can be incredibly difficult to get your money back from services like this, and the time and energy you put into the process are wasted.",
+        "Before choosing an ESA service, take a closer look at what it offers. Be careful with instant approvals, fake registrations, missing provider details, and promises of guaranteed results. Always choose a licensed professional who talks with you directly and takes the time to understand your situation.",
+      ],
+    },
+    faqs: [
+      {
+        q: "How can I tell if an ESA letter is real or fake?",
+        a: "A real letter comes from a licensed professional and includes their license number, state of licensure, signature, and date. A fake ESA letter has no verifiable license or real evaluation information included. Check the license on your state board's website.",
+      },
+      {
+        q: "Is an instant ESA letter legit?",
+        a: "Usually not. An instant ESA letter with no evaluation by a licensed professional is a major ESA letter scam red flag. Legitimate services can typically deliver a signed letter within 24 to 48 hours after a real evaluation.",
+      },
+      {
+        q: "Do I need to register my emotional support animal?",
+        a: "No. There is no official national ESA registry, so any site selling registrations, certificates, or ID cards is running an ESA registry scam or ESA certificate scam. Landlords don't require them. Some landlords may require you to register your pet or ESA in an online portal for renters; this is different.",
+      },
+      {
+        q: "What should I do if I already paid for a fake ESA letter?",
+        a: "Ask for a refund in writing, then dispute the charge with your bank or card company. Report the site to the FTC (ReportFraud.ftc.gov) and your state attorney general, and get a valid letter from a licensed provider. You can also leave a review on Google or social media warning others of the scam.",
+      },
+      {
+        q: "Can my landlord check if my ESA letter is fake?",
+        a: "Yes. [Landlords can verify](/blog/esa-guide/can-landlord-contact-therapist-verify-esa-letter/) the provider's license, and a fake letter can get your request denied. In some states, misrepresenting a pet as an assistance animal can also lead to legal penalties and fees.",
+      },
+    ],
+    faqSectionTitle: "Frequently Asked Questions",
+    faqSectionSubtitle: "",
+    faqSectionId: "faqs",
+    bottomCta,
+  },
+  ...publicAndTherapistPosts({ allyson, maxPhillips, heroes, bottomCta, publishedDec }),
+  ...catAndWorthPosts({ allyson, maxPhillips, heroes, bottomCta, publishedDec }),
 ];

@@ -6,7 +6,7 @@ const EVALUATION_HREF = "https://myesatherapist.videovisitmd.com/f/vshop-signIN?
 const allyson = {
   name: "Allyson Valley",
   title: "Mental Health Writer & Research Contributor",
-  credentials: "Licensed Professional Counselor (LPC-MHSP)",
+  credentials: "Ph.D., LPC",
   image: "/blogs/blogs-trustbar-author.webp",
   bio: "I’m a Licensed Professional Counselor (LPC-MHSP), Ph.D. in Counselor Education & Supervision, with over six years of experience leading and delivering care across crisis services, behavioral health programs, and healthcare systems.",
   role: "Written by",

@@ -83,6 +83,33 @@ export function fitMetaTitle(title: string, max = 60) {
   return `${base}${brand}`;
 }
 
+const CONTRIBUTOR_PROFILES: Record<string, string> = {
+  "Allyson Valley": "https://myesatherapist.com/contributors/allyson-valley/",
+  "Max Phillips": "https://myesatherapist.com/contributors/max-phillips/",
+  "Awais Arshad": "https://myesatherapist.com/contributors/awais-arshad/",
+};
+
+export function contributorProfileUrl(name?: string) {
+  if (!name) return undefined;
+  return CONTRIBUTOR_PROFILES[name];
+}
+
+function toUtcMidnight(value?: string) {
+  if (!value) return undefined;
+  const parsed = Date.parse(`${value} 00:00:00 UTC`);
+  if (Number.isNaN(parsed)) return undefined;
+  return new Date(parsed).toISOString().replace(".000Z", "+00:00");
+}
+
+export function articleTimeFields(publishDate?: string, lastUpdated?: string) {
+  const publishedTime = toUtcMidnight(publishDate);
+  const modifiedTime = toUtcMidnight(lastUpdated || publishDate);
+  return {
+    ...(publishedTime ? { publishedTime } : {}),
+    ...(modifiedTime ? { modifiedTime } : {}),
+  };
+}
+
 export function fitDescription(description: string, max = 155) {
   const clean = description.replace(/\s+/g, " ").trim();
   if (clean.length <= max) return clean;
