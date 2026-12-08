@@ -187,7 +187,12 @@ export function FaqSection({
                   <summary
                     onClick={(event) => {
                       event.preventDefault();
-                      setOpenIdx(isOpen ? null : idx);
+                      const details = event.currentTarget.parentElement;
+                      if (details instanceof HTMLDetailsElement) details.open = !isOpen;
+                      const next = isOpen ? null : idx;
+                      requestAnimationFrame(() => {
+                        window.setTimeout(() => setOpenIdx(next), 0);
+                      });
                     }}
                     className="w-full min-h-[58px] sm:min-h-[68px] xl:min-h-[74px] flex items-stretch text-left rounded-[20px] overflow-hidden transition-all duration-200 relative color-gradient cursor-pointer list-none [&::-webkit-details-marker]:hidden"
                   >
@@ -244,8 +249,15 @@ export function FaqRow({ num, q, a, open, onToggle }: { num?: string; q: string;
       <summary
         onClick={(event) => {
           event.preventDefault();
-          if (!open) track("faq_open", { question: q.slice(0, 100) });
-          onToggle();
+          const details = event.currentTarget.parentElement;
+          if (details instanceof HTMLDetailsElement) details.open = !open;
+          const wasClosed = !open;
+          requestAnimationFrame(() => {
+            window.setTimeout(() => {
+              if (wasClosed) track("faq_open", { question: q.slice(0, 100) });
+              onToggle();
+            }, 0);
+          });
         }}
         className="flex w-full cursor-pointer list-none items-start gap-4 py-5 text-left sm:gap-6 [&::-webkit-details-marker]:hidden"
       >

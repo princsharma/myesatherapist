@@ -3,8 +3,8 @@ import Link from "next/link";
 import { CtaButton } from "@/components/common/CtaButton";
 import { QualifyingConditions } from "@/components/home/QualifyingConditions";
 
-function Glyph({ src }: { src: string }) {
-  return <Image src={src} alt="" width={32} height={32} unoptimized />;
+function Glyph({ src, alt }: { src: string; alt: string }) {
+  return <Image src={src} alt={alt} width={32} height={32} unoptimized />;
 }
 
 function SectionIntro({ title, description }: { title: string; description: string }) {
@@ -72,7 +72,7 @@ export function EsaDogsWhy() {
                 <p className="body mt-2 text-body-text">{item.description}</p>
               </div>
               <span className="absolute left-1/2 top-0 flex size-16 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-white shadow-[0px_1px_2px_rgba(0,0,0,0.15)]">
-                <Glyph src={item.icon} />
+                <Glyph src={item.icon} alt={item.title} />
               </span>
             </article>
           ))}
@@ -145,7 +145,7 @@ export function EsaDogsBenefits() {
           {BENEFITS.map((item) => (
             <article key={item.title} className="flex min-h-[300px] flex-col items-center rounded-[20px] border border-[#E7E1D8] bg-white px-6 py-8 text-center shadow-[0px_1px_4px_rgba(0,0,0,0.06)]">
               <span className="flex size-16 items-center justify-center rounded-full bg-[#F6F1E8]">
-                <Glyph src={item.icon} />
+                <Glyph src={item.icon} alt={item.title} />
               </span>
               <h3 className="heading-h3 mt-5 text-primary">{item.title}</h3>
               <p className="body mt-2 text-body-text">{item.description}</p>
@@ -241,7 +241,7 @@ function IconRow({
                 <p className="body mt-2 text-body-text">{item.description}</p>
               </div>
               <span className="absolute left-1/2 top-0 flex size-16 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-white shadow-[0px_1px_2px_rgba(0,0,0,0.15)]">
-                <Glyph src={item.icon} />
+                <Glyph src={item.icon} alt={item.title} />
               </span>
             </article>
           ))}
@@ -330,7 +330,7 @@ export function EsaDogsComparison() {
                   <th scope="row" className="px-3 py-5 font-sans text-base font-semibold text-primary">
                     <span className="flex items-center gap-3">
                       <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-white shadow-[0px_1px_2px_rgba(0,0,0,0.12)]">
-                        <Image src={row.icon} alt="" width={20} height={20} unoptimized />
+                        <Image src={row.icon} alt={row.label} width={20} height={20} unoptimized />
                       </span>
                       {row.label}
                     </span>

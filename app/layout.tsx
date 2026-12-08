@@ -209,7 +209,11 @@ function loadGtm(){
   f.parentNode.insertBefore(j,f);
 }
 function loadLiveChat(openAfter){
-  if (w.__esaLiveChat) return;
+  if (openAfter) w.__esaOpenChat = true;
+  if (w.__esaLiveChat) {
+    if (w.__esaOpenChat && w.OngocareLiveChat) w.OngocareLiveChat.open();
+    return;
+  }
   w.__esaLiveChat = true;
   var lc=d.createElement(s);
   lc.async=true;
@@ -218,17 +222,23 @@ function loadLiveChat(openAfter){
   lc.setAttribute('data-brand','My ESA Therapist');
   lc.setAttribute('data-launcher','hidden');
   lc.setAttribute('data-open-selector','.met-live-chat');
-  if (openAfter) lc.onload=function(){ if (w.OngocareLiveChat) w.OngocareLiveChat.open(); };
+  lc.onload=function(){ if (w.__esaOpenChat && w.OngocareLiveChat) w.OngocareLiveChat.open(); };
   (d.body||d.head).appendChild(lc);
 }
-var events=['pointerdown','mousemove','keydown','touchstart','scroll'];
-function onInteract(event){
-  events.forEach(function(e){w.removeEventListener(e,onInteract);});
-  var fromChat=event&&event.target&&event.target.closest&&event.target.closest('.met-live-chat');
-  loadGtm();
-  loadLiveChat(!!fromChat);
+function whenIdle(fn, fallbackMs){
+  if (w.requestIdleCallback) w.requestIdleCallback(function(){ fn(); }, {timeout: fallbackMs});
+  else w.setTimeout(fn, fallbackMs);
 }
-events.forEach(function(e){w.addEventListener(e,onInteract,{passive:true,once:true});});
+// These scripts used to start on pointerdown. That runs between the press and
+// the click on phones and desktops, so the click waited on a long task.
+// Load them only while the page is idle, after the first interactions can paint.
+w.setTimeout(function(){ whenIdle(loadGtm, 2000); }, 2500);
+w.setTimeout(function(){ whenIdle(function(){ loadLiveChat(false); }, 2000); }, 4000);
+d.addEventListener('click', function(event){
+  var fromChat=event.target&&event.target.closest&&event.target.closest('.met-live-chat');
+  if (!fromChat) return;
+  w.setTimeout(function(){ loadLiveChat(true); }, 0);
+});
 })(window,document,'script','dataLayer','GTM-MRLDDQG');`,
           }}
         />

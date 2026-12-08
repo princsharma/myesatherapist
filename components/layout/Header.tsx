@@ -7,7 +7,7 @@ import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { ArrowRight, ChevronDown, ClipboardCheck, Mail, Phone, Plus } from "lucide-react";
 import { CtaButton } from "@/components/common/CtaButton";
-import { openEsaEligibilityChecker } from "@/components/common/evaluationCta";
+import { isStateLetterPage, openEsaEligibilityChecker, scrollToStateHeroForm } from "@/components/common/evaluationCta";
 import {
   DesktopPanel,
   EMAIL,
@@ -81,7 +81,29 @@ function MobileLinks({ items }: { items: { label: string; href: string; note?: s
   );
 }
 
-function MobileSheet({ open, close, isPsd }: { open: boolean; close: () => void; isPsd: boolean }) {
+const PATIENT_PORTAL_URL = "https://survey.myesatherapist.com/esa/login/";
+
+function PatientPortalButton({ className }: { className?: string }) {
+  return (
+    <CtaButton href={PATIENT_PORTAL_URL} showIcon={false} className={className}>
+      Patient Portal
+    </CtaButton>
+  );
+}
+
+function MobileSheet({
+  open,
+  close,
+  isPsd,
+  onStatePage,
+  onScrollToForm,
+}: {
+  open: boolean;
+  close: () => void;
+  isPsd: boolean;
+  onStatePage: boolean;
+  onScrollToForm: () => void;
+}) {
   const [section, setSection] = useState<MenuKey | null>("letters");
   const { q, setQ, groups } = useStateFilter();
   const toggle = (k: MenuKey) => setSection((s) => (s === k ? null : k));
@@ -156,22 +178,24 @@ function MobileSheet({ open, close, isPsd }: { open: boolean; close: () => void;
             <ClipboardCheck aria-hidden className="size-[18px]" /> Check My Eligibility, Free
           </button>
         )}
-        {!isPsd && (
-          <a
-            href="https://survey.myesatherapist.com/esa/login/"
-            onClick={close}
-            className="cta3d cta3d--outline flex h-[50px] w-full items-center justify-center text-base"
-          >
-            Patient Portal
-          </a>
-        )}
+        <a
+          href={PATIENT_PORTAL_URL}
+          onClick={close}
+          className="cta3d cta3d--outline flex h-[50px] w-full items-center justify-center text-base"
+        >
+          Patient Portal
+        </a>
         <CtaButton
-          href="#pricing"
+          href={onStatePage ? undefined : "#pricing"}
           centerLabel
-          forceStateModal
+          stateModal={onStatePage ? false : undefined}
+          forceStateModal={!onStatePage}
           letter={isPsd ? "psd" : "esa"}
           className="w-full !h-[54px] !text-[16px]"
-          onClick={close}
+          onClick={() => {
+            if (onStatePage) onScrollToForm();
+            close();
+          }}
         >
           {isPsd ? "Start Your Consultation" : "Start Your ESA Evaluation"}
         </CtaButton>
@@ -193,12 +217,16 @@ export function Header() {
   const [menu, setMenu] = useState<MenuKey | null>(null);
   const [sheet, setSheet] = useState(false);
   const headerRef = useRef<HTMLElement>(null);
+  const pendingFormScroll = useRef(false);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const pathname = usePathname();
 
   const isPsd = pathname === "/psd-letter/";
   const isDoctors = pathname === "/esa-doctors/";
   const isLegalReviewer = pathname?.includes("legal-reviewer") || pathname?.includes("/reviewer");
+  // State pages already show the short evaluation form. The header button
+  // scrolls to it there. Every other page still opens the state picker.
+  const onStatePage = isStateLetterPage(pathname || "");
 
   const close = useCallback(() => {
     setMenu(null);
@@ -257,7 +285,12 @@ export function Header() {
         header.style.position = "";
         header.style.inset = "";
       }
-      window.scrollTo(0, scrollY);
+      if (pendingFormScroll.current) {
+        pendingFormScroll.current = false;
+        requestAnimationFrame(() => scrollToStateHeroForm());
+      } else {
+        window.scrollTo(0, scrollY);
+      }
     };
   }, [sheet]);
 
@@ -331,6 +364,7 @@ export function Header() {
           </nav>
 
           <div className="hidden shrink-0 items-center gap-5 lg:flex">
+            <PatientPortalButton className="h-[52px] w-auto px-5 text-[16px] xl:px-6" />
             {isPsd ? (
               <CtaButton href="#pricing" className="h-[52px] w-auto px-6 text-[16px]">
                 Start Your Consultation
@@ -340,27 +374,21 @@ export function Header() {
                 Start Your ESA Evaluation
               </CtaButton>
             ) : (
-              <>
-                <CtaButton
-                  href="https://survey.myesatherapist.com/esa/login/"
-                  showIcon={false}
-                  className="h-[52px] w-auto px-5 text-[16px] xl:px-6"
-                >
-                  Patient Portal
-                </CtaButton>
-                <CtaButton href="#pricing" forceStateModal className="h-[52px] w-auto text-[16px]">
-                  Start Your ESA Evaluation
-                </CtaButton>
-              </>
+              <CtaButton href="#pricing" forceStateModal={!onStatePage} className="h-[52px] w-auto text-[16px]">
+                Start Your ESA Evaluation
+              </CtaButton>
             )}
           </div>
 
           <div className="flex shrink-0 items-center gap-1.5 lg:hidden">
+            <span className="hidden sm:inline-flex">
+              <PatientPortalButton className="!h-11 w-auto !px-4 !text-base" />
+            </span>
             {!sheet && (
               <CtaButton
                 variant="accent"
                 letter={isPsd ? "psd" : "esa"}
-                forceStateModal
+                forceStateModal={!onStatePage}
                 className="!h-11 w-auto !gap-1.5 !px-4 !text-base [&_.cta-arrow]:!size-4"
               >
                 Start Evaluation
@@ -399,7 +427,15 @@ export function Header() {
           </div>
         </div>
 
-        <MobileSheet open={sheet} close={close} isPsd={isPsd} />
+        <MobileSheet
+          open={sheet}
+          close={close}
+          isPsd={isPsd}
+          onStatePage={onStatePage}
+          onScrollToForm={() => {
+            pendingFormScroll.current = true;
+          }}
+        />
       </header>
       <BreadcrumbBar />
     </>

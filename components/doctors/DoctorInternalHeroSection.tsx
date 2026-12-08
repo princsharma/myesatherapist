@@ -71,7 +71,7 @@ export function DoctorInternalHeroSection({ doctor }: DoctorInternalHeroSectionP
           media="(max-width: 639px)"
           quality={90}
           src="/hero-image-for-mobile-all.webp"
-          alt=""
+          alt="Soft cream background"
           fill
           className="object-cover object-top"
           sizes="(max-width: 639px) 100vw, 1px"

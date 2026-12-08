@@ -65,13 +65,19 @@ export function EsaLawsFaqSection() {
             {ESA_LAWS_FAQS.map((faq, idx) => {
               const isOpen = openIdx === idx;
               return (
-                <div key={idx} className="w-full rounded-[20px] overflow-hidden shadow-sm transition-all duration-200">
-                  <button
-                    type="button"
-                    onClick={() => setOpenIdx(isOpen ? null : idx)}
-                    className="w-full min-h-[58px] sm:min-h-[68px] xl:min-h-[74px] flex items-stretch text-left rounded-[20px] overflow-hidden transition-all duration-200 relative cursor-pointer"
+                <details key={idx} open={isOpen} className="w-full rounded-[20px] overflow-hidden shadow-sm transition-all duration-200">
+                  <summary
+                    onClick={(event) => {
+                      event.preventDefault();
+                      const details = event.currentTarget.parentElement;
+                      if (details instanceof HTMLDetailsElement) details.open = !isOpen;
+                      const next = isOpen ? null : idx;
+                      requestAnimationFrame(() => {
+                        window.setTimeout(() => setOpenIdx(next), 0);
+                      });
+                    }}
+                    className="w-full min-h-[58px] sm:min-h-[68px] xl:min-h-[74px] flex items-stretch text-left rounded-[20px] overflow-hidden transition-all duration-200 relative cursor-pointer list-none [&::-webkit-details-marker]:hidden"
                     style={{ backgroundImage: TEAL_GRADIENT }}
-                    aria-expanded={isOpen}
                   >
                     <div className="w-[56px] sm:w-[68px] xl:w-[78px] shrink-0 bg-accent flex items-center justify-center font-sans font-extrabold text-lg sm:text-xl xl:text-[28px] text-[#29515B] leading-none rounded-l-[20px] self-stretch">
                       {faq.num}
@@ -90,15 +96,12 @@ export function EsaLawsFaqSection() {
                         </svg>
                       </span>
                     </div>
-                  </button>
+                  </summary>
 
-                  <div
-                    hidden={!isOpen}
-                    className="bg-white px-5 sm:px-7 py-4 sm:py-5 font-sans font-medium text-[16px] leading-[26px] border border-primary/10 border-t-0 rounded-b-[20px] animate-fadeIn"
-                  >
+                  <div className="bg-white px-5 sm:px-7 py-4 sm:py-5 font-sans font-medium text-[16px] leading-[26px] border border-primary/10 border-t-0 rounded-b-[20px]">
                     {faq.a}
                   </div>
-                </div>
+                </details>
               );
             })}
           </div>

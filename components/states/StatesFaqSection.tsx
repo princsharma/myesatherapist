@@ -95,7 +95,12 @@ export function StatesFaqSection() {
                   <summary
                     onClick={(event) => {
                       event.preventDefault();
-                      toggleFaq(faq.id);
+                      const details = event.currentTarget.parentElement;
+                      if (details instanceof HTMLDetailsElement) details.open = !isOpen;
+                      const id = faq.id;
+                      requestAnimationFrame(() => {
+                        window.setTimeout(() => toggleFaq(id), 0);
+                      });
                     }}
                     className="w-full flex items-center justify-between p-4 sm:p-5 text-left cursor-pointer gap-4 group list-none [&::-webkit-details-marker]:hidden"
                   >

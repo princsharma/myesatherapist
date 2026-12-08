@@ -38,6 +38,7 @@ const EVALUATION_CTA_LABELS = new Set([
   "book an online esa evaluation",
   "apply my esa letter",
   // Current wording (components/common/ctaCopy.ts)
+  "start evaluation",
   "start my esa evaluation",
   "start my evaluation",
   "start my psd evaluation",
@@ -57,7 +58,7 @@ export function isEvaluationCtaLabel(label: string) {
   return EVALUATION_CTA_LABELS.has(text);
 }
 
-function isStatePage(pathname: string) {
+export function isStateLetterPage(pathname: string) {
   const match = pathname.match(/^\/esa-letter-([^/]+)\/?$/);
   return Boolean(match && STATE_INDEX_BY_SLUG[match[1]]);
 }
@@ -67,8 +68,8 @@ function documentZoom() {
   return Number.isFinite(raw) && raw > 0 ? raw : 1;
 }
 
-function scrollToStateHeroForm() {
-  if (!isStatePage(window.location.pathname)) return false;
+export function scrollToStateHeroForm() {
+  if (!isStateLetterPage(window.location.pathname)) return false;
   const forms = Array.from(document.querySelectorAll<HTMLElement>("[data-state-hero-form]"));
   const form = forms.find((el) => {
     const rect = el.getBoundingClientRect();
