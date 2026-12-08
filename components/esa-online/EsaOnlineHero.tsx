@@ -77,7 +77,7 @@ export function EsaOnlineHero({
                   media="(max-width: 639px)"
                   quality={90}
                   src={imageMobile!}
-                  alt=""
+                  alt={imageMobile?.includes("hero-image-for-mobile-all") ? "Soft cream background" : ""}
                   fill
                   className="object-cover object-top sm:hidden"
                   sizes="100vw"
@@ -127,7 +127,7 @@ export function EsaOnlineHero({
               media="(max-width: 639px)"
               quality={90}
               src={imageMobile!}
-              alt=""
+              alt={imageMobile?.includes("hero-image-for-mobile-all") ? "Soft cream background" : ""}
               fill
               className="object-cover object-top sm:hidden"
               sizes="(max-width: 639px) 100vw, 1px"

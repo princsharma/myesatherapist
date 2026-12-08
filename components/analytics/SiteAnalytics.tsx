@@ -45,22 +45,25 @@ export function SiteAnalytics() {
     function onClick(event: MouseEvent) {
       const element = (event.target as Element | null)?.closest("a, button");
       if (!element) return;
-      const href = element.getAttribute("href") || "";
-      const label = labelOf(element);
-      const marked = element.getAttribute("data-event");
+      const pagePath = window.location.pathname;
+      window.setTimeout(() => {
+        const href = element.getAttribute("href") || "";
+        const label = labelOf(element);
+        const marked = element.getAttribute("data-event");
 
-      if (marked === "cta_click") {
-        push({ event: "cta_click", link_text: label, link_url: href, page_path: window.location.pathname });
-      }
-      if (href.startsWith("tel:")) {
-        push({ event: "phone_click", link_text: label, link_url: href, page_path: window.location.pathname });
-      }
-      if (href.startsWith("mailto:")) {
-        push({ event: "email_click", link_text: label, link_url: href, page_path: window.location.pathname });
-      }
-      if (/^https?:\/\//.test(href) && !href.includes("myesatherapist.")) {
-        push({ event: "outbound_click", link_text: label, link_url: href, page_path: window.location.pathname });
-      }
+        if (marked === "cta_click") {
+          push({ event: "cta_click", link_text: label, link_url: href, page_path: pagePath });
+        }
+        if (href.startsWith("tel:")) {
+          push({ event: "phone_click", link_text: label, link_url: href, page_path: pagePath });
+        }
+        if (href.startsWith("mailto:")) {
+          push({ event: "email_click", link_text: label, link_url: href, page_path: pagePath });
+        }
+        if (/^https?:\/\//.test(href) && !href.includes("myesatherapist.")) {
+          push({ event: "outbound_click", link_text: label, link_url: href, page_path: pagePath });
+        }
+      }, 0);
     }
 
     document.addEventListener("click", onClick);

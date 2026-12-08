@@ -25,8 +25,9 @@ function StarRating() {
 }
 
 export function TrustpilotReviewsSection() {
-  const rowOne = TRUSTPILOT_REVIEWS.slice(0, 3);
-  const rowTwo = TRUSTPILOT_REVIEWS.slice(3, 6);
+  const rows = Array.from({ length: Math.ceil(TRUSTPILOT_REVIEWS.length / 3) }, (_, index) =>
+    TRUSTPILOT_REVIEWS.slice(index * 3, index * 3 + 3),
+  );
 
   return (
     <section id="trustpilot-reviews" className="w-full bg-background py-16 lg:py-24">
@@ -38,17 +39,16 @@ export function TrustpilotReviewsSection() {
         </div>
 
         <div className="flex flex-col items-center gap-10 lg:gap-[68px]">
-          <div className="grid w-full max-w-[1281px] grid-cols-1 items-stretch gap-8 md:grid-cols-2 lg:grid-cols-3 lg:gap-6 xl:gap-[24px]">
-            {rowOne.map((review) => (
-              <ReviewCard key={review.id} review={review} />
-            ))}
-          </div>
-
-          <div className="grid w-full max-w-[1281px] grid-cols-1 items-stretch gap-8 md:grid-cols-2 lg:grid-cols-3 lg:gap-6 xl:gap-[24px]">
-            {rowTwo.map((review) => (
-              <ReviewCard key={review.id} review={review} />
-            ))}
-          </div>
+          {rows.map((row) => (
+            <div
+              key={row[0]?.id}
+              className="grid w-full max-w-[1281px] grid-cols-1 items-stretch gap-8 md:grid-cols-2 lg:grid-cols-3 lg:gap-6 xl:gap-[24px]"
+            >
+              {row.map((review) => (
+                <ReviewCard key={review.id} review={review} />
+              ))}
+            </div>
+          ))}
         </div>
       </div>
     </section>

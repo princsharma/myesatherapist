@@ -36,7 +36,7 @@ export function BlogHeroSection({
             media="(max-width: 1023px)"
             quality={90}
             src="/hero-image-for-mobile-all.webp"
-            alt=""
+            alt="Soft cream background"
             fill
             className="object-cover object-top"
             sizes="100vw"

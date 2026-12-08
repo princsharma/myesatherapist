@@ -848,7 +848,7 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
     ],
     introImage: {
       src: "/blog-images/can-landlord-contact-therapist-verify-esa-letter/tenant-on-phone-with-esa-letter.webp",
-      alt: "",
+      alt: "A tenant on the phone beside his dog, with an ESA letter on the table",
       width: 1600,
       height: 900,
       fullWidth: true,

@@ -99,7 +99,12 @@ export function BlogFaqSection({
               <summary
                 onClick={(event) => {
                   event.preventDefault();
-                  setOpenIdx(isOpen ? null : idx);
+                  const details = event.currentTarget.parentElement;
+                  if (details instanceof HTMLDetailsElement) details.open = !isOpen;
+                  const next = isOpen ? null : idx;
+                  requestAnimationFrame(() => {
+                    window.setTimeout(() => setOpenIdx(next), 0);
+                  });
                 }}
                 className="w-full min-h-[64px] sm:min-h-[74px] px-6 sm:px-8 py-4 sm:py-[19px] flex items-center justify-between text-left rounded-[20px] transition-all duration-200 cursor-pointer group list-none [&::-webkit-details-marker]:hidden"
                 style={{ backgroundImage: TEAL_GRADIENT }}

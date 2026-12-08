@@ -46,8 +46,12 @@ export function RoutePrefetch() {
       hovered = path;
       window.clearTimeout(hoverTimer);
       hoverTimer = window.setTimeout(() => {
-        if (hovered === path) prefetch(path);
-      }, 160);
+        const run = () => {
+          if (hovered === path) prefetch(path);
+        };
+        if (window.requestIdleCallback) window.requestIdleCallback(run, { timeout: 1200 });
+        else run();
+      }, 300);
     };
     document.addEventListener("pointerover", onPointerOver, true);
     return () => {

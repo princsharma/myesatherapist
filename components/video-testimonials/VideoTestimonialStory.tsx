@@ -46,7 +46,7 @@ export function VideoTestimonialStory({ story }: { story: VideoTestimonial }) {
     <article>
       <section className="relative overflow-hidden bg-background">
         <div className="pointer-events-none absolute inset-0" aria-hidden="true">
-          <Image src="/hero-image-for-mobile-all.webp" alt="" fill priority className="object-cover" sizes="100vw" />
+          <Image src="/hero-image-for-mobile-all.webp" alt="Soft cream background" fill priority className="object-cover" sizes="100vw" />
         </div>
 
         <div className="relative z-10 mx-auto flex w-full max-w-[1040px] flex-col items-center gap-8 px-4 pb-8 pt-6 text-center sm:px-8 sm:pb-10 sm:pt-8 lg:max-w-[1180px] lg:flex-row lg:items-center lg:gap-12 lg:pb-10 lg:pt-8 lg:text-left">
@@ -80,7 +80,7 @@ export function VideoTestimonialStory({ story }: { story: VideoTestimonial }) {
               <div className="relative aspect-[9/16] overflow-hidden rounded-[22px] bg-[#1c3d4e] lg:aspect-video">
                 <Image
                   src={story.thumbnail}
-                  alt=""
+                  alt={`${story.name} video testimonial`}
                   fill
                   className="hidden scale-110 object-cover opacity-70 blur-md lg:block"
                   sizes="560px"
@@ -146,7 +146,7 @@ export function VideoTestimonialStory({ story }: { story: VideoTestimonial }) {
                   <div className="relative h-[220px] bg-slate-900">
                     <Image
                       src={item.thumbnail}
-                      alt=""
+                      alt={`${item.name} video testimonial`}
                       fill
                       quality={90}
                       className="object-cover object-center"

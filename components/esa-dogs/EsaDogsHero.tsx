@@ -38,7 +38,7 @@ export function EsaDogsHero() {
       <div className="pointer-events-none absolute inset-0 hidden lg:block" aria-hidden="true">
         <Image
           src="/esa-dogs/hero.webp"
-          alt=""
+          alt="Woman in a green sweater hugging a golden retriever on a couch"
           fill
           priority
           quality={90}
@@ -71,7 +71,7 @@ export function EsaDogsHero() {
                 aria-label={selectedState ? `Selected state ${stateLabel}` : "Select your State"}
                 className="flex h-[52px] w-[259px] items-center gap-3 rounded-full border border-primary bg-background px-6 shadow-[0px_1px_2px_rgba(0,0,0,0.15)]"
               >
-                <Image src="/esa-icons/icon-37.svg" alt="" width={24} height={24} unoptimized />
+                <Image src="/esa-icons/icon-37.svg" alt="Location" width={24} height={24} unoptimized />
                 <span className="flex-1 truncate text-left font-sans text-primary">{stateLabel}</span>
                 <ChevronDown className={`h-4 w-4 shrink-0 text-primary transition-transform ${isDropdownOpen ? "rotate-180" : ""}`} />
               </button>
@@ -111,7 +111,7 @@ export function EsaDogsHero() {
         <div className="relative mt-8 h-[280px] overflow-hidden rounded-[24px] sm:h-[420px] lg:hidden">
           <Image
             src="/esa-dogs/hero.webp"
-            alt="Woman sitting with her golden retriever"
+            alt="Woman in a green sweater hugging a golden retriever on a couch"
             fill
             priority
             quality={90}

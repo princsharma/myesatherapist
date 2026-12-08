@@ -39,7 +39,7 @@ export function EsaLawsStateHero({
               media="(max-width: 639px)"
               quality={90}
               src="/hero-image-for-mobile-all.webp"
-              alt=""
+              alt="Soft cream background"
               fill
               className="sm:hidden object-cover object-top"
               sizes="100vw"

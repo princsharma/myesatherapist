@@ -78,7 +78,7 @@ export function HeroSection() {
             media={image.media}
             quality={90}
             src={image.src}
-            alt=""
+            alt={image.src.includes("hero-image-for-mobile-all") ? "Soft cream background" : ""}
             fill
             className={image.className}
             sizes={image.sizes}

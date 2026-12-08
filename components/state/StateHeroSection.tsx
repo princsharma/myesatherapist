@@ -337,7 +337,7 @@ export function StateHeroSection({ data }: { data: StateData }) {
           media="(max-width: 639px)"
           quality={90}
           src="/hero-image-for-mobile-all.webp"
-          alt=""
+          alt="Soft cream background"
           fill
           className="object-cover object-top sm:hidden"
           sizes="(max-width: 639px) 100vw, 1px"
