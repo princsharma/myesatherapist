@@ -463,7 +463,7 @@ export function BlogArticleContent({ article, variant = "classic" }: BlogArticle
                         <td className="px-4 sm:px-6 py-4 sm:py-[18px] text-base sm:text-base leading-[1.5] text-body-text border border-[#e3e9eb] align-top">
                           {row.cannotDeny}
                         </td>
-                        {sec.comparisonTable.col3Header ? (
+                        {sec.comparisonTable?.col3Header ? (
                           <td className="px-4 sm:px-6 py-4 sm:py-[18px] text-base sm:text-base leading-[1.5] text-body-text border border-[#e3e9eb] align-top">
                             {row.third}
                           </td>
