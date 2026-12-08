@@ -11,6 +11,14 @@ const SITE = "https://myesatherapist.com";
 
 // datePublished / dateModified as published on the live WordPress site (Nov 2026).
 export const WP_POST_DATES: Record<string, { published: string; modified: string }> = {
+  "emotional-support-cat-training": { published: "2026-12-07", modified: "2026-12-07" },
+  "is-esa-letter-worth-it": { published: "2026-12-07", modified: "2026-12-07" },
+  "esa-public-access-rights": { published: "2026-12-07", modified: "2026-12-07" },
+  "esa-letter-from-your-therapist": { published: "2026-12-07", modified: "2026-12-07" },
+  "esa-letter-scams": { published: "2026-12-07", modified: "2026-12-07" },
+  "30-day-esa-letter-rule": { published: "2026-12-07", modified: "2026-12-07" },
+  "how-to-socialize-your-esa": { published: "2026-12-07", modified: "2026-12-07" },
+  "can-landlord-contact-therapist-verify-esa-letter": { published: "2026-12-07", modified: "2026-12-07" },
   "esa-for-social-anxiety": { published: "2026-11-27", modified: "2026-11-27" },
   "esa-for-panic-disorder": { published: "2026-11-27", modified: "2026-11-27" },
   "esa-for-grief-and-bereavement": { published: "2026-11-27", modified: "2026-11-27" },

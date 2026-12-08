@@ -97,6 +97,14 @@ const SIZES: Record<string, [number, number]> = {
   "blog-esa-for-social-anxiety": [1200, 630],
   "blog-esa-for-panic-disorder": [1200, 630],
   "blog-esa-for-grief-and-bereavement": [1200, 630],
+  "blog-how-to-socialize-your-esa": [1200, 630],
+  "blog-can-landlord-contact-therapist-verify-esa-letter": [1200, 630],
+  "blog-30-day-esa-letter-rule": [1200, 630],
+  "blog-esa-letter-scams": [1200, 630],
+  "blog-esa-public-access-rights": [1200, 630],
+  "blog-esa-letter-from-your-therapist": [1200, 630],
+  "blog-emotional-support-cat-training": [1200, 630],
+  "blog-is-esa-letter-worth-it": [1200, 630],
 };
 
 const PATHS: Record<string, string> = {
@@ -141,6 +149,14 @@ const PATHS: Record<string, string> = {
   "blog-esa-for-social-anxiety": "/images/blog/og/esa-for-social-anxiety.webp",
   "blog-esa-for-panic-disorder": "/images/blog/og/esa-for-panic-disorder.webp",
   "blog-esa-for-grief-and-bereavement": "/images/blog/og/esa-for-grief-and-bereavement.webp",
+  "blog-how-to-socialize-your-esa": "/images/blog/og/how-to-socialize-your-esa.webp",
+  "blog-can-landlord-contact-therapist-verify-esa-letter": "/images/blog/og/can-landlord-contact-therapist-verify-esa-letter.webp",
+  "blog-30-day-esa-letter-rule": "/images/blog/og/30-day-esa-letter-rule.webp",
+  "blog-esa-letter-scams": "/images/blog/og/esa-letter-scams.webp",
+  "blog-esa-public-access-rights": "/images/blog/og/esa-public-access-rights.webp",
+  "blog-esa-letter-from-your-therapist": "/images/blog/og/esa-letter-from-your-therapist.webp",
+  "blog-emotional-support-cat-training": "/images/blog/og/emotional-support-cat-training.webp",
+  "blog-is-esa-letter-worth-it": "/images/blog/og/is-esa-letter-worth-it.webp",
 };
 
 function imagePath(key: string) {

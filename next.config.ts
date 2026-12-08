@@ -15,6 +15,9 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   trailingSlash: true,
+  // Phones and other computers on this Wi-Fi open the dev server by its 192.168
+  // address. Without this, Next blocks those requests and the browser gets a 504.
+  allowedDevOrigins: ["192.168.1.23", "192.168.1.10"],
   async headers() {
     const noindex = [{ key: "X-Robots-Tag", value: "noindex, nofollow" }];
     // Before launch everything is noindex. After launch only the real domain is

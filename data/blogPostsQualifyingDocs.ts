@@ -6,7 +6,7 @@ const EVALUATION_HREF = "https://myesatherapist.videovisitmd.com/f/vshop-signIN?
 const allyson = {
   name: "Allyson Valley",
   title: "Mental Health Writer & Research Contributor",
-  credentials: "Licensed Professional Counselor (LPC-MHSP)",
+  credentials: "Ph.D., LPC",
   image: "/blogs/blogs-trustbar-author.webp",
   bio: "I’m a Licensed Professional Counselor (LPC-MHSP), Ph.D. in Counselor Education & Supervision, with over six years of experience leading and delivering care across crisis services, behavioral health programs, and healthcare systems.",
   role: "Written by",
@@ -195,7 +195,7 @@ export const QUALIFYING_DOC_POSTS: BlogArticle[] = [
       },
     ],
     faqSectionTitle: "Frequently Asked Questions",
-    faqSectionSubtitle: "",
+    faqSectionSubtitle: "Find quick answers about ESA eligibility for social anxiety, evaluation requirements, potential benefits, and housing rights.",
     faqSectionId: "faqs",
     finalThoughts: {
       id: "inconclusion",
@@ -360,7 +360,7 @@ export const QUALIFYING_DOC_POSTS: BlogArticle[] = [
       },
     ],
     faqSectionTitle: "Frequently Asked Questions",
-    faqSectionSubtitle: "",
+    faqSectionSubtitle: "Find quick answers about ESA eligibility for panic disorder, evaluation requirements, emotional support benefits, and housing protections.",
     faqSectionId: "faqs",
     finalThoughts: {
       id: "bottomline",
@@ -566,7 +566,7 @@ export const QUALIFYING_DOC_POSTS: BlogArticle[] = [
       },
     ],
     faqSectionTitle: "Frequently Asked Questions",
-    faqSectionSubtitle: "",
+    faqSectionSubtitle: "Find quick answers about ESA eligibility for grief and bereavement, emotional support benefits, evaluation requirements, and housing protections.",
     faqSectionId: "faqs",
     bottomCta,
   },

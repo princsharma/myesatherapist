@@ -46,14 +46,23 @@ export function BlogArticleContent({ article, variant = "classic" }: BlogArticle
       }
 
       if (linkText && linkUrl) {
+        const linkClass = "text-[#8A6A0B] font-semibold hover:underline transition-colors";
         parts.push(
-          <Link
-            key={`${matchIndex}-${linkUrl}`}
-            href={linkUrl}
-            className="text-[#8A6A0B] font-semibold hover:underline transition-colors"
-          >
-            {linkText}
-          </Link>
+          /^https?:\/\//i.test(linkUrl) ? (
+            <a
+              key={`${matchIndex}-${linkUrl}`}
+              href={linkUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={linkClass}
+            >
+              {linkText}
+            </a>
+          ) : (
+            <Link key={`${matchIndex}-${linkUrl}`} href={linkUrl} className={linkClass}>
+              {linkText}
+            </Link>
+          ),
         );
       } else if (boldText) {
         parts.push(
@@ -419,18 +428,26 @@ export function BlogArticleContent({ article, variant = "classic" }: BlogArticle
                 <table className="w-full border-collapse font-sans text-left">
                   <thead>
                     <tr>
-                      <th className="bg-[#134c5f] text-center px-4 sm:px-6 py-4 sm:py-5 border-r border-b border-white/15 w-1/2">
+                      <th className="bg-[#134c5f] text-center px-4 sm:px-6 py-4 sm:py-5 border-r border-b border-white/15">
                         <h3 className="heading-h3 font-heading font-normal text-white m-0">
                           {sec.comparisonTable.col1Header}
                         </h3>
                         <span className="block w-9 h-[3px] bg-[#efbf2f] mx-auto mt-2 rounded-[2px]" />
                       </th>
-                      <th className="bg-[#134c5f] text-center px-4 sm:px-6 py-4 sm:py-5 border-b border-white/15 w-1/2">
+                      <th className="bg-[#134c5f] text-center px-4 sm:px-6 py-4 sm:py-5 border-r border-b border-white/15">
                         <h3 className="heading-h3 font-heading font-normal text-white m-0">
                           {sec.comparisonTable.col2Header}
                         </h3>
                         <span className="block w-9 h-[3px] bg-[#efbf2f] mx-auto mt-2 rounded-[2px]" />
                       </th>
+                      {sec.comparisonTable.col3Header ? (
+                        <th className="bg-[#134c5f] text-center px-4 sm:px-6 py-4 sm:py-5 border-b border-white/15">
+                          <h3 className="heading-h3 font-heading font-normal text-white m-0">
+                            {sec.comparisonTable.col3Header}
+                          </h3>
+                          <span className="block w-9 h-[3px] bg-[#efbf2f] mx-auto mt-2 rounded-[2px]" />
+                        </th>
+                      ) : null}
                     </tr>
                   </thead>
                   <tbody>
@@ -446,6 +463,11 @@ export function BlogArticleContent({ article, variant = "classic" }: BlogArticle
                         <td className="px-4 sm:px-6 py-4 sm:py-[18px] text-base sm:text-base leading-[1.5] text-body-text border border-[#e3e9eb] align-top">
                           {row.cannotDeny}
                         </td>
+                        {sec.comparisonTable?.col3Header ? (
+                          <td className="px-4 sm:px-6 py-4 sm:py-[18px] text-base sm:text-base leading-[1.5] text-body-text border border-[#e3e9eb] align-top">
+                            {row.third}
+                          </td>
+                        ) : null}
                       </tr>
                     ))}
                   </tbody>
@@ -669,22 +691,22 @@ export function BlogArticleContent({ article, variant = "classic" }: BlogArticle
           <div id="frequently-asked-questions" className="scroll-mt-28" />
           {v2 ? (
             <div>
-              <h2 className="heading-h2 text-primary">Frequently Asked Questions About This ESA Topic</h2>
+              <h2 className="heading-h2 text-primary">Frequently Asked Questions</h2>
               <p className="body-text mt-3 text-body-text">{article.faqSectionSubtitle || "Answers from this article about eligibility, housing, and the evaluation."}</p>
               <div className="mt-6 divide-y divide-primary/10 border-y border-primary/10">
                 {article.faqs.map((f, i) => (
-                  <FaqRow key={i} num={String(i + 1).padStart(2, "0")} q={f.q} a={f.a} open={openFaq === i} onToggle={() => setOpenFaq(openFaq === i ? null : i)} />
+                  <FaqRow key={i} num={String(i + 1).padStart(2, "0")} q={f.q} a={renderFormattedText(f.a)} open={openFaq === i} onToggle={() => setOpenFaq(openFaq === i ? null : i)} />
                 ))}
               </div>
             </div>
           ) : (
           <BlogFaqSection
-            title="Frequently Asked Questions About This ESA Topic"
+            title="Frequently Asked Questions"
             subtitle={
               article.faqSectionSubtitle ||
               "Answers from this article about eligibility, housing, and the evaluation."
             }
-            faqs={article.faqs}
+            faqs={article.faqs.map((f) => ({ ...f, a: renderFormattedText(f.a) }))}
           />
           )}
         </div>

@@ -64,7 +64,13 @@ export default function ContributorsPage() {
       <main className="flex-1">
         <EsaOnlineHero
           title="Meet Our Contributors"
-          description="Our contributors combine professional expertise, clinical knowledge, and thoughtful insights to create reliable content that helps readers make informed decisions about emotional support animals."
+          description={
+            <>
+              <span className="sm:block sm:whitespace-nowrap">Our contributors combine professional expertise, clinical skill,</span>{" "}
+              <span className="sm:block sm:whitespace-nowrap">and thoughtful insights to create reliable content that helps</span>{" "}
+              <span className="sm:block sm:whitespace-nowrap">readers make informed decisions about ESAs.</span>
+            </>
+          }
           buttonText="Explore The Team"
           buttonHref="#authors"
           image="/contributors/contributor-hero-desktop.webp"
@@ -72,6 +78,8 @@ export default function ContributorsPage() {
           imageTablet="/contributors/contributors-herosection-tablet.webp"
           imageAlt="Legal reviewers at a desk with books on disability rights and tenant protections"
           desktopHeight={632}
+          contentClassName="max-w-[320px] sm:max-w-[680px]"
+          descriptionClassName="max-w-[320px] sm:max-w-[680px]"
         />
 
         <ContributorsSection
