@@ -691,7 +691,7 @@ export function BlogArticleContent({ article, variant = "classic" }: BlogArticle
           <div id="frequently-asked-questions" className="scroll-mt-28" />
           {v2 ? (
             <div>
-              <h2 className="heading-h2 text-primary">Frequently Asked Questions About This ESA Topic</h2>
+              <h2 className="heading-h2 text-primary">Frequently Asked Questions</h2>
               <p className="body-text mt-3 text-body-text">{article.faqSectionSubtitle || "Answers from this article about eligibility, housing, and the evaluation."}</p>
               <div className="mt-6 divide-y divide-primary/10 border-y border-primary/10">
                 {article.faqs.map((f, i) => (
@@ -701,7 +701,7 @@ export function BlogArticleContent({ article, variant = "classic" }: BlogArticle
             </div>
           ) : (
           <BlogFaqSection
-            title="Frequently Asked Questions About This ESA Topic"
+            title="Frequently Asked Questions"
             subtitle={
               article.faqSectionSubtitle ||
               "Answers from this article about eligibility, housing, and the evaluation."
