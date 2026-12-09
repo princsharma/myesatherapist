@@ -347,19 +347,7 @@ export function catAndWorthPosts({
           paragraphs: [
             "Yes. If you qualify for an emotional support animal accommodation under the Fair Housing Act, you can avoid pet fees, deposits, or any extra costs. For someone who pays monthly fees, a one-time refundable deposit, or screening fees every 6 months, the overall cost can add up and be a heavy amount.",
           ],
-          comparisonTable: {
-            col1Header: "Expenses",
-            col2Header: "Gloria (With a Pet)",
-            col3Header: "Essie (With an Emotional Support Animal)",
-            rows: [
-              { mayDeny: "Monthly Rent", cannotDeny: "$1500", third: "$1500" },
-              { mayDeny: "One-time Pet Fees", cannotDeny: "$300", third: "$0" },
-              { mayDeny: "Refundable Pet Deposit", cannotDeny: "$250", third: "$0" },
-              { mayDeny: "Monthly Pet Fees", cannotDeny: "$40", third: "$0" },
-              { mayDeny: "First Month's Total", cannotDeny: "$2090", third: "$1500" },
-              { mayDeny: "Total After 12 Months", cannotDeny: "$19030", third: "$18000" },
-            ],
-          },
+          petFeeCalculator: true,
           afterSubsectionsParagraphs: [
             "By this comparison, it is clear that the pet fees and deposits add up to a lot. In the long run, it can be a burden. However, there is an [ESA letter price](/pricing/). In the United States, it could cost anywhere between $100 and $500, depending on the provider and their process.",
             "Unlike monthly pet rent, this is generally a one-time expense. Once the evaluation is complete, there is no need to pay the same fees each month. Over the course of one year, this could make a huge difference financially.",

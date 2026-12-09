@@ -124,6 +124,8 @@ export interface BlogSection {
     rows: BlogComparisonRow[];
     keyTakeaway?: string;
   };
+  /** Interactive landlord pet-fee savings calculator. Replaces the comparison table when set. */
+  petFeeCalculator?: boolean;
 }
 
 export interface BlogFaq {
