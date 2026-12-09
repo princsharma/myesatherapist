@@ -1,6 +1,7 @@
 "use client";
 
 import { BlogCtaBanner } from "@/components/blogs/BlogCtaBanner";
+import { PetFeeCalculator } from "@/components/blogs/PetFeeCalculator";
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
@@ -422,7 +423,9 @@ export function BlogArticleContent({ article, variant = "classic" }: BlogArticle
             </div>
           )}
 
-          {sec.comparisonTable && (
+          {sec.petFeeCalculator ? <PetFeeCalculator /> : null}
+
+          {sec.comparisonTable && !sec.petFeeCalculator && (
             <div className="w-full my-8 space-y-4">
               <div className="w-full max-w-[900px] overflow-x-auto rounded-[8px] border border-[#d7dfe2] shadow-[0px_4px_16px_rgba(0,0,0,0.04)] bg-white">
                 <table className="w-full border-collapse font-sans text-left">
