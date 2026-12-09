@@ -895,3 +895,24 @@ h5, h6 { font-size: 20px !important; line-height: 28px !important; }
   .met-ear, .met-buddy-eyes { animation: none; }
   .met-chat-bubble { transition: none; transform: translateY(-50%); }
 }
+
+/* Hide legacy Tawk.to iframes via CSS instead of MutationObserver + setInterval. */
+iframe[title="Chat widget"],
+iframe[title="Visit tawk.to"] {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+/* Defer layout and paint cost for self-contained below-the-fold sections to improve TBT & INP. */
+.cv-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 600px;
+}
+
+.cv-auto-sm {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 120px;
+}

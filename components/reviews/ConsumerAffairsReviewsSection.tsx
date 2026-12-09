@@ -1,5 +1,3 @@
-"use client";
-
 import React from "react";
 import { InitialsAvatar } from "@/components/common/InitialsAvatar";
 import { CONSUMERAFFAIRS_REVIEWS, type CustomerReview } from "@/data/trustpilotReviews";

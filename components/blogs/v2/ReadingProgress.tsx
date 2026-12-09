@@ -6,18 +6,25 @@ import { useEffect, useState } from "react";
 export function ReadingProgress({ targetId = "article-body" }: { targetId?: string }) {
   const [pct, setPct] = useState(0);
   useEffect(() => {
-    const onScroll = () => {
+    let raf = 0;
+    const measure = () => {
+      raf = 0;
       const el = document.getElementById(targetId);
       if (!el) return;
       const r = el.getBoundingClientRect();
       const total = r.height - window.innerHeight * 0.6;
       const done = Math.min(Math.max(-r.top + window.innerHeight * 0.2, 0), total);
-      setPct(total > 0 ? Math.round((done / total) * 100) : 0);
+      const next = total > 0 ? Math.round((done / total) * 100) : 0;
+      setPct((prev) => (prev === next ? prev : next));
     };
-    onScroll();
+    const onScroll = () => {
+      if (!raf) raf = window.requestAnimationFrame(measure);
+    };
+    measure();
     window.addEventListener("scroll", onScroll, { passive: true });
-    window.addEventListener("resize", onScroll);
+    window.addEventListener("resize", onScroll, { passive: true });
     return () => {
+      if (raf) window.cancelAnimationFrame(raf);
       window.removeEventListener("scroll", onScroll);
       window.removeEventListener("resize", onScroll);
     };

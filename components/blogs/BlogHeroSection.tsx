@@ -1,5 +1,3 @@
-"use client";
-
 import React from "react";
 import { BreakpointImage } from "@/components/common/BreakpointImage";
 
@@ -22,7 +20,7 @@ export function BlogHeroSection({
         <BreakpointImage
           media="(min-width: 1024px)"
           quality={90}
-          src="/blogs/blog_hero_section_innteralpage.png"
+          src="/blogs/blog_hero_section_innteralpage.webp"
           alt=""
           fill
           className="object-cover object-center"

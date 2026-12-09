@@ -1,9 +1,7 @@
-"use client";
-
-import React, { useState } from "react";
-import { ArrowRight, Brain, CalendarDays, CircleCheck, HeartHandshake, Info, MapPin, PawPrint, Stethoscope, UserRound } from "lucide-react";
+import React from "react";
+import { Brain, CalendarDays, CircleCheck, HeartHandshake, Info, MapPin, PawPrint, Stethoscope, UserRound } from "lucide-react";
 import { StateData } from "@/data/statesData";
-import { openEsaEligibilityChecker } from "@/components/common/evaluationCta";
+import { EligibilityCheckerButton, ExpandableImportantNote } from "@/components/state/StateEligibilityClient";
 
 /**
  * Eligibility section split into who may qualify (personal criteria) and what the
@@ -44,7 +42,6 @@ const DEFAULT_ITEMS = (stateName: string) => [
 ];
 
 export function StateEligibilityPanels({ data }: { data: StateData }) {
-  const [open, setOpen] = useState(false);
   const stateName = data.name;
   const items = data.requirementsItems && data.requirementsItems.length > 0 ? data.requirementsItems : DEFAULT_ITEMS(stateName);
   const steps = items.filter((i) => PROCESS.test(i)).sort((a, b) => stepRank(a) - stepRank(b));
@@ -110,32 +107,10 @@ export function StateEligibilityPanels({ data }: { data: StateData }) {
           {noteBody && (
             <div className="flex min-w-0 flex-1 items-start gap-3">
               <Info aria-hidden className="mt-0.5 size-5 shrink-0 text-[#8A6A12]" />
-              <div className="min-w-0 font-sans text-[14px] leading-[22px] text-body-text">
-                <span className={open || !longNote ? "block" : "line-clamp-2"}>
-                  <span className="font-bold text-primary">Important: </span>
-                  {noteBody}
-                </span>
-                {longNote && (
-                <button
-                  type="button"
-                  onClick={() => setOpen((v) => !v)}
-                  aria-expanded={open}
-                  className="mt-1 cursor-pointer font-bold text-primary underline decoration-accent decoration-2 underline-offset-4"
-                >
-                  {open ? "Show less" : "Read more"}
-                </button>
-                )}
-              </div>
+              <ExpandableImportantNote noteBody={noteBody} longNote={longNote} />
             </div>
           )}
-          <button
-            type="button"
-            onClick={() => openEsaEligibilityChecker()}
-            className="cta3d cta3d--gold inline-flex h-[54px] shrink-0 items-center justify-center gap-2 self-center px-6 font-sans text-[16px] lg:self-auto"
-          >
-            Check My Eligibility, Free
-            <ArrowRight aria-hidden strokeWidth={2.5} className="cta-arrow size-[18px]" />
-          </button>
+          <EligibilityCheckerButton />
         </div>
       </div>
     </section>

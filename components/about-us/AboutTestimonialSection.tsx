@@ -99,7 +99,7 @@ export function AboutTestimonialSection() {
   const current = TESTIMONIALS[activeIdx] || TESTIMONIALS[0];
 
   return (
-    <section className="w-full bg-background py-14 sm:py-16 lg:py-20 xl:py-24 overflow-hidden">
+    <section className="cv-auto w-full bg-background py-14 sm:py-16 lg:py-20 xl:py-24 overflow-hidden">
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
         
         <div className="text-center max-w-[709px] mx-auto mb-10 sm:mb-12 space-y-3 sm:space-y-4">

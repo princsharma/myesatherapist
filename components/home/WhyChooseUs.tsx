@@ -81,7 +81,7 @@ export function WhyChooseUs({
   ];
 
   return (
-    <section className={`py-16 lg:py-20 xl:py-24 ${bgColor}`}>
+    <section className={`cv-auto py-16 lg:py-20 xl:py-24 ${bgColor}`}>
       <div className="mx-auto max-w-[1279px] px-4 sm:px-6 lg:px-8">
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-12 lg:gap-5">
           <div className="relative flex flex-col justify-between overflow-hidden rounded-[28px] p-7 color-gradient sm:col-span-2 sm:p-10 lg:col-span-6 lg:row-span-2 lg:px-7">

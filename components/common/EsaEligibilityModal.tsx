@@ -31,9 +31,9 @@ const LOW_YES = {
 
 type Answer = "yes" | "no";
 
-export function EsaEligibilityModal() {
+export function EsaEligibilityModal({ defaultOpen = false }: { defaultOpen?: boolean } = {}) {
   const titleId = useId();
-  const [open, setOpen] = useState(false);
+  const [open, setOpen] = useState(defaultOpen);
   const [answers, setAnswers] = useState<Partial<Record<number, Answer>>>({});
   const [error, setError] = useState(false);
   const [showResult, setShowResult] = useState(false);
@@ -42,6 +42,11 @@ export function EsaEligibilityModal() {
   const resultRef = useRef<HTMLDivElement>(null);
   const lastFocus = useRef<HTMLElement | null>(null);
   const pendingEvaluation = useRef(false);
+
+  useEffect(() => {
+    if (defaultOpen) track("eligibility_check_start");
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   useEffect(() => {
     const onOpen = () => {

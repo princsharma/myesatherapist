@@ -9,8 +9,9 @@ type BreakpointImageProps = Omit<ImageProps, "priority" | "loading" | "fetchPrio
   preload?: boolean;
 };
 
-export function BreakpointImage({ media, alt, preload = true, quality = 90, ...rest }: BreakpointImageProps) {
-  const { props } = getImageProps({ ...rest, alt, quality, loading: "eager", fetchPriority: "high" });
+export function BreakpointImage({ media, alt, preload = true, quality = 90, unoptimized, ...rest }: BreakpointImageProps) {
+  const isTinyWebp = rest.src === "/hero-image-for-mobile-all.webp";
+  const { props } = getImageProps({ ...rest, alt, quality, unoptimized: unoptimized ?? isTinyWebp, loading: "eager", fetchPriority: "high" });
 
   return (
     <>

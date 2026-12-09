@@ -9,7 +9,7 @@ const TEAL_GRADIENT = "var(--color-gradient)";
 
 export function EmotionalSupportSection() {
   return (
-    <section className="relative overflow-hidden bg-white w-full pt-0 pb-8 sm:pb-12 lg:py-0">
+    <section className="cv-auto relative overflow-hidden bg-white w-full pt-0 pb-8 sm:pb-12 lg:py-0">
       <div className="lg:hidden w-full overflow-hidden">
         <div className="sm:hidden w-full -mt-2.5">
           <Image

@@ -1,6 +1,6 @@
 import { applySheetSeo } from "@/lib/seo";
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { permanentRedirect } from "next/navigation";
 import { TopBanner } from "@/components/layout/TopBanner";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
@@ -68,7 +68,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 export default async function VideoTestimonialPage({ params }: PageProps) {
   const { slug } = await params;
   const story = getVideoTestimonialBySlug(slug);
-  if (!story) notFound();
+  if (!story) permanentRedirect("/video-testimonials/");
 
   const schema = withFeatureImage(
     videoTestimonialPageSchema(story),

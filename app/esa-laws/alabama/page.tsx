@@ -85,7 +85,7 @@ export default function AlabamaEsaLawsPage() {
         <EsaLawsStateHero
           title={ALABAMA_HERO.title}
           description={ALABAMA_HERO.description}
-          imageMobile="/hero-image-for-mobile-all.png"
+          imageMobile="/hero-image-for-mobile-all.webp"
           imageTablet="/esalawsblog/esa-laws-alabama-herosection-tablet.webp"
           imageAlt="Alabama ESA laws guide for tenants and landlords"
         />

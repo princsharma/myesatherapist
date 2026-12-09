@@ -135,11 +135,10 @@ export function BlogTableOfContents({ items }: BlogTableOfContentsProps = {}) {
                     <a
                       href={`#${item.id}`}
                       onClick={(e) => scrollToSection(e, item.id)}
-                      className={`body-text transition-colors leading-[24px] sm:leading-[26px] ${
-                        isActive
-                          ? "text-accent font-bold"
-                          : "text-background/85 hover:text-white font-medium"
-                      }`}
+                      className={`body-text transition-colors leading-[24px] sm:leading-[26px] ${isActive
+                        ? "text-accent font-bold"
+                        : "text-background/85 hover:text-white font-medium"
+                        }`}
                     >
                       {item.label}
                     </a>
@@ -164,23 +163,20 @@ export function BlogTableOfContents({ items }: BlogTableOfContentsProps = {}) {
               <ChevronRight className="w-5 h-5 sm:w-6 sm:h-6 text-background stroke-[2.5] group-hover:translate-x-0.5 group-hover:text-accent transition-all" />
             </button>
             <div
-              className={`fixed inset-0 z-[99999] flex overflow-hidden transition-all duration-300 ${
-                isOpen ? "pointer-events-auto visible" : "pointer-events-none invisible"
-              }`}
+              className={`fixed inset-0 z-[99999] flex overflow-hidden transition-all duration-300 ${isOpen ? "pointer-events-auto visible" : "pointer-events-none invisible"
+                }`}
               role="dialog"
               aria-modal="true"
             >
               <div
                 onClick={() => setIsOpen(false)}
-                className={`fixed inset-0 bg-black/60 backdrop-blur-xs transition-opacity duration-300 ease-in-out ${
-                  isOpen ? "opacity-100" : "opacity-0"
-                }`}
+                className={`fixed inset-0 bg-black/60 backdrop-blur-xs transition-opacity duration-300 ease-in-out ${isOpen ? "opacity-100" : "opacity-0"
+                  }`}
               />
 
               <div
-                className={`relative w-[320px] sm:w-[360px] md:w-[382px] h-full max-h-screen overflow-hidden z-[100000] text-background shadow-2xl flex flex-col justify-start transition-transform duration-300 ease-out transform ${
-                  isOpen ? "translate-x-0" : "-translate-x-full"
-                }`}
+                className={`relative w-[320px] sm:w-[360px] md:w-[382px] h-full max-h-screen overflow-hidden z-[100000] text-background shadow-2xl flex flex-col justify-start transition-transform duration-300 ease-out transform ${isOpen ? "translate-x-0" : "-translate-x-full"
+                  }`}
                 style={{ background: "var(--color-gradient)" }}
               >
                 <div className="shrink-0 px-6 sm:px-8 pt-8 sm:pt-10">
@@ -191,9 +187,9 @@ export function BlogTableOfContents({ items }: BlogTableOfContentsProps = {}) {
                         src="/common/myesa-logo.svg"
                         alt="My ESA Therapist"
                         width={135}
-          sizes="135px"
+                        sizes="135px"
                         height={56}
-                        loading="eager"
+                        unoptimized
                         className="w-full h-full object-contain"
                       />
                     </div>
@@ -230,11 +226,10 @@ export function BlogTableOfContents({ items }: BlogTableOfContentsProps = {}) {
                             <a
                               href={`#${item.id}`}
                               onClick={(e) => scrollToSection(e, item.id)}
-                              className={`body-text transition-colors leading-[26px] ${
-                                isActive
-                                  ? "text-accent font-bold"
-                                  : "text-background/85 hover:text-white font-medium"
-                              }`}
+                              className={`body-text transition-colors leading-[26px] ${isActive
+                                ? "text-accent font-bold"
+                                : "text-background/85 hover:text-white font-medium"
+                                }`}
                             >
                               {item.label}
                             </a>

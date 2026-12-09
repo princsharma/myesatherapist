@@ -35,14 +35,14 @@ export function StatePsdVsEsaSection({ data }: { data: StateData }) {
 
   const cards = [
     {
-      image: "/states/psdvsesa-esasection.png",
+      image: "/states/psdvsesa-esasection.webp",
       alt: esaTitle,
       title: esaTitle,
       bullets: esaBullets,
       tags: ["Housing Rights", "No Pet Fees", "Emotional Support"],
     },
     {
-      image: "/states/psdvsesa-psdsection.png",
+      image: "/states/psdvsesa-psdsection.webp",
       alt: psdTitle,
       title: psdTitle,
       bullets: psdBullets,

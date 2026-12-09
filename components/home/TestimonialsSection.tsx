@@ -66,7 +66,7 @@ export function TestimonialsSection({
   };
 
   return (
-    <section className="overflow-hidden bg-background py-16 lg:py-20 xl:py-24">
+    <section className="cv-auto overflow-hidden bg-background py-16 lg:py-20 xl:py-24">
       <div className="mx-auto max-w-[1180px] px-4 sm:px-6 lg:px-8">
         <div className="mx-auto mb-10 max-w-[640px] text-center lg:mb-14">
           <h2 className="heading-h2">{title}</h2>

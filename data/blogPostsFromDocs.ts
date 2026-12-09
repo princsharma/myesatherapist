@@ -28,7 +28,7 @@ const maxPhillips = {
 };
 
 const heroes = {
-  heroImageMobile: "/hero-image-for-mobile-all.png",
+  heroImageMobile: "/hero-image-for-mobile-all.webp",
   heroImageTablet: "/blogs/blog-hero-section-tablet.webp",
   heroImageDesktop: "/blogs/blog-hero-section.webp",
 };

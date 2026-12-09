@@ -5,7 +5,7 @@ import { DesktopScaleWrapper } from "@/components/common/DesktopScaleWrapper";
 
 export function WhatIsPsdSection() {
   return (
-    <section className="relative overflow-hidden bg-white w-full pt-0 pb-8 sm:pb-12 lg:py-0">
+    <section className="cv-auto relative overflow-hidden bg-white w-full pt-0 pb-8 sm:pb-12 lg:py-0">
       <div className="sm:hidden w-full">
         <div className="relative w-full">
           <Image

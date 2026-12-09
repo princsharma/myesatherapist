@@ -28,19 +28,23 @@ export function RoutePrefetch() {
   const pathname = usePathname();
   const router = useRouter();
   const routerRef = useRef(router);
-  routerRef.current = router;
+
+  useEffect(() => {
+    routerRef.current = router;
+  }, [router]);
 
   useEffect(() => {
     const prefetch = (href: string) => {
       const path = normalizePath(href);
       if (!path || path === pathname || warmed.has(path)) return;
       warmed.add(path);
-      (routerRef.current.prefetch as PrefetchRoute)(path, { kind: "full" });
+      (routerRef.current.prefetch as PrefetchRoute)(path, { kind: "auto" });
     };
 
     let hovered = "";
     let hoverTimer = 0;
     const onPointerOver = (event: Event) => {
+      if (typeof PointerEvent !== "undefined" && event instanceof PointerEvent && event.pointerType !== "mouse") return;
       const path = pathFromEvent(event);
       if (!path || path === pathname) return;
       hovered = path;

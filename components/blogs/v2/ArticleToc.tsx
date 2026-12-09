@@ -8,18 +8,29 @@ type Item = { id: string; label: string };
 function useActive(items: Item[]) {
   const [active, setActive] = useState(items[0]?.id ?? "");
   useEffect(() => {
-    const onScroll = () => {
+    let raf = 0;
+    const measure = () => {
+      raf = 0;
       let current = items[0]?.id ?? "";
+      const threshold = window.innerHeight * 0.3;
       for (const it of items) {
         const el = document.getElementById(it.id);
-        if (el && el.getBoundingClientRect().top < window.innerHeight * 0.3) current = it.id;
+        if (el && el.getBoundingClientRect().top < threshold) current = it.id;
       }
-      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40) current = items[items.length - 1]?.id ?? current;
-      setActive(current);
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40) {
+        current = items[items.length - 1]?.id ?? current;
+      }
+      setActive((prev) => (prev === current ? prev : current));
     };
-    onScroll();
+    const onScroll = () => {
+      if (!raf) raf = window.requestAnimationFrame(measure);
+    };
+    measure();
     window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
+    return () => {
+      if (raf) window.cancelAnimationFrame(raf);
+      window.removeEventListener("scroll", onScroll);
+    };
   }, [items]);
   return active;
 }

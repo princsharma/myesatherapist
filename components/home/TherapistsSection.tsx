@@ -1,10 +1,9 @@
-"use client";
-
-import React, { useRef, useState, useEffect } from "react";
+import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, MapPin, Video, Brain } from "lucide-react";
 import { CtaButton } from "@/components/common/CtaButton";
+import { TherapistsCarousel } from "@/components/home/TherapistsCarousel";
 
 function LinkedinIcon({ className }: { className?: string }) {
   return (
@@ -181,66 +180,25 @@ export function TherapistsSection({
   className = "",
 }: TherapistsSectionProps) {
   const therapists = therapistsList && therapistsList.length > 0 ? therapistsList : defaultTherapists;
-  const [active, setActive] = useState(0);
-  const railRef = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    const el = railRef.current;
-    if (!el) return;
-    const onScroll = () => {
-      const card = el.querySelector<HTMLElement>("[data-card]");
-      if (!card) return;
-      const gap = parseFloat(getComputedStyle(el).columnGap) || 16;
-      setActive(Math.min(therapists.length - 1, Math.round(el.scrollLeft / (card.offsetWidth + gap))));
-    };
-    el.addEventListener("scroll", onScroll, { passive: true });
-    return () => el.removeEventListener("scroll", onScroll);
-  }, [therapists.length]);
-
-  const goTo = (i: number) => {
-    const el = railRef.current;
-    const card = el?.querySelectorAll<HTMLElement>("[data-card]")[i];
-    if (el && card) el.scrollTo({ left: card.offsetLeft - el.offsetLeft, behavior: "smooth" });
-  };
 
   const noteMatch = licensureNote?.match(/^A Note on Licensure Levels:?/i)?.[0];
   const gridCols = therapists.length >= 3 ? "lg:grid-cols-3 lg:max-w-[1180px]" : "lg:grid-cols-2 lg:max-w-[800px]";
 
   return (
-    <section className={`py-16 lg:py-20 xl:py-24 ${bgColor} overflow-hidden ${className}`}>
+    <section className={`cv-auto py-16 lg:py-20 xl:py-24 ${bgColor} overflow-hidden ${className}`}>
       <div className="mx-auto max-w-[1279px] px-4 sm:px-6 lg:px-8">
         <div className="mx-auto mb-10 max-w-[852px] space-y-3 text-center lg:mb-12">
           <h2 className="heading-h2">{title}</h2>
           <p className="body-large mx-auto max-w-[813px]">{subtitle}</p>
         </div>
 
-        <div
-          ref={railRef}
-          className={`-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-4 px-4 pb-4 pt-1 sm:-mx-6 sm:scroll-px-6 sm:px-6 lg:mx-auto lg:grid lg:snap-none lg:gap-7 lg:overflow-visible lg:px-0 ${gridCols}`}
-          style={{ scrollbarWidth: "none" }}
-        >
+        <TherapistsCarousel names={therapists.map((t) => t.name)} gridCols={gridCols}>
           {therapists.map((t, idx) => (
             <div key={t.id ?? `${t.name}-${idx}`} data-card className="w-[84%] shrink-0 snap-start sm:w-[46%] lg:w-auto">
               <ClinicianCard t={t} />
             </div>
           ))}
-        </div>
-
-        {therapists.length > 1 && (
-          <div className="mt-4 flex items-center justify-center gap-1 lg:hidden">
-            {therapists.map((t, idx) => (
-              <button
-                key={t.name}
-                type="button"
-                onClick={() => goTo(idx)}
-                aria-label={`Show ${t.name}`}
-                className="flex size-7 cursor-pointer items-center justify-center"
-              >
-                <span className={`block h-2 rounded-full transition-all duration-300 ${idx === active ? "w-5 bg-primary" : "w-2 bg-[#CBD5E1]"}`} />
-              </button>
-            ))}
-          </div>
-        )}
+        </TherapistsCarousel>
 
         {licensureNote && (
           <div className="mx-auto mt-8 max-w-[900px] text-center font-sans text-base leading-[21px] text-body-text lg:mt-10">

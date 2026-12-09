@@ -15,11 +15,26 @@ import {
   type ModalLetter,
 } from "@/components/common/stateModalDestination";
 
-export function StateSelectModal() {
+export function StateSelectModal({
+  defaultOpen = false,
+  initialLetter,
+}: {
+  defaultOpen?: boolean;
+  initialLetter?: StateModalLetter;
+} = {}) {
   const router = useRouter();
-  const [open, setOpen] = useState(false);
+  const [open, setOpen] = useState(defaultOpen);
   const [slug, setSlug] = useState("");
-  const [letter, setLetter] = useState<ModalLetter>("esa");
+  const [letter, setLetter] = useState<ModalLetter>(() =>
+    initialLetter ?? (typeof window !== "undefined" ? letterFromPath(window.location.pathname) : "esa"),
+  );
+
+  useEffect(() => {
+    if (defaultOpen) {
+      track("evaluation_modal_open", { letter_type: letter });
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   useEffect(() => {
     const onOpen = (event: Event) => {

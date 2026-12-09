@@ -1,5 +1,3 @@
-"use client";
-
 import { BlogCtaBanner } from "@/components/blogs/BlogCtaBanner";
 import { PetFeeCalculator } from "@/components/blogs/PetFeeCalculator";
 import React from "react";
@@ -7,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { BlogArticle, BlogCalloutBox, BlogQuoteBox } from "@/data/blogsData";
 import { BlogFaqSection } from "@/components/blogs/BlogFaqSection";
-import { FaqRow } from "@/components/home/FaqSection";
+import { ArticleFaqAccordion } from "@/components/blogs/ArticleFaqAccordion";
 
 interface BlogArticleContentProps {
   article: BlogArticle;
@@ -17,7 +15,6 @@ interface BlogArticleContentProps {
 
 export function BlogArticleContent({ article, variant = "classic" }: BlogArticleContentProps) {
   const v2 = variant === "v2";
-  const [openFaq, setOpenFaq] = React.useState<number | null>(0);
 
   const renderFormattedText = (content: string): React.ReactNode => {
     if (!content) return content;
@@ -696,11 +693,9 @@ export function BlogArticleContent({ article, variant = "classic" }: BlogArticle
             <div>
               <h2 className="heading-h2 text-primary">Frequently Asked Questions</h2>
               <p className="body-text mt-3 text-body-text">{article.faqSectionSubtitle || "Answers from this article about eligibility, housing, and the evaluation."}</p>
-              <div className="mt-6 divide-y divide-primary/10 border-y border-primary/10">
-                {article.faqs.map((f, i) => (
-                  <FaqRow key={i} num={String(i + 1).padStart(2, "0")} q={f.q} a={renderFormattedText(f.a)} open={openFaq === i} onToggle={() => setOpenFaq(openFaq === i ? null : i)} />
-                ))}
-              </div>
+              <ArticleFaqAccordion
+                items={article.faqs.map((f) => ({ q: f.q, a: renderFormattedText(f.a) }))}
+              />
             </div>
           ) : (
           <BlogFaqSection

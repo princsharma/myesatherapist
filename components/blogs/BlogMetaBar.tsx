@@ -1,5 +1,3 @@
-"use client";
-
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
@@ -55,7 +53,6 @@ export function BlogMetaBar({
               src={authorImage}
               alt={authorName}
               fill
-              priority
               className="object-cover"
               sizes="77px"
             />
@@ -85,7 +82,6 @@ export function BlogMetaBar({
               src="/blogs/blogs-trustbar-publish.webp"
               alt="Calendar Icon"
               fill
-              priority
               className="object-contain"
               sizes="77px"
             />
@@ -116,7 +112,6 @@ export function BlogMetaBar({
               src={reviewerImage}
               alt={reviewerName}
               fill
-              priority
               className="object-cover"
               sizes="77px"
             />

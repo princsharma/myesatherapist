@@ -13,7 +13,7 @@ export function AboutTrustStrip() {
     { icon: BadgeCheck, title: "Clinical Assessment", description: "Outcomes based on clinical assessment" },
   ];
   return (
-    <section data-section="about-trust" className="w-full bg-white px-4 py-14 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
+    <section data-section="about-trust" className="cv-auto w-full bg-white px-4 py-14 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
       <div className="mx-auto max-w-[1180px]">
         <div className="mx-auto max-w-[880px] text-center">
           <h2 className="heading-h2 text-primary">Why Do Individuals Trust My ESA Therapist for Their Evaluation?</h2>
@@ -45,7 +45,7 @@ export function AboutMission() {
     { title: "Nationwide Coverage and Accessibility", description: "Our platform offers ESA evaluations in all 50 states, providing accessible telehealth services while ensuring evaluations meet local licensing requirements." },
   ];
   return (
-    <section data-section="about-mission" className="w-full bg-background px-4 py-14 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
+    <section data-section="about-mission" className="cv-auto w-full bg-background px-4 py-14 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
       <div className="mx-auto grid max-w-[1180px] items-center gap-10 lg:grid-cols-[minmax(0,460px)_minmax(0,1fr)] lg:gap-16">
         <div className="relative mx-auto w-full max-w-[460px]">
           <div className="relative aspect-[4/5] overflow-hidden rounded-[28px] shadow-[0_30px_60px_-36px_rgba(26,61,79,0.6)]">
@@ -90,7 +90,7 @@ export function AboutWhoWeHelp() {
   ];
   const span = ["lg:col-span-3", "lg:col-span-3", "lg:col-span-2", "lg:col-span-2", "sm:col-span-2 lg:col-span-2"];
   return (
-    <section data-section="about-who" className="w-full bg-white px-4 py-14 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
+    <section data-section="about-who" className="cv-auto w-full bg-white px-4 py-14 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
       <div className="mx-auto max-w-[1180px]">
         <div className="mx-auto max-w-[880px] text-center">
           <h2 className="heading-h2 text-primary">Who Does My ESA Therapist Help With ESA Evaluations?</h2>
@@ -120,7 +120,7 @@ export function AboutPolicies() {
     { icon: Laptop, title: "No Hidden Fees", description: "Upfront, transparent pricing with no surprise charges or recurring fees. One payment covers the complete evaluation.", href: "/pricing/", link: "See pricing" },
   ];
   return (
-    <section data-section="about-policies" className="w-full bg-white px-4 py-14 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
+    <section data-section="about-policies" className="cv-auto w-full bg-white px-4 py-14 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
       <div className="mx-auto max-w-[1180px]">
         <div className="mx-auto max-w-[880px] text-center">
           <h2 className="heading-h2 text-primary">Clear Policies & Transparent Pricing for ESA Evaluations</h2>

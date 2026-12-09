@@ -341,7 +341,7 @@ export function PricingSection({
   const hasHelp = (list: PlanCard[]) => list.some((c) => c.price === "?");
 
   return (
-    <section id={sectionId} className={`${sectionClassName} ${bgColor} relative overflow-hidden`}>
+    <section id={sectionId} className={`cv-auto ${sectionClassName} ${bgColor} relative overflow-hidden`}>
       <div className="mx-auto flex max-w-[1442px] flex-col items-center gap-10 px-4 sm:px-6 lg:px-4 xl:px-0">
         <div className="mx-auto max-w-[760px] space-y-3 text-center">
           <h2 className={headingClassName}>{heading}</h2>

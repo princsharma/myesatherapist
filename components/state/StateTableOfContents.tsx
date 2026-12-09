@@ -145,87 +145,83 @@ export function StateTableOfContents({ stateName, data }: Props) {
         <ChevronRight className="w-5 h-5 sm:w-6 sm:h-6 text-background stroke-[2.5] group-hover:translate-x-0.5 group-hover:text-accent transition-all" />
       </button>
 
-      <div
-        className={`fixed inset-0 z-[99999] flex transition-all duration-300 ${
-          isOpen ? "pointer-events-auto visible" : "pointer-events-none invisible"
-        }`}
-        role="dialog"
-        aria-modal="true"
-      >
+      {isOpen && (
         <div
-          onClick={() => setIsOpen(false)}
-          className={`fixed inset-0 bg-black/60 backdrop-blur-xs transition-opacity duration-300 ease-in-out ${
-            isOpen ? "opacity-100" : "opacity-0"
-          }`}
-        />
-
-        <div
-          className={`relative w-[320px] sm:w-[360px] md:w-[382px] h-full max-h-screen overflow-hidden z-[100000] text-background shadow-2xl flex flex-col justify-start transition-transform duration-300 ease-out transform ${
-            isOpen ? "translate-x-0" : "-translate-x-full"
-          }`}
-          style={{ background: "var(--color-gradient)" }}
+          className="fixed inset-0 z-[99999] flex transition-all duration-300 pointer-events-auto visible"
+          role="dialog"
+          aria-modal="true"
         >
-          <div className="shrink-0 px-6 sm:px-8 xl:px-[41px] pt-8 sm:pt-10">
-            <div className="flex items-start justify-between mb-5 sm:mb-6">
-              <div className="w-[170px] sm:w-[190px] h-[74px] sm:h-[81.5px] bg-white border-[4.5px] sm:border-[5.54px] border-accent rounded-[8px] flex items-center justify-center p-2.5 shadow-md">
-                <Image
-            quality={90}
-                  src="/common/myesa-logo.svg"
-                  alt="My ESA Therapist"
-                  width={135}
-          sizes="135px"
-                  height={56}
-                  loading="eager"
-                  className="w-full h-full object-contain"
-                />
-              </div>
-
-              <button
-                onClick={() => setIsOpen(false)}
-                className="w-8 h-8 sm:w-9 sm:h-9 rounded-full border border-white/40 hover:border-white text-white/90 hover:text-white hover:bg-white/10 flex items-center justify-center transition-all cursor-pointer mt-1"
-                aria-label="Close Table of Contents"
-              >
-                <X className="w-4.5 h-4.5 sm:w-5 sm:h-5 text-background stroke-[2.2]" />
-              </button>
-            </div>
-
-            <div className="space-y-2 mb-3 sm:mb-4">
-              <h2 className="heading-h2 font-heading font-bold text-background tracking-[-0.00015em]">
-                Table of Contents
-              </h2>
-            </div>
-
-            <div className="w-full h-[0.5px] bg-white/30" />
-          </div>
+          <div
+            onClick={() => setIsOpen(false)}
+            className="fixed inset-0 bg-black/60 backdrop-blur-xs transition-opacity duration-300 ease-in-out opacity-100"
+          />
 
           <div
-            className="flex-1 overflow-y-auto [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden px-6 sm:px-8 xl:px-[41px] pt-5 sm:pt-6 pb-10"
-            style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
+            className="relative w-[320px] sm:w-[360px] md:w-[382px] h-full max-h-screen overflow-hidden z-[100000] text-background shadow-2xl flex flex-col justify-start transition-transform duration-300 ease-out transform translate-x-0"
+            style={{ background: "var(--color-gradient)" }}
           >
-            <nav>
-              <ul className="space-y-4 sm:space-y-6">
-                {tocItems.map((item) => {
-                  const isActive = activeId === item.id;
-                  return (
-                    <li key={item.id} className="flex items-start gap-2.5">
-                      <span className="text-white/70 text-base sm:text-lg leading-none mt-1 shrink-0">•</span>
-                      <a
-                        href={`#${item.id}`}
-                        onClick={(e) => scrollToSection(e, item.id)}
-                        className={`font-sans text-base sm:text-base leading-[22px] sm:leading-[26px] transition-all hover:text-accent ${
-                          isActive ? "text-accent font-bold" : "text-background font-semibold"
-                        }`}
-                      >
-                        {item.label}
-                      </a>
-                    </li>
-                  );
-                })}
-              </ul>
-            </nav>
+            <div className="shrink-0 px-6 sm:px-8 xl:px-[41px] pt-8 sm:pt-10">
+              <div className="flex items-start justify-between mb-5 sm:mb-6">
+                <div className="w-[170px] sm:w-[190px] h-[74px] sm:h-[81.5px] bg-white border-[4.5px] sm:border-[5.54px] border-accent rounded-[8px] flex items-center justify-center p-2.5 shadow-md">
+                  <Image
+                    quality={90}
+                    src="/common/myesa-logo.svg"
+                    alt="My ESA Therapist"
+                    width={135}
+                    sizes="135px"
+                    height={56}
+                    unoptimized
+                    className="w-full h-full object-contain"
+                  />
+                </div>
+
+                <button
+                  onClick={() => setIsOpen(false)}
+                  className="w-8 h-8 sm:w-9 sm:h-9 rounded-full border border-white/40 hover:border-white text-white/90 hover:text-white hover:bg-white/10 flex items-center justify-center transition-all cursor-pointer mt-1"
+                  aria-label="Close Table of Contents"
+                >
+                  <X className="w-4.5 h-4.5 sm:w-5 sm:h-5 text-background stroke-[2.2]" />
+                </button>
+              </div>
+
+              <div className="space-y-2 mb-3 sm:mb-4">
+                <h2 className="heading-h2 font-heading font-bold text-background tracking-[-0.00015em]">
+                  Table of Contents
+                </h2>
+              </div>
+
+              <div className="w-full h-[0.5px] bg-white/30" />
+            </div>
+
+            <div
+              className="flex-1 overflow-y-auto [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden px-6 sm:px-8 xl:px-[41px] pt-5 sm:pt-6 pb-10"
+              style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
+            >
+              <nav>
+                <ul className="space-y-4 sm:space-y-6">
+                  {tocItems.map((item) => {
+                    const isActive = activeId === item.id;
+                    return (
+                      <li key={item.id} className="flex items-start gap-2.5">
+                        <span className="text-white/70 text-base sm:text-lg leading-none mt-1 shrink-0">•</span>
+                        <a
+                          href={`#${item.id}`}
+                          onClick={(e) => scrollToSection(e, item.id)}
+                          className={`font-sans text-base sm:text-base leading-[22px] sm:leading-[26px] transition-all hover:text-accent ${
+                            isActive ? "text-accent font-bold" : "text-background font-semibold"
+                          }`}
+                        >
+                          {item.label}
+                        </a>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </nav>
+            </div>
           </div>
         </div>
-      </div>
+      )}
     </>,
     document.body
   );
