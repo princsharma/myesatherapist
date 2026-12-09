@@ -45,7 +45,6 @@ export function StatesPsdCtaSection() {
                 src="/common/cta-banner-background.webp"
                 alt="Woman smiling with golden retriever"
                 fill
-                loading="eager"
                 className="object-contain object-bottom drop-shadow-2xl"
                 sizes="(max-width: 1024px) 100vw, 40vw"
               />

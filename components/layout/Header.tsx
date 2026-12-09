@@ -49,9 +49,8 @@ function MobileSection({
         </span>
         <span
           aria-hidden
-          className={`grid size-9 shrink-0 place-items-center rounded-full border transition-[transform,background-color,color] duration-300 ${
-            open ? "rotate-45 border-[#1D6E72] bg-[#1D6E72] text-white" : "border-line-200 text-[#1D6E72]"
-          }`}
+          className={`grid size-9 shrink-0 place-items-center rounded-full border transition-[transform,background-color,color] duration-300 ${open ? "rotate-45 border-[#1D6E72] bg-[#1D6E72] text-white" : "border-line-200 text-[#1D6E72]"
+            }`}
         >
           <Plus className="size-4" />
         </span>
@@ -214,12 +213,36 @@ function MobileSheet({
  * All links are rendered in the HTML even while closed, for crawlers.
  */
 export function Header() {
-  const [menu, setMenu] = useState<MenuKey | null>(null);
-  const [sheet, setSheet] = useState(false);
   const headerRef = useRef<HTMLElement>(null);
   const pendingFormScroll = useRef(false);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const pathname = usePathname();
+  const [menuState, setMenuState] = useState<{ key: MenuKey; path: string | null } | null>(null);
+  const [sheetState, setSheetState] = useState<{ open: boolean; path: string | null }>({ open: false, path: null });
+  const menu = menuState && menuState.path === pathname ? menuState.key : null;
+  const sheet = sheetState.open && sheetState.path === pathname;
+
+  const setMenu = useCallback(
+    (next: MenuKey | null | ((prev: MenuKey | null) => MenuKey | null)) => {
+      setMenuState((prev) => {
+        const current = prev && prev.path === pathname ? prev.key : null;
+        const resolved = typeof next === "function" ? next(current) : next;
+        return resolved ? { key: resolved, path: pathname } : null;
+      });
+    },
+    [pathname]
+  );
+
+  const setSheet = useCallback(
+    (next: boolean | ((prev: boolean) => boolean)) => {
+      setSheetState((prev) => {
+        const current = prev.open && prev.path === pathname;
+        const resolved = typeof next === "function" ? next(current) : next;
+        return resolved ? { open: true, path: pathname } : { open: false, path: null };
+      });
+    },
+    [pathname]
+  );
 
   const isPsd = pathname === "/psd-letter/";
   const isDoctors = pathname === "/esa-doctors/";
@@ -229,17 +252,9 @@ export function Header() {
   const onStatePage = isStateLetterPage(pathname || "");
 
   const close = useCallback(() => {
-    setMenu(null);
-    setSheet(false);
+    setMenuState(null);
+    setSheetState({ open: false, path: null });
   }, []);
-
-  // Close menus after navigation (render-time reset).
-  const [lastPath, setLastPath] = useState(pathname);
-  if (pathname !== lastPath) {
-    setLastPath(pathname);
-    setMenu(null);
-    setSheet(false);
-  }
 
   const cancel = useCallback(() => {
     if (timer.current) clearTimeout(timer.current);
@@ -339,9 +354,8 @@ export function Header() {
                   <ChevronDown aria-hidden className={`size-4 text-gold-600 transition-transform duration-200 ${active ? "rotate-180" : ""}`} />
                   <span
                     aria-hidden
-                    className={`absolute inset-x-3.5 bottom-[-1px] h-[3px] origin-center rounded-full bg-accent transition-transform duration-300 xl:inset-x-5 ${
-                      active ? "scale-x-100" : "scale-x-0 group-hover/nav:scale-x-50"
-                    }`}
+                    className={`absolute inset-x-3.5 bottom-[-1px] h-[3px] origin-center rounded-full bg-accent transition-transform duration-300 xl:inset-x-5 ${active ? "scale-x-100" : "scale-x-0 group-hover/nav:scale-x-50"
+                      }`}
                   />
                 </button>
               );
@@ -349,16 +363,14 @@ export function Header() {
             <Link
               href="/pricing/"
               onMouseEnter={() => menu && schedule(() => setMenu(null), 120)}
-              className={`group/nav relative flex items-center px-3.5 text-base font-semibold xl:px-5 ${
-                pathname === "/pricing/" ? "text-[#1D6E72]" : "text-[#1A3D4F] hover:text-[#1D6E72]"
-              }`}
+              className={`group/nav relative flex items-center px-3.5 text-base font-semibold xl:px-5 ${pathname === "/pricing/" ? "text-[#1D6E72]" : "text-[#1A3D4F] hover:text-[#1D6E72]"
+                }`}
             >
               Pricing
               <span
                 aria-hidden
-                className={`absolute inset-x-3.5 bottom-[-1px] h-[3px] rounded-full bg-accent transition-transform duration-300 xl:inset-x-5 ${
-                  pathname === "/pricing/" ? "scale-x-100" : "scale-x-0 group-hover/nav:scale-x-50"
-                }`}
+                className={`absolute inset-x-3.5 bottom-[-1px] h-[3px] rounded-full bg-accent transition-transform duration-300 xl:inset-x-5 ${pathname === "/pricing/" ? "scale-x-100" : "scale-x-0 group-hover/nav:scale-x-50"
+                  }`}
               />
             </Link>
           </nav>
@@ -411,31 +423,32 @@ export function Header() {
           </div>
         </div>
 
-        {/* Desktop mega panel: every panel is in the HTML, only the active one shows. */}
-        <div
-          id="site-menu"
-          aria-hidden={!menu}
-          onClick={(e) => (e.target as HTMLElement).closest("a") && close()}
-          className={`absolute inset-x-0 top-full hidden border-t border-line-200 bg-white shadow-[0_30px_60px_-30px_rgba(26,61,79,0.5)] ${menu ? "menu-drop lg:block" : ""}`}
-        >
-          <div className="mx-auto max-w-[1278px] px-8 py-8 xl:px-0">
-            {NAV.map((item) => (
-              <div key={item.key} className={menu === item.key ? "menu-panel" : "hidden"}>
-                <DesktopPanel menu={item.key} onNavigate={close} />
+        {/* Desktop mega panel: render active panel on demand to avoid hydrating 100+ hidden links on every page load. */}
+        {menu && (
+          <div
+            id="site-menu"
+            onClick={(e) => (e.target as HTMLElement).closest("a") && close()}
+            className="menu-drop absolute inset-x-0 top-full hidden border-t border-line-200 bg-white shadow-[0_30px_60px_-30px_rgba(26,61,79,0.5)] lg:block"
+          >
+            <div className="mx-auto max-w-[1278px] px-8 py-8 xl:px-0">
+              <div className="menu-panel">
+                <DesktopPanel menu={menu} onNavigate={close} />
               </div>
-            ))}
+            </div>
           </div>
-        </div>
+        )}
 
-        <MobileSheet
-          open={sheet}
-          close={close}
-          isPsd={isPsd}
-          onStatePage={onStatePage}
-          onScrollToForm={() => {
-            pendingFormScroll.current = true;
-          }}
-        />
+        {sheet && (
+          <MobileSheet
+            open={sheet}
+            close={close}
+            isPsd={isPsd}
+            onStatePage={onStatePage}
+            onScrollToForm={() => {
+              pendingFormScroll.current = true;
+            }}
+          />
+        )}
       </header>
       <BreadcrumbBar />
     </>

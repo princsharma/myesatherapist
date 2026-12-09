@@ -74,7 +74,7 @@ export default function ContributorsPage() {
           buttonText="Explore The Team"
           buttonHref="#authors"
           image="/contributors/contributor-hero-desktop.webp"
-          imageMobile="/hero-image-for-mobile-all.png"
+          imageMobile="/hero-image-for-mobile-all.webp"
           imageTablet="/contributors/contributors-herosection-tablet.webp"
           imageAlt="Legal reviewers at a desk with books on disability rights and tenant protections"
           desktopHeight={632}

@@ -89,7 +89,7 @@ export function TrustedByPetOwnersSection({
   const displaySubtitle = subtitle || "See why so many clients trust My ESA Therapist for their ESA needs. Real stories from real people who experienced our process firsthand.";
 
   return (
-    <section className={`w-full ${bgColor} py-14 sm:py-18 xl:py-[63px] overflow-hidden`}>
+    <section className={`cv-auto w-full ${bgColor} py-14 sm:py-18 xl:py-[63px] overflow-hidden`}>
       <div className="max-w-[1436px] mx-auto px-4 sm:px-8">
         <div className="max-w-[880px] mx-auto flex flex-col items-center gap-10">
           <div className="text-center mx-auto space-y-4">

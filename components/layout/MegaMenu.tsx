@@ -201,6 +201,7 @@ export function StateDirectory({
               <li key={s.slug} className="text-base !leading-[1.95]">
                 <Link
                   href={`/esa-letter-${s.slug}/`}
+                  prefetch={false}
                   className="font-medium text-[#1A3D4F] decoration-gold-600 decoration-2 underline-offset-4 hover:text-[#1D6E72] hover:underline"
                 >
                   {s.name}

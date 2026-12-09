@@ -17,7 +17,7 @@ export function DoYouNeedEsaSection() {
   ];
 
   return (
-    <section className="relative overflow-hidden bg-white w-full pt-0 pb-0 lg:py-0">
+    <section className="cv-auto relative overflow-hidden bg-white w-full pt-0 pb-0 lg:py-0">
       <DesktopScaleWrapper
         designWidth={1440}
         designHeight={701}

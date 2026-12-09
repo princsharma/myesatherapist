@@ -31,7 +31,7 @@ const TEAL_GRADIENT = "var(--color-gradient)";
 
 export function PsdProcessSection() {
   return (
-    <section className="w-full bg-white py-16 sm:py-20 lg:py-24">
+    <section className="cv-auto w-full bg-white py-16 sm:py-20 lg:py-24">
       <div className="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-8">
         
         <div className="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-6 lg:gap-12 mb-12 lg:mb-16">

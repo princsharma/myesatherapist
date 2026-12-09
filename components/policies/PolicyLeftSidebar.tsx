@@ -206,13 +206,13 @@ export function PolicyLeftSidebar({ currentSlug, policy }: PolicyLeftSidebarProp
                   <div className="flex items-start justify-between mb-5">
                     <div className="w-[170px] sm:w-[190px] h-[74px] sm:h-[81.5px] bg-white border-[4.5px] border-accent rounded-[8px] flex items-center justify-center p-2.5 shadow-md">
                       <Image
-            quality={90}
+                        quality={90}
                         src="/common/myesa-logo.svg"
                         alt="My ESA Therapist"
                         width={135}
-          sizes="135px"
+                        sizes="135px"
                         height={56}
-                        loading="eager"
+                        unoptimized
                         className="w-full h-full object-contain"
                       />
                     </div>

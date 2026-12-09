@@ -58,7 +58,7 @@ export function BenefitsSection() {
   ];
 
   return (
-    <section id="benefits" className="py-20 lg:py-28 bg-white relative">
+    <section id="benefits" className="cv-auto py-20 lg:py-28 bg-white relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#E6F3F0] text-[#0F5B4C] text-base font-bold uppercase tracking-wider">

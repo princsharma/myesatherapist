@@ -118,7 +118,7 @@ export default function EsaLetterForHousingPage() {
           refundText="Not approved after your evaluation? You get a full refund."
           showStats
           image="/esa-housing/esa-letter-housing-herosection.webp"
-          imageMobile="/hero-image-for-mobile-all.png"
+          imageMobile="/hero-image-for-mobile-all.webp"
           imageTablet="/esa-housing/esa-letter-housing-herosection-tablet.webp"
           imageAlt="Woman on a video call with a licensed therapist while sitting with her dog"
         />

@@ -1,19 +1,14 @@
-import { ExitIntentPopup } from "@/components/common/ExitIntentPopup";
 import { LiveChat } from "@/components/common/LiveChat";
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import Script from "next/script";
-import { ThirdPartyErrorHandler } from "@/components/common/ThirdPartyErrorHandler";
-import { GlobalDesktopScaler } from "@/components/common/GlobalDesktopScaler";
 import "./globals.css";
 import { cn } from "@/lib/utils";
 import { SITE_URL } from "@/lib/site";
 import { socialImage } from "@/data/socialImages";
 import { SiteAnalytics } from "@/components/analytics/SiteAnalytics";
-import { EsaEligibilityModal } from "@/components/common/EsaEligibilityModal";
-import { NavigationProgress } from "@/components/common/NavigationProgress";
-import { RoutePrefetch } from "@/components/common/RoutePrefetch";
-import { StateSelectModal } from "@/components/common/StateSelectModal";
+import { GlobalModals } from "@/components/common/GlobalModals";
+import { DeferredChrome } from "@/components/common/DeferredChrome";
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -30,7 +25,7 @@ const manrope = localFont({
     { path: "../fonts/manrope-800.woff2", weight: "800", style: "normal" },
   ],
   variable: "--font-sans",
-  display: "swap",
+  display: "optional",
   adjustFontFallback: "Arial",
   preload: true,
 });
@@ -41,7 +36,7 @@ const playfair = localFont({
     { path: "../fonts/playfair-display-700.woff2", weight: "700", style: "normal" },
   ],
   variable: "--font-heading",
-  display: "swap",
+  display: "optional",
   adjustFontFallback: "Times New Roman",
   preload: true,
 });
@@ -111,6 +106,14 @@ export default function RootLayout({
         "font-sans"
       )}
     >
+      <head>
+        <script
+          id="desktop-scaler"
+          dangerouslySetInnerHTML={{
+            __html: `(function(){try{var w=window.innerWidth;if(w<1024||w>=1440)return;var s=document.createElement('style');s.id='desktop-scaler-css';var r=(document.documentElement.clientWidth||w)/1440;s.textContent='html{overflow-y:scroll;overflow-x:hidden}body{zoom:'+r+';width:1440px!important;min-width:1440px;overflow-x:hidden}';document.head.appendChild(s);}catch(e){}})();`,
+          }}
+        />
+      </head>
       <body
         suppressHydrationWarning
         className="min-h-full flex flex-col bg-background text-foreground antialiased selection:bg-accent/35 selection:text-current"
@@ -147,7 +150,6 @@ export default function RootLayout({
 })();`,
           }}
         />
-        <ThirdPartyErrorHandler />
         <SiteAnalytics />
         <Script
           id="tawk-logger-filter"
@@ -229,11 +231,9 @@ function whenIdle(fn, fallbackMs){
   if (w.requestIdleCallback) w.requestIdleCallback(function(){ fn(); }, {timeout: fallbackMs});
   else w.setTimeout(fn, fallbackMs);
 }
-// These scripts used to start on pointerdown. That runs between the press and
-// the click on phones and desktops, so the click waited on a long task.
 // Load them only while the page is idle, after the first interactions can paint.
-w.setTimeout(function(){ whenIdle(loadGtm, 2000); }, 2500);
-w.setTimeout(function(){ whenIdle(function(){ loadLiveChat(false); }, 2000); }, 4000);
+w.setTimeout(function(){ whenIdle(loadGtm, 2000); }, 4000);
+w.setTimeout(function(){ whenIdle(function(){ loadLiveChat(false); }, 2000); }, 5500);
 d.addEventListener('click', function(event){
   var fromChat=event.target&&event.target.closest&&event.target.closest('.met-live-chat');
   if (!fromChat) return;
@@ -250,31 +250,9 @@ d.addEventListener('click', function(event){
             style={{ display: "none", visibility: "hidden" }}
           />
         </noscript>
-        <Script
-          id="desktop-scaler"
-          strategy="afterInteractive"
-          dangerouslySetInnerHTML={{
-            __html: `(function(){
-  try {
-    var vw = window.innerWidth;
-    if (vw < 1024 || vw >= 1440) return;
-    var style = document.createElement('style');
-    style.id = 'desktop-scaler-css';
-    style.textContent = 'html{overflow-y:scroll;overflow-x:hidden}';
-    document.head.appendChild(style);
-    var scale = document.documentElement.clientWidth / 1440;
-    style.textContent += 'body{zoom:' + scale + ';width:1440px!important;min-width:1440px;overflow-x:hidden}';
-  } catch(e) {}
-})();`,
-          }}
-        />
-        <GlobalDesktopScaler />
-        <NavigationProgress />
-        <RoutePrefetch />
+        <DeferredChrome />
         {children}
-        <StateSelectModal />
-        <EsaEligibilityModal />
-        <ExitIntentPopup />
+        <GlobalModals />
         <LiveChat />
       </body>
     </html>

@@ -280,7 +280,7 @@ export const BLOG_POSTS: BlogArticle[] = [
     publishDate: "June 19, 2026",
     lastUpdated: "June 19, 2026",
     cardImage: "/blog-images/how-to-verify-if-an-esa-letter-is-legitimate-a-landlord-and-tenant-checklist-esa-guide/tenant-sharing-esa-letter-with-property-manager.webp",
-    heroImageMobile: "/hero-image-for-mobile-all.png",
+    heroImageMobile: "/hero-image-for-mobile-all.webp",
     heroImageTablet: "/blogs/blog-hero-section-tablet.webp",
     heroImageDesktop: "/blogs/blog-hero-section.webp",
     introParagraphs: [
@@ -565,7 +565,7 @@ export const BLOG_POSTS: BlogArticle[] = [
     publishDate: "July 22, 2026",
     lastUpdated: "August 17, 2026",
     cardImage: "/blog-images/does-esa-registration-actually-mean-anything/woman-reviewing-esa-registry-site-with-cat.webp",
-    heroImageMobile: "/hero-image-for-mobile-all.png",
+    heroImageMobile: "/hero-image-for-mobile-all.webp",
     heroImageTablet: "/blogs/blog-hero-section-tablet.webp",
     heroImageDesktop: "/blogs/blog-hero-section.webp",
     introParagraphs: [
@@ -940,7 +940,7 @@ export const BLOG_POSTS: BlogArticle[] = [
     lastUpdated: "July 30, 2026",
     cardImage:
       "/blog-images/esa-for-children-and-minors-how-it-works-and-who-signs-the-letter/parent-and-child-with-family-dog.webp",
-    heroImageMobile: "/hero-image-for-mobile-all.png",
+    heroImageMobile: "/hero-image-for-mobile-all.webp",
     heroImageTablet: "/blogs/blog-hero-section-tablet.webp",
     heroImageDesktop: "/blogs/blog-hero-section.webp",
     introParagraphs: [
@@ -1283,7 +1283,7 @@ export const BLOG_POSTS: BlogArticle[] = [
     publishDate: "July 30, 2026",
     lastUpdated: "August 17, 2026",
     cardImage: "/blog-images/esa-letter-sample-what-a-legitimate-esa-letter-looks-like/reading-esa-letter-on-letterhead.webp",
-    heroImageMobile: "/hero-image-for-mobile-all.png",
+    heroImageMobile: "/hero-image-for-mobile-all.webp",
     heroImageTablet: "/blogs/blog-hero-section-tablet.webp",
     heroImageDesktop: "/blogs/blog-hero-section.webp",
     questionCallout: {
@@ -1550,7 +1550,7 @@ export const BLOG_POSTS: BlogArticle[] = [
     lastUpdated: "June 09, 2026",
     cardImage:
       "/blog-images/hud-esa-guidance-2026-what-changed-for-emotional-support-animal-housing/couple-unpacking-rental-apartment-with-beagle.webp",
-    heroImageMobile: "/hero-image-for-mobile-all.png",
+    heroImageMobile: "/hero-image-for-mobile-all.webp",
     heroImageTablet: "/blogs/blog-hero-section-tablet.webp",
     heroImageDesktop: "/blogs/blog-hero-section.webp",
     introParagraphs: [
@@ -1804,7 +1804,7 @@ export const BLOG_POSTS: BlogArticle[] = [
     lastUpdated: "August 17, 2026",
     cardImage:
       "/blog-images/can-landlords-reject-emotional-support-animals-here-s-the-truth/tenant-talking-with-landlord-with-small-dog.webp",
-    heroImageMobile: "/hero-image-for-mobile-all.png",
+    heroImageMobile: "/hero-image-for-mobile-all.webp",
     heroImageTablet: "/blogs/blog-hero-section-tablet.webp",
     heroImageDesktop: "/blogs/blog-hero-section.webp",
     introParagraphs: [
@@ -2007,7 +2007,7 @@ export const BLOG_POSTS: BlogArticle[] = [
     lastUpdated: "August 17, 2026",
     cardImage:
       "/blog-images/what-is-an-emotional-support-animal-everything-you-need-to-know/man-reading-with-cat-and-dog-on-sofa.webp",
-    heroImageMobile: "/hero-image-for-mobile-all.png",
+    heroImageMobile: "/hero-image-for-mobile-all.webp",
     heroImageTablet: "/blogs/blog-hero-section-tablet.webp",
     heroImageDesktop: "/blogs/blog-hero-section.webp",
     introParagraphs: [
@@ -2435,7 +2435,7 @@ export const BLOG_POSTS: BlogArticle[] = [
   "publishDate": "July 10, 2026",
   "lastUpdated": "July 10, 2026",
   "cardImage": "/blog-images/which-dsm-5-conditions-qualify-for-an-esa-a-condition-by-condition-guide/woman-journaling-with-dog-resting-on-knee.webp",
-  "heroImageMobile": "/hero-image-for-mobile-all.png",
+  "heroImageMobile": "/hero-image-for-mobile-all.webp",
   "heroImageTablet": "/blogs/blog-hero-section-tablet.webp",
   "heroImageDesktop": "/blogs/blog-hero-section.webp",
   "questionCallout": {
@@ -2649,7 +2649,7 @@ export const BLOG_POSTS: BlogArticle[] = [
   "publishDate": "August 26, 2026",
   "lastUpdated": "August 26, 2026",
   "cardImage": "/images/blog/esa-for-anxiety/woman-breathing-calmly-with-black-labrador.webp",
-  "heroImageMobile": "/hero-image-for-mobile-all.png",
+  "heroImageMobile": "/hero-image-for-mobile-all.webp",
   "heroImageTablet": "/blogs/blog-hero-section-tablet.webp",
   "heroImageDesktop": "/blogs/blog-hero-section.webp",
   "questionCallout": {
@@ -2876,7 +2876,7 @@ export const BLOG_POSTS: BlogArticle[] = [
   "publishDate": "September 11, 2026",
   "lastUpdated": "September 11, 2026",
   "cardImage": "/blog-images/8-basic-obedience-commands-every-esa-should-know/teaching-dog-to-sit-with-treat.webp",
-  "heroImageMobile": "/hero-image-for-mobile-all.png",
+  "heroImageMobile": "/hero-image-for-mobile-all.webp",
   "heroImageTablet": "/blogs/blog-hero-section-tablet.webp",
   "heroImageDesktop": "/blogs/blog-hero-section.webp",
   "questionCallout": {
@@ -3071,7 +3071,7 @@ export const BLOG_POSTS: BlogArticle[] = [
   "publishDate": "October 13, 2026",
   "lastUpdated": "October 13, 2026",
   "cardImage": "/blog-images/esa-for-depression/man-by-window-with-golden-retriever.webp",
-  "heroImageMobile": "/hero-image-for-mobile-all.png",
+  "heroImageMobile": "/hero-image-for-mobile-all.webp",
   "heroImageTablet": "/blogs/blog-hero-section-tablet.webp",
   "heroImageDesktop": "/blogs/blog-hero-section.webp",
   "questionCallout": {
@@ -3308,7 +3308,7 @@ export const BLOG_POSTS: BlogArticle[] = [
   publishDate: "September 30, 2026",
   lastUpdated: "September 30, 2026",
   cardImage: "/blog-images/esa-for-ptsd/man-resting-with-shepherd-mix-on-couch.webp",
-  heroImageMobile: "/hero-image-for-mobile-all.png",
+  heroImageMobile: "/hero-image-for-mobile-all.webp",
   heroImageTablet: "/blogs/blog-hero-section-tablet.webp",
   heroImageDesktop: "/blogs/blog-hero-section.webp",
   questionCallout: {
@@ -3537,7 +3537,7 @@ export const BLOG_POSTS: BlogArticle[] = [
     publishDate: "October 05, 2026",
     lastUpdated: "October 16, 2026",
     cardImage: "/blog-images/how-to-prepare-your-esa-for-rental-housing/apartment-walkthrough-with-corgi.webp",
-    heroImageMobile: "/hero-image-for-mobile-all.png",
+    heroImageMobile: "/hero-image-for-mobile-all.webp",
     heroImageTablet: "/blogs/blog-hero-section-tablet.webp",
     heroImageDesktop: "/blogs/blog-hero-section.webp",
     questionCallout: {
@@ -3751,7 +3751,7 @@ export const BLOG_POSTS: BlogArticle[] = [
     publishDate: "October 12, 2026",
     lastUpdated: "October 16, 2026",
     cardImage: "/blog-images/esa-training-myths/loose-leash-practice-in-apartment-hallway.webp",
-    heroImageMobile: "/hero-image-for-mobile-all.png",
+    heroImageMobile: "/hero-image-for-mobile-all.webp",
     heroImageTablet: "/blogs/blog-hero-section-tablet.webp",
     heroImageDesktop: "/blogs/blog-hero-section.webp",
     questionCallout: {

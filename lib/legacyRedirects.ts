@@ -1,0 +1,127 @@
+export const ALIASES: Record<string, string> = {
+  "/home": "/",
+  "/about": "/about-us/",
+  "/contact": "/contact-us/",
+  "/faq": "/frequently-asked-questions/",
+  "/states": "/state/",
+  "/esa-letter-by-state": "/state/",
+  "/disclaimer-and-policies": "/disclaimer/",
+  "/consent-for-telehealth": "/telehealth-consent/",
+};
+
+// Old WordPress URLs (from Search Console, GA4 landing pages, Semrush
+// backlinks and the live WP site) mapped to their closest page here.
+// Keys are lowercase with no trailing slash.
+export const LEGACY: Record<string, string> = {
+  // Pages that moved or were renamed
+  "/homepage": "/",
+  "/landing-page": "/",
+  "/landing-b": "/",
+  "/about-us-new": "/about-us/",
+  "/about-us-nes": "/about-us/",
+  "/contact_us": "/contact-us/",
+  "/contact/contactus": "/contact-us/",
+  "/terms": "/terms-of-use/",
+  "/terms-and-conditions": "/terms-of-use/",
+  "/hippa-compliance": "/hipaa-compliance/",
+  "/psychiatric-service": "/psd-letter/",
+  "/demo-page": "/esa-doctors/",
+  "/esa": "/esa-letter-online/",
+  "/esa-letter": "/esa-letter-online/",
+  "/esa-renewal": "/esa-letter-renewal/",
+  "/housing-page": "/esa-letter-for-housing/",
+  "/live-with-your-esa-2": "/esa-letter-for-housing/",
+  "/medical-form": "https://survey.myesatherapist.com/v1",
+  "/register": "https://survey.myesatherapist.com/v1",
+  "/v1": "https://survey.myesatherapist.com/v1",
+  "/esa-onboard": "https://survey.myesatherapist.com/v1",
+  "/video-testimonial": "/video-testimonials/",
+  "/video-testimonial-b": "/video-testimonials/",
+  "/author/myesatherapist": "/esa-doctors/dr-robert-staaf/",
+  "/author/sharma_prince": "/contributors/",
+  "/author/taruns": "/contributors/",
+  "/author-page": "/contributors/",
+
+  // WordPress category archives now live under /blog
+  "/category/blog": "/blog/",
+  "/esa-guide": "/blog/esa-guide/",
+  "/esa-training": "/blog/esa-training/",
+  "/qualifying-conditions": "/blog/qualifying-conditions/",
+  "/blog-post": "/blog/",
+
+  // Old posts with a close equivalent on the new site
+  "/emotional-support-animal": "/blog/esa-guide/emotional-support-animal/",
+  "/difference-between-an-emotional-support-animal-and-a-service-dog": "/blog/esa-guide/emotional-support-animal/",
+  "/how-to-know-if-your-esa-letter-is-a-fraud": "/blog/esa-guide/how-to-verify-an-esa-letter/",
+  "/how-can-i-verify-an-esa-letter-landlord-rights-and-tenants": "/blog/esa-guide/how-to-verify-an-esa-letter/",
+  "/esa-scammers-2": "/blog/esa-guide/how-to-verify-an-esa-letter/",
+  "/verify": "/blog/esa-guide/how-to-verify-an-esa-letter/",
+  "/esa-certification": "/blog/esa-guide/is-esa-registration-legit/",
+  "/emotional-support-animal-certification-guide": "/blog/esa-guide/is-esa-registration-legit/",
+  "/how-to-get-your-dog-certified-as-an-emotional-support-animal": "/blog/esa-guide/is-esa-registration-legit/",
+  "/how-an-emotional-support-animal-help-with-ptsd": "/blog/qualifying-conditions/esa-for-ptsd/",
+  "/who-qualifies-for-an-emotional-support-animal-letter": "/blog/qualifying-conditions/conditions-that-may-qualify-for-an-esa/",
+  "/do-you-qualify-for-emotional-support-animal": "/blog/qualifying-conditions/conditions-that-may-qualify-for-an-esa/",
+  "/esa-eligible": "/blog/qualifying-conditions/conditions-that-may-qualify-for-an-esa/",
+  "/can-a-primary-care-physician-write-an-esa-letter": "/blog/esa-guide/who-can-write-an-esa-letter/",
+  "/tips-for-finding-a-therapist-for-an-esa-letter": "/esa-doctors/",
+  "/how-to-get-an-emotional-support-animal-letter": "/esa-letter-online/",
+  "/here-is-what-a-sample-esa-letter-looks-like": "/blog/esa-guide/esa-letter-sample/",
+  "/sample": "/blog/esa-guide/esa-letter-sample/",
+  "/fair-housing-act": "/blog/esa-guide/hud-guidance-for-emotional-support-animals/",
+  "/new-emotional-support-animal-law-in-california-2022": "/esa-letter-california/",
+  "/new-emotional-support-animal-law-in-california-2023": "/esa-letter-california/",
+
+  "/applying-for-an-esa-letter-2": "/blog/esa-guide/how-to-verify-an-esa-letter/",
+  "/applying-for-an-esa-letter-look-out-for-these-red-flags-to-spot-the-fakes": "/blog/esa-guide/how-to-verify-an-esa-letter/",
+  "/benefits-of-esa-letter": "/esa-letter-for-housing/",
+  "/best-emotional-support-animal-letter-services-in-california-2022": "/esa-letter-california/",
+  "/best-emotional-support-animal-letter-services-in-california-2023": "/esa-letter-california/",
+  "/blog/esa-guide/can-landlords-reject-emotional-support-animals": "/blog/esa-guide/can-landlords-deny-emotional-support-animals/",
+  "/can-i-get-an-esa-letter-before-adopting-a-dog": "/blog/esa-guide/emotional-support-animal/",
+  "/difference-between-the-fair-housing-act-and-ada": "/blog/esa-guide/hud-guidance-for-emotional-support-animals/",
+  "/do-i-need-an-esa-letter-or-a-service-dog-certification": "/blog/esa-guide/is-esa-registration-legit/",
+  "/emotional-support-animal-doctor-near-me": "/esa-doctors/",
+  "/emotional-support-animal-law-guide": "/esa-laws/",
+  "/category/uncategorized": "/blog/",
+
+  // Common mistyped URLs seen in Search Console / GA4
+  "/bloh": "/blog/",
+  "/californi": "/esa-letter-california/",
+};
+
+export const STATE_SLUGS =
+  "alabama alaska arizona arkansas california colorado connecticut delaware florida georgia hawaii idaho illinois indiana iowa kansas kentucky louisiana maine maryland massachusetts michigan minnesota mississippi missouri montana nebraska nevada new-hampshire new-jersey new-mexico new-york north-carolina north-dakota ohio oklahoma oregon pennsylvania rhode-island south-carolina south-dakota tennessee texas utah vermont virginia washington washington-dc west-virginia wisconsin wyoming puerto-rico virgin-islands".split(
+    " ",
+  );
+
+// Removed with no equivalent: 410 so search engines drop them quickly.
+export const GONE_SLUGS = [
+  "/esa-letter-guam",
+  "/gone",
+  "/state-page-copy",
+  "/sample-page",
+  "/figma-test",
+  "/stuart-source-facebook",
+  "/best-pet-insurance-in-california",
+  "/best-fresh-food-for-dogs",
+  "/best-emotional-support-dog-breeds",
+  "/separation-anxiety-in-dogs-and-dog-owners-in-2021",
+  "/separation-anxiety-in-dogs-and-dog-owners-in-2023",
+  "/new-airline-rules-for-flying-with-emotional-support-animals",
+  "/do-you-feel-stressed-discover-the-health-advantages-of-owning-a-pet",
+  "/feed",
+  "/comments/feed",
+  "/wp-login.php",
+  "/xmlrpc.php",
+  "/wp-admin",
+  "/card",
+  "/card-2",
+  "/chihuahua",
+  "/corgi",
+  "/darren",
+  "/darren-2",
+  "/cut-out",
+  "/dog_1",
+  "/business_01",
+];

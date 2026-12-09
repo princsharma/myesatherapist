@@ -41,7 +41,7 @@ const store = {
   },
 };
 
-export function ExitIntentPopup() {
+export function ExitIntentPopup({ armDelay = ARM_AFTER }: { armDelay?: number } = {}) {
   const pathname = usePathname() ?? "/";
   const [open, setOpen] = useState(false);
   const armed = useRef(false);
@@ -72,7 +72,7 @@ export function ExitIntentPopup() {
       const t = window.setTimeout(() => setOpen(true), 300);
       return () => window.clearTimeout(t);
     }
-    const arm = window.setTimeout(() => (armed.current = true), ARM_AFTER);
+    const arm = window.setTimeout(() => (armed.current = true), armDelay);
     const desktop = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
 
     // Desktop: the pointer leaves through the top of the window (tabs, back button, close).
@@ -101,7 +101,7 @@ export function ExitIntentPopup() {
       document.documentElement.removeEventListener("mouseout", onOut);
       window.removeEventListener("scroll", onScroll);
     };
-  }, [trigger]);
+  }, [trigger, armDelay]);
 
   if (!open) return null;
   return <ExitDialog path={pathname} onClose={() => setOpen(false)} />;

@@ -26,7 +26,7 @@ function GreenCheck() {
 
 export function EsaOnlineComparison() {
   return (
-    <section id="compare" className="w-full bg-white py-14 sm:py-20 lg:py-24">
+    <section id="compare" className="cv-auto w-full bg-white py-14 sm:py-20 lg:py-24">
       <div className="max-w-[1100px] mx-auto px-3 sm:px-6 lg:px-8 flex flex-col items-center gap-10">
         <div className="text-center flex flex-col gap-3 max-w-[944px]">
           <h2 className="heading-h2">

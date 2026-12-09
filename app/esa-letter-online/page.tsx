@@ -65,7 +65,7 @@ export default function EsaLetterOnlinePage() {
       <main className="flex-1">
         <EsaOnlineHero
           showStats
-          imageMobile="/hero-image-for-mobile-all.png"
+          imageMobile="/hero-image-for-mobile-all.webp"
           imageTablet="/esa-online/esa-online-herosection-tablet.webp"
         />
         <EsaOnlineTrustCards />

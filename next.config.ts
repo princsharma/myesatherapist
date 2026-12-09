@@ -1,5 +1,15 @@
 import type { NextConfig } from "next";
 import path from "path";
+import { ALIASES, LEGACY, STATE_SLUGS } from "./lib/legacyRedirects";
+
+function withSlashVariants(source: string, destination: string, statusCode: 301 | 302 = 301) {
+  const clean = source === "/" ? "/" : source.replace(/\/+$/, "");
+  if (clean === "/") return [{ source: "/", destination, statusCode }];
+  return [
+    { source: clean, destination, statusCode },
+    { source: `${clean}/`, destination, statusCode },
+  ];
+}
 
 // Temporary pre-launch noindex. Set ALLOW_INDEXING=true in the Vercel
 // production environment on launch day to lift it (no code change needed).
@@ -111,9 +121,33 @@ const nextConfig: NextConfig = {
         destination: "/esa-letter-for-dog/",
         statusCode: 301,
       },
+      ...Object.entries(ALIASES).flatMap(([src, dest]) => withSlashVariants(src, dest, 301)),
+      ...Object.entries(LEGACY).flatMap(([src, dest]) => withSlashVariants(src, dest, 301)),
+      ...STATE_SLUGS.flatMap((slug) => withSlashVariants(`/${slug}`, `/esa-letter-${slug}/`, 301)),
+      ...withSlashVariants("/author/kiera-conrad", "/contributors/", 302),
+      {
+        source: "/category/blog/:cat([a-z-]+)",
+        destination: "/blog/:cat/",
+        statusCode: 301,
+      },
+      {
+        source: "/category/blog/:cat([a-z-]+)/",
+        destination: "/blog/:cat/",
+        statusCode: 301,
+      },
+      {
+        source: "/emotional-support-animal-letter-:state([a-z-]+)",
+        destination: "/esa-letter-:state/",
+        statusCode: 301,
+      },
+      {
+        source: "/emotional-support-animal-letter-:state([a-z-]+)/",
+        destination: "/esa-letter-:state/",
+        statusCode: 301,
+      },
     ];
   },
-  compress: false,
+  compress: process.env.VERCEL !== "1",
   poweredByHeader: false,
   experimental: {
     optimizePackageImports: ["lucide-react"],

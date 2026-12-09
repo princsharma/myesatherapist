@@ -125,14 +125,14 @@ const contactRows = [
 export function Footer({ bgColor = "bg-background" }: { bgColor?: string }) {
   void bgColor;
   return (
-    <footer className="w-full text-white" style={{ backgroundImage: FOOTER_GRADIENT }}>
+    <footer className="cv-auto w-full text-white" style={{ backgroundImage: FOOTER_GRADIENT }}>
       <div className="mx-auto max-w-[1280px] px-5 sm:px-8 lg:px-10">
         <FooterTrustBand />
 
         <div className="grid grid-cols-2 gap-x-6 gap-y-10 py-12 sm:py-14 lg:grid-cols-[1.5fr_1fr_1.1fr_1.25fr_1.4fr] lg:gap-8">
           <div className="col-span-2 space-y-5 lg:col-span-1 lg:pr-6">
             <Link href="/" aria-label="My ESA Therapist home" className="relative block h-[60px] w-[150px]">
-              <Image quality={90} src="/common/myesa-logo-light.svg" alt="My ESA Therapist" fill unoptimized loading="eager" sizes="150px" className="object-contain object-left" />
+              <Image quality={90} src="/common/myesa-logo-light.svg" alt="My ESA Therapist" fill unoptimized sizes="150px" className="object-contain object-left" />
             </Link>
             <p className="max-w-[340px] font-sans text-base leading-[24px] text-white/70">
               A telehealth platform providing emotional support animal evaluations to those who live with a mental or emotional disability. Trusted, professional &amp; confidential.
