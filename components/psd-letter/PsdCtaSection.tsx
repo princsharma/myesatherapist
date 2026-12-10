@@ -37,40 +37,45 @@ function PhoneIcon() {
 
 export function PsdCtaSection() {
   return (
-    <section className="relative w-full bg-background pt-0 lg:pt-8 xl:pt-[125px] overflow-visible">
+    <section className="relative w-full bg-background px-4 pb-14 pt-12 sm:px-6 sm:pb-16 lg:px-8 lg:pb-20 lg:pt-[150px]">
       <div
-        className="w-full relative min-h-[440px]"
+        className="relative mx-auto max-w-[1280px] rounded-[28px] shadow-[0_40px_80px_-50px_rgba(26,61,79,0.8)] lg:rounded-[32px]"
         style={{ backgroundImage: TEAL_GRADIENT }}
       >
-        <div className="absolute left-[35%] lg:left-[28%] xl:left-[41%] bottom-0 w-[160px] lg:w-[175px] xl:w-[240px] h-[110px] lg:h-[120px] xl:h-[160px] pointer-events-none z-0 hidden md:block opacity-40">
-          <Image
-            quality={90}
-            src="/common/cta-section-paw.webp"
-            alt="Paw print"
-            fill
-            sizes="240px"
-            className="object-contain object-bottom"
-          />
+        <div className="pointer-events-none absolute inset-0 overflow-hidden rounded-[28px] lg:rounded-[32px]">
+          <div className="absolute left-[38%] bottom-0 hidden h-[150px] w-[220px] opacity-40 md:block">
+            <Image
+              quality={90}
+              src="/common/cta-section-paw.webp"
+              alt="Paw print"
+              fill
+              sizes="220px"
+              className="object-contain object-bottom"
+            />
+          </div>
         </div>
 
-        <div className="hidden lg:block absolute right-0 bottom-0 w-[480px] lg:w-[490px] xl:w-[653px] h-[390px] lg:h-[430px] xl:h-[530px] pointer-events-none z-20">
+        <div
+          className="hidden lg:block absolute right-0 bottom-0 w-[46%] max-w-[620px] h-[500px] xl:h-[530px] pointer-events-none z-20"
+          style={{ clipPath: "inset(-400px 0 0 0 round 0 0 32px 0)" }}
+        >
           <Image
             quality={90}
             src="/common/cta-banner-background.webp"
             alt="Woman embracing psychiatric service dog"
             fill
             className="object-contain object-right-bottom"
-            sizes="(max-width: 1280px) 490px, 653px"
+            sizes="620px"
           />
         </div>
 
-        <div className="max-w-[1442px] mx-auto px-6 sm:px-12 lg:px-[60px] xl:px-[104px] py-12 lg:py-[49px] relative min-h-[440px] flex items-center">
-          <div className="relative z-10 max-w-[580px] lg:max-w-[650px] xl:max-w-[720px] space-y-6 text-left">
+        <div className="relative z-10 flex min-h-[420px] items-center px-6 py-10 sm:px-10 sm:py-12 lg:max-w-[60%] lg:px-14 lg:py-14 xl:px-16">
+          <div className="space-y-6 text-left">
             <div className="space-y-3">
               <h2 className="heading-h2 text-background">
                 Need Help Getting a Psychiatric Service Dog Letter?
               </h2>
-              <p className="body-large text-background">
+              <p className="body-large text-background/90">
                 Connect with a state-licensed mental health professional to discuss your needs and see if a psychiatric service dog letter may be right for you.
               </p>
             </div>
@@ -110,7 +115,7 @@ export function PsdCtaSection() {
           </div>
         </div>
 
-        <div className="lg:hidden relative w-full h-[260px] sm:h-[320px] pointer-events-none">
+        <div className="lg:hidden relative -mt-2 w-full h-[260px] sm:h-[320px] overflow-hidden rounded-b-[28px] pointer-events-none">
           <Image
             quality={90}
             src="/common/cta-banner-background.webp"

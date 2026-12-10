@@ -452,7 +452,7 @@ export const BLOG_POSTS: BlogArticle[] = [
           {
             title: "Understand What Landlords Cannot Request",
             paragraphs: [
-              "While [landlords can verify documentation](/blog/esa-guide/can-landlords-deny-emotional-support-animals/), they cannot ask for the following:",
+              "While landlords can verify documentation, they cannot ask for the following:",
             ],
             listItems: [
               "Demand detailed medical records, such as progress notes, treatment plans, or entire mental health assessments",
