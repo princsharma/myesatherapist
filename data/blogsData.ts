@@ -283,6 +283,11 @@ export const BLOG_POSTS: BlogArticle[] = [
     heroImageMobile: "/hero-image-for-mobile-all.webp",
     heroImageTablet: "/blogs/blog-hero-section-tablet.webp",
     heroImageDesktop: "/blogs/blog-hero-section.webp",
+    questionCallout: {
+      question: "Who is responsible for verifying an ESA letter, the landlord or the tenant?",
+      answer:
+        "Both share responsibility. Tenants should verify that the provider is legitimate and licensed before obtaining an ESA letter. Landlords can then check the provider’s license number, licensing state, and whether they are authorized to conduct ESA evaluations.",
+    },
     introParagraphs: [
       "Emotional Support Animals (ESAs) play an important role in helping individuals manage mental and emotional health conditions. Landlords frequently receive ESA letters from tenants asking for reasonable accommodations because ESAs are eligible for housing accommodations under the Fair Housing Act (FHA). However, with the rise of online ESA services, fraudulent and invalid ESA letters have become increasingly common.",
       "Understanding how to validate an ESA letter is crucial, whether you're a landlord evaluating accommodation requests or a tenant looking for housing protections. This guide provides a practical checklist to help determine whether an emotional support animal letter is legitimate and compliant with current housing guidelines.",
@@ -426,7 +431,7 @@ export const BLOG_POSTS: BlogArticle[] = [
           {
             title: "Confirm the Provider Exists",
             paragraphs: [
-              "Landlords may contact the provider solely to verify the following:",
+              "Landlords may [contact the therapist to verify an ESA letter](/blog/esa-guide/can-landlord-contact-therapist-verify-esa-letter/). They can check for the following:",
             ],
             listItems: [
               "The provider authored the letter",
@@ -518,9 +523,17 @@ export const BLOG_POSTS: BlogArticle[] = [
         q: "Are ESA registration certificates and ID cards legally valid?",
         a: "No. ESA registrations, certificates, or ID cards do not hold a person’s legal need for an emotional support animal. Housing providers typically rely on legitimate ESA letters rather than online certifications or purchased documentation.",
       },
+      // {
+      //   q: "Do ESA letters need to be renewed?",
+      //   a: "While there is no fixed ‘expiration date’ for an emotional support animal letter, landlords usually ask for current documentation issued within the last 12 months to confirm the updated needs for an ESA. Keeping your ESA letter updated helps prevent any accommodation delays.",
+      // },
       {
-        q: "Do ESA letters need to be renewed?",
-        a: "While there is no fixed ‘expiration date’ for an emotional support animal letter, landlords usually ask for current documentation issued within the last 12 months to confirm the updated needs for an ESA. Keeping your ESA letter updated helps prevent any accommodation delays.",
+        q: "What if a tenant and landlord disagree on an ESA letter’s authenticity?",
+        a: "If a landlord questions an ESA letter, the tenant can provide additional verification, such as the provider’s licensing details or confirmation of the letter’s authenticity. Both parties should communicate and follow applicable Fair Housing Act (FHA) requirements to resolve the concern.",
+      },
+      {
+        q: "Can a tenant use the same ESA letter with different landlords?",
+        a: "Yes, a tenant can generally use the same valid ESA letter when moving between rental properties. However, each landlord may review the documentation to confirm that it supports the tenant’s accommodation request. A new evaluation may be needed if the tenant’s circumstances or support needs change.",
       },
     ],
     faqSectionSubtitle: "Find quick answers about verifying an ESA letter, checking provider credentials, spotting fake documentation, and understanding landlord verification rights.",

@@ -57,7 +57,7 @@ export const canLandlordContactTherapistSchema = {
       "@type": "WebPage",
       "@id": "https://myesatherapist.com/blog/esa-guide/can-landlord-contact-therapist-verify-esa-letter/#webpage",
       "url": "https://myesatherapist.com/blog/esa-guide/can-landlord-contact-therapist-verify-esa-letter/",
-      "name": "ESA Letter Verification: Can a Landlord Call Your Therapist? | My ESA Therapist",
+      "name": "Can a Landlord Contact Your ESA Therapist? | My ESA Therapist",
       "isPartOf": { "@id": "https://myesatherapist.com/#website" },
       "primaryImageOfPage": {
         "@id": "https://myesatherapist.com/blog/esa-guide/can-landlord-contact-therapist-verify-esa-letter/#primaryimage",
@@ -81,7 +81,7 @@ export const canLandlordContactTherapistSchema = {
       },
       "headline": "Can a Landlord Contact Your Therapist to Verify an ESA Letter?",
       "description":
-        "Can a landlord call your therapist about your ESA letter? Learn what they can verify, what HIPAA protects, and how to handle verification requests.",
+        "Can your landlord contact your therapist to verify an ESA letter? Learn about HIPAA, patient privacy, consent, and verification rights.",
       "image": {
         "@id": "https://myesatherapist.com/blog/esa-guide/can-landlord-contact-therapist-verify-esa-letter/#primaryimage",
       },

@@ -248,12 +248,28 @@ export const howToVerifyAnEsaLetterSchema = {
             "text": "No. ESA registrations, certificates, or ID cards do not hold a person's legal need for an emotional support animal. Housing providers typically rely on legitimate ESA letters rather than online certifications or purchased documentation."
           }
         },
+        // {
+        //   "@type": "Question",
+        //   "name": "Do ESA letters need to be renewed?",
+        //   "acceptedAnswer": {
+        //     "@type": "Answer",
+        //     "text": "While there is no fixed 'expiration date' for an emotional support animal letter, landlords usually ask for current documentation issued within the last 12 months to confirm the updated needs for an ESA. Keeping your ESA letter updated helps prevent any accommodation delays."
+        //   }
+        // },
         {
           "@type": "Question",
-          "name": "Do ESA letters need to be renewed?",
+          "name": "What if a tenant and landlord disagree on an ESA letter's authenticity?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "While there is no fixed 'expiration date' for an emotional support animal letter, landlords usually ask for current documentation issued within the last 12 months to confirm the updated needs for an ESA. Keeping your ESA letter updated helps prevent any accommodation delays."
+            "text": "If a landlord questions an ESA letter, the tenant can provide additional verification, such as the provider's licensing details or confirmation of the letter's authenticity. Both parties should communicate and follow applicable Fair Housing Act (FHA) requirements to resolve the concern."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a tenant use the same ESA letter with different landlords?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, a tenant can generally use the same valid ESA letter when moving between rental properties. However, each landlord may review the documentation to confirm that it supports the tenant's accommodation request. A new evaluation may be needed if the tenant's circumstances or support needs change."
           }
         }
       ]
