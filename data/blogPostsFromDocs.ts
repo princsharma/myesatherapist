@@ -813,9 +813,9 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
     schema: canLandlordContactTherapistSchema,
     title: "Can a Landlord Contact Your Therapist to Verify an ESA Letter?",
     cardTitle: "Can a Landlord Contact Your Therapist to Verify an ESA Letter?",
-    metaTitle: "ESA Letter Verification: Can a Landlord Call Your Therapist? | My ESA Therapist",
+    metaTitle: "Can a Landlord Contact Your ESA Therapist? | My ESA Therapist",
     metaDescription:
-      "Can a landlord call your therapist about your ESA letter? Learn what they can verify, what HIPAA protects, and how to handle verification requests.",
+      "Can your landlord contact your therapist to verify an ESA letter? Learn about HIPAA, patient privacy, consent, and verification rights.",
     ogTitle: "Can Your Landlord Call Your Therapist About Your ESA Letter?",
     ogDescription:
       "A landlord can verify your ESA letter, but not your diagnosis or records. See what's allowed, what HIPAA protects, and how to respond.",
@@ -878,7 +878,7 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
         id: "whatcanverify",
         title: "What Can a Landlord Legally Verify on an ESA Letter?",
         paragraphs: [
-          "When a tenant requests an ESA accommodation, a landlord can check whether the supporting letter is genuine and provides enough information to explain the need for the animal. Understanding [how to verify an ESA letter](/blog/esa-guide/how-to-verify-an-esa-letter/) can also help tenants confirm that their documentation contains the necessary details before submitting it to a landlord.",
+          "When a tenant requests an ESA accommodation, a landlord can check whether the supporting letter is genuine and provides enough information to explain the need for the animal.",
           "Under the Fair Housing Act (FHA), landlords can ask for reliable disability-related information when the disability or need for an assistance animal is not obvious.",
           "They may check:",
         ],
@@ -892,6 +892,10 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
         afterListParagraphs: [
           "These checks help landlords review an ESA request. They do not give them the right to demand a tenant's complete medical records or personal health history.",
         ],
+        calloutBox: {
+          prefix: "**Note:**",
+          text: "Both landlords and tenants need to know how to verify an ESA letter. To understand the verification process and what to look for, read our complete guide on [How to Verify an ESA Letter](/blog/esa-letter-verification/).",
+        },
       },
       {
         id: "limits",
