@@ -128,7 +128,7 @@ export default function PsdLetterPage() {
           <PricingSection
             bgColor="bg-background"
             defaultPlan="psd"
-            sectionClassName="pt-16 lg:pt-24 pb-0"
+            sectionClassName="py-16 lg:py-24"
           />
         </div>
 
