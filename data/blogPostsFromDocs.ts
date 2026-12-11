@@ -894,7 +894,7 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
         ],
         calloutBox: {
           prefix: "**Note:**",
-          text: "Both landlords and tenants need to know how to verify an ESA letter. To understand the verification process and what to look for, read our complete guide on [How to Verify an ESA Letter](/blog/esa-letter-verification/).",
+          text: "Both landlords and tenants need to know how to verify an ESA letter. To understand the verification process and what to look for, read our complete guide on [How to Verify an ESA Letter](/blog/esa-guide/how-to-verify-an-esa-letter/).",
         },
       },
       {
