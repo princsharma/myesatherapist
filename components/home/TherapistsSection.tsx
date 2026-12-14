@@ -31,10 +31,10 @@ export function getTherapistAvatar(t: Therapist): string {
   if (t.avatar && t.avatar !== "/common/therapist-avatar.webp") return t.avatar;
   const lower = t.name.toLowerCase();
   if (lower.includes("robert") || lower.includes("staaf")) {
-    return "/doctors/robert-staff-photo.webp";
+    return "/doctors/robert-staff-studio.webp";
   }
   if (lower.includes("leslie") || lower.includes("gamble")) {
-    return "/doctors/leslie-kgamble-photo.webp";
+    return "/doctors/leslie-kgamble-studio.webp";
   }
   if (lower.includes("gaurav") || lower.includes("patel")) {
     return "/doctors/gaurav-patel-dr.webp";
@@ -74,7 +74,7 @@ const defaultTherapists: Therapist[] = [
     licensedIn: "30+ States",
     method: "Video or Phone",
     focus: "Anxiety & Stress",
-    avatar: "/doctors/robert-staff-photo.webp",
+    avatar: "/doctors/robert-staff-studio.webp",
     linkedin: "https://www.linkedin.com/in/robert-staaf-b57b53333/",
   },
   {
@@ -85,7 +85,7 @@ const defaultTherapists: Therapist[] = [
     licensedIn: "15+ States",
     method: "Video or Phone",
     focus: "Depression & PTSD",
-    avatar: "/doctors/leslie-kgamble-photo.webp",
+    avatar: "/doctors/leslie-kgamble-studio.webp",
     linkedin: "https://www.linkedin.com/in/leslie-gamble-727571366",
   },
   {
