@@ -60,10 +60,9 @@ function LinkedInMark({ href, name }: { href: string; name: string }) {
 }
 
 export function DoctorInternalHeroSection({ doctor }: DoctorInternalHeroSectionProps) {
-  const portrait = doctor.heroPortrait;
-  const mobileSrc = portrait || doctor.avatarMobile || doctor.avatar;
-  const tabletSrc = portrait || doctor.avatarTablet || doctor.avatar;
-  const desktopSrc = portrait || doctor.avatar;
+  const mobileSrc = doctor.avatarMobile || doctor.avatar;
+  const tabletSrc = doctor.avatarTablet || doctor.avatar;
+  const desktopSrc = doctor.avatar;
 
   return (
     <section className="relative w-full overflow-hidden bg-background">

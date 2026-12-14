@@ -22,8 +22,6 @@ export interface DoctorProfile {
   avatar: string;
   avatarTablet?: string;
   avatarMobile?: string;
-  /** Transparent cutout used only in the profile hero, so the portrait sits in the scene. */
-  heroPortrait?: string;
   linkedin: string;
   education?: string[];
   licenses?: string[];
@@ -85,10 +83,9 @@ export const DOCTORS_DATA: DoctorProfile[] = [
     licensedIn: "15+ States",
     method: "Video or Phone",
     focus: "Depression, PTSD",
-    avatar: "/doctors/leslie-kgamble-photo.webp",
-    avatarTablet: "/doctors/leslie-kgamble-photo.webp",
-    avatarMobile: "/doctors/leslie-kgamble-photo.webp",
-    heroPortrait: "/doctors/leslie-kgamble-studio.webp",
+    avatar: "/doctors/leslie-kgamble-dr.webp",
+    avatarTablet: "/doctors/leslie-kgamble-dr-tablet.webp",
+    avatarMobile: "/doctors/leslie-kgamble-dr-mobile.webp",
     linkedin: "https://www.linkedin.com/in/leslie-gamble-727571366",
     trustStats: [
       {
@@ -193,10 +190,9 @@ export const DOCTORS_DATA: DoctorProfile[] = [
     licensedIn: "30+ States",
     method: "Video or Phone",
     focus: "Anxiety, Stress",
-    avatar: "/doctors/robert-staff-photo.webp",
-    avatarTablet: "/doctors/robert-staff-photo.webp",
-    avatarMobile: "/doctors/robert-staff-photo.webp",
-    heroPortrait: "/doctors/robert-staff-studio.webp",
+    avatar: "/doctors/robert-staff-dr.webp",
+    avatarTablet: "/doctors/robert-staff-dr-tablet.webp",
+    avatarMobile: "/doctors/robert-staff-dr-mobile.webp",
     linkedin: "https://www.linkedin.com/in/robert-staaf-b57b53333/",
     trustStats: [
       {
