@@ -116,16 +116,14 @@ function SpecRow({ icon, label, value }: { icon: React.ReactNode; label: string;
 function ClinicianCard({ t }: { t: Therapist }) {
   return (
     <article className="group flex h-full flex-col overflow-hidden rounded-[26px] bg-white shadow-[0_18px_40px_-28px_rgba(26,61,79,0.55)] ring-1 ring-line-200 transition-shadow duration-300 hover:shadow-[0_24px_50px_-26px_rgba(26,61,79,0.6)]">
-      <div className="relative aspect-[5/4] overflow-hidden color-gradient">
-        <span aria-hidden className="absolute left-1/2 top-[14%] size-[78%] -translate-x-1/2 rounded-full border border-accent/40" />
-        <span aria-hidden className="absolute left-1/2 top-[22%] size-[62%] -translate-x-1/2 rounded-full bg-white/[0.06]" />
+      <div className="relative aspect-square overflow-hidden color-gradient">
         <Image
           quality={90}
           src={getTherapistAvatar(t)}
           alt={t.name}
           fill
           sizes="(min-width: 1024px) 360px, 80vw"
-          className="object-contain object-bottom pt-5 transition-transform duration-500 group-hover:scale-[1.03]"
+          className="object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]"
         />
         <a
           href={getTherapistLinkedin(t)}
