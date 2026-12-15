@@ -59,7 +59,7 @@ export const robertStaafSchemas = [
       {
         "@type": "ListItem",
         "position": 3,
-        "name": "Dr. Robert Staaf",
+        "name": "Robert Staaf",
         "item": "https://myesatherapist.com/esa-doctors/dr-robert-staaf/"
       }
     ]

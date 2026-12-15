@@ -124,7 +124,7 @@ export const DOCTORS_DATA: DoctorProfile[] = [
       ],
     },
     conditionsSection: {
-      heading: "Dr. Leslie K. Gamble's Areas of Clinical Expertise",
+      heading: "Leslie K. Gamble's Areas of Clinical Expertise",
       description:
         "Leslie K. Gamble's clinical training and experience cover a range of mental health concerns, with a focus on the areas she most commonly supports.",
       conditions: [
@@ -138,9 +138,9 @@ export const DOCTORS_DATA: DoctorProfile[] = [
       ],
     },
     licensedStatesSection: {
-      heading: "States Where Dr. Leslie K. Gamble Is Licensed",
+      heading: "States Where Leslie K. Gamble Is Licensed",
       description:
-        "Explore the states where Dr. Leslie K. Gamble’s clinical expertise is available to individuals seeking professional mental health support.",
+        "Explore the states where Leslie K. Gamble’s clinical expertise is available to individuals seeking professional mental health support.",
       states: [
         "Arkansas",
         "D.C.",
@@ -161,9 +161,9 @@ export const DOCTORS_DATA: DoctorProfile[] = [
     },
     ctaSection: {
       eyebrow: "Ready to Take the Next Step?",
-      title: "Explore Your ESA Evaluation With Dr. Leslie K. Gamble",
+      title: "Explore Your ESA Evaluation With Leslie K. Gamble",
       description:
-        "Take the next step with a personalized telehealth consultation. Dr. Leslie K. Gamble will review your concerns, health history, and individual circumstances as part of the evaluation process.",
+        "Take the next step with a personalized telehealth consultation. Leslie K. Gamble will review your concerns, health history, and individual circumstances as part of the evaluation process.",
       buttonText: "Begin Your Evaluation",
       buttonHref: "/pricing/",
     },
@@ -181,7 +181,7 @@ export const DOCTORS_DATA: DoctorProfile[] = [
     schemas: robertStaafSchemas,
     heroBio:
       "Independent clinical social worker and therapist licensed in 30+ states, dedicated to providing compassionate, evidence-based mental health care to individuals and families.",
-    bio: "Robert Staaf is an independent clinical social worker and therapist, currently licensed to practice at the clinical level in over 30 states. With extensive experience in psychotherapy and child and family welfare, Dr. Staaf is dedicated to providing compassionate, evidence-based mental health care to individuals and families.",
+    bio: "Robert Staaf is an independent clinical social worker and therapist, currently licensed to practice at the clinical level in over 30 states. With extensive experience in psychotherapy and child and family welfare, Robert Staaf is dedicated to providing compassionate, evidence-based mental health care to individuals and families.",
     stats: {
       years: "20+",
       states: "30+",
@@ -219,8 +219,8 @@ export const DOCTORS_DATA: DoctorProfile[] = [
     aboutSection: {
       heading: "About Robert Staaf",
       paragraphs: [
-        "Robert Staaf is an independent clinical social worker and therapist, currently licensed to practice at the clinical level in over 30 states. With extensive experience in psychotherapy and child and family welfare, Dr. Staaf is dedicated to providing compassionate, evidence-based mental health care to individuals and families.",
-        "As a pet owner and animal lover, Dr. Staaf is passionate about highlighting how animals can be utilized in mental health treatment. He believes in the healing power of the human-animal bond and integrates this understanding into his therapeutic approach.",
+        "Robert Staaf is an independent clinical social worker and therapist, currently licensed to practice at the clinical level in over 30 states. With extensive experience in psychotherapy and child and family welfare, Robert Staaf is dedicated to providing compassionate, evidence-based mental health care to individuals and families.",
+        "As a pet owner and animal lover, Robert Staaf is passionate about highlighting how animals can be utilized in mental health treatment. He believes in the healing power of the human-animal bond and integrates this understanding into his therapeutic approach.",
       ],
     },
     philosophySection: {
@@ -230,9 +230,9 @@ export const DOCTORS_DATA: DoctorProfile[] = [
       ],
     },
     conditionsSection: {
-      heading: "Dr. Robert Staaf's Areas of Clinical Expertise",
+      heading: "Robert Staaf's Areas of Clinical Expertise",
       description:
-        "Dr. Staaf's clinical experience covers a range of mental health and therapeutic support services, with a focus on emotional well-being and quality of life.",
+        "Robert Staaf's clinical experience covers a range of mental health and therapeutic support services, with a focus on emotional well-being and quality of life.",
       conditions: [
         "Individual Psychotherapy",
         "Child and Family Welfare",
@@ -243,9 +243,9 @@ export const DOCTORS_DATA: DoctorProfile[] = [
       ],
     },
     licensedStatesSection: {
-      heading: "States Where Dr. Robert Staaf Is Licensed",
+      heading: "States Where Robert Staaf Is Licensed",
       description:
-        "Dr. Robert Staaf is licensed across multiple U.S. states, extending his clinical expertise to individuals seeking professional mental health support.",
+        "Robert Staaf is licensed across multiple U.S. states, extending his clinical expertise to individuals seeking professional mental health support.",
       states: [
         "Virginia",
         "Washington, DC",
@@ -282,9 +282,9 @@ export const DOCTORS_DATA: DoctorProfile[] = [
     },
     ctaSection: {
       eyebrow: "Ready to Take the Next Step?",
-      title: "Explore Your ESA Evaluation With Dr. Staaf",
+      title: "Explore Your ESA Evaluation With Robert Staaf",
       description:
-        "Take the next step with a personalized telehealth consultation. Dr. Robert Staaf will review your concerns, health history, and individual circumstances as part of the evaluation process.",
+        "Take the next step with a personalized telehealth consultation. Robert Staaf will review your concerns, health history, and individual circumstances as part of the evaluation process.",
       buttonText: "Begin Your Evaluation",
       buttonHref: "/pricing/",
     },
@@ -296,9 +296,9 @@ export const DOCTORS_DATA: DoctorProfile[] = [
     name: "Gaurav Patel, MD",
     title: "Board-Certified Family Medicine Physician",
     credentials: "MD, Board-Certified Physician",
-    metaTitle: "Dr. Gaurav Patel, MD | Family Medicine Physician | My ESA Therapist",
+    metaTitle: "Gaurav Patel, MD | Family Medicine Physician | My ESA Therapist",
     metaDescription:
-      "Consult Dr. Gaurav Patel, MD, a Family Medicine Physician offering professional medical guidance and compassionate support through secure online consultations.",
+      "Consult Gaurav Patel, MD, a Family Medicine Physician offering professional medical guidance and compassionate support through secure online consultations.",
     metaRobots: { "max-image-preview": "large" },
     schemas: gauravPatelSchemas,
     heroBio:
@@ -339,10 +339,10 @@ export const DOCTORS_DATA: DoctorProfile[] = [
       },
     ],
     aboutSection: {
-      heading: "About Dr. Gaurav Patel",
+      heading: "About Gaurav Patel",
       paragraphs: [
-        "Dr. Gaurav Patel is a board-certified family medicine physician with experience providing evidence-based care across inpatient, urgent care, outpatient, and telemedicine settings. He has cared for patients in both rural and suburban communities across the United States. His approach combines clinical assessment, diagnostic expertise, and patient education to support individual health needs.",
-        "Dr. Patel also has a strong interest in medical education and understands the importance of accessible, patient-focused care throughout the treatment process.",
+        "Gaurav Patel is a board-certified family medicine physician with experience providing evidence-based care across inpatient, urgent care, outpatient, and telemedicine settings. He has cared for patients in both rural and suburban communities across the United States. His approach combines clinical assessment, diagnostic expertise, and patient education to support individual health needs.",
+        "Gaurav Patel also has a strong interest in medical education and understands the importance of accessible, patient-focused care throughout the treatment process.",
       ],
     },
     philosophySection: {
@@ -352,9 +352,9 @@ export const DOCTORS_DATA: DoctorProfile[] = [
       ],
     },
     conditionsSection: {
-      heading: "Dr. Patel's Areas of Clinical Expertise",
+      heading: "Gaurav Patel's Areas of Clinical Expertise",
       description:
-        "Dr. Patel considers each patient’s medical history, symptoms, functional needs, and overall health when conducting an evaluation. His clinical approach is informed by evidence-based medicine and individualized patient assessment. Where relevant, he considers the patient’s health needs alongside applicable clinical and state-specific requirements.",
+        "Gaurav Patel considers each patient’s medical history, symptoms, functional needs, and overall health when conducting an evaluation. His clinical approach is informed by evidence-based medicine and individualized patient assessment. Where relevant, he considers the patient’s health needs alongside applicable clinical and state-specific requirements.",
       conditions: [
         "Depressive Disorders",
         "Anxiety-Related Conditions",
@@ -365,9 +365,9 @@ export const DOCTORS_DATA: DoctorProfile[] = [
       ],
     },
     licensedStatesSection: {
-      heading: "States Where Dr. Gaurav Patel Is Licensed",
+      heading: "States Where Gaurav Patel Is Licensed",
       description:
-        "Learn about the states where Dr. Gaurav Patel serves patients through his medical practice.",
+        "Learn about the states where Gaurav Patel serves patients through his medical practice.",
       states: [
         "Georgia",
         "Vermont",
@@ -390,7 +390,7 @@ export const DOCTORS_DATA: DoctorProfile[] = [
     },
     ctaSection: {
       eyebrow: "Ready to Take the Next Step?",
-      title: "Explore Your ESA Evaluation With Dr. Patel",
+      title: "Explore Your ESA Evaluation With Gaurav Patel",
       description:
         "Take the next step with a personalized telehealth consultation. Dr.\u00A0Patel will review your concerns, health history, and individual circumstances as part of the evaluation process.",
       buttonText: "Begin Your Evaluation",
@@ -405,8 +405,8 @@ export const DOCTORS_DATA: DoctorProfile[] = [
       "Active Medical Licensure in 47 US States",
     ],
     aboutParagraphs: [
-      "Dr. Gaurav Patel is a board-certified family medicine physician with experience providing evidence-based care across inpatient, urgent care, outpatient, and telemedicine settings. He has cared for patients in both rural and suburban communities across the United States. His approach combines clinical assessment, diagnostic expertise, and patient education to support individual health needs.",
-      "Dr. Patel also has a strong interest in medical education and understands the importance of accessible, patient-focused care throughout the treatment process.",
+      "Gaurav Patel is a board-certified family medicine physician with experience providing evidence-based care across inpatient, urgent care, outpatient, and telemedicine settings. He has cared for patients in both rural and suburban communities across the United States. His approach combines clinical assessment, diagnostic expertise, and patient education to support individual health needs.",
+      "Gaurav Patel also has a strong interest in medical education and understands the importance of accessible, patient-focused care throughout the treatment process.",
     ],
   },
 ];

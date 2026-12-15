@@ -59,7 +59,7 @@ export const leslieGambleSchemas = [
       {
         "@type": "ListItem",
         "position": 3,
-        "name": "Dr. Leslie K. Gamble",
+        "name": "Leslie K. Gamble",
         "item": "https://myesatherapist.com/esa-doctors/dr-leslie-k-gamble/"
       }
     ]

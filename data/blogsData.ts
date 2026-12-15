@@ -1855,7 +1855,7 @@ export const BLOG_POSTS: BlogArticle[] = [
         quoteBox: {
           quote:
             "“An emotional support animal is not just a pet; for many people, it is part of their emotional well-being and daily stability.”",
-          author: "Dr. Robert Staaf",
+          author: "Robert Staaf",
         },
         quoteBoxPosition: "bottom",
       },
@@ -2081,7 +2081,7 @@ export const BLOG_POSTS: BlogArticle[] = [
         quoteBox: {
           quote:
             "“The unconditional love and non-judgmental presence of an emotional support animal can create a safe space for healing and emotional growth.”",
-          author: "Dr. Robert Staaf",
+          author: "Robert Staaf",
         },
         quoteBoxPosition: "bottom",
       },
@@ -3571,7 +3571,7 @@ export const BLOG_POSTS: BlogArticle[] = [
     },
     introQuoteBox: {
       quote: "“While ESAs do not need specialized service-animal training, responsible preparation matters. Teaching appropriate household behavior and maintaining good veterinary care can help an ESA adapt safely and comfortably to rental living”",
-      author: "[Dr. Gaurav Patel, MD](/esa-doctors/dr-gaurav-patel/)"
+      author: "[Gaurav Patel, MD](/esa-doctors/dr-gaurav-patel/)"
     },
     tocItems: [
       {
@@ -3784,7 +3784,7 @@ export const BLOG_POSTS: BlogArticle[] = [
     },
     introQuoteBox: {
       quote: "“An ESA’s role is emotional support, not performing specialized tasks.”",
-      author: "[Dr. Gaurav Patel, MD](/esa-doctors/dr-gaurav-patel/)"
+      author: "[Gaurav Patel, MD](/esa-doctors/dr-gaurav-patel/)"
     },
     tocItems: [
       {
