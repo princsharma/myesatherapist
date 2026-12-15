@@ -161,7 +161,7 @@ export const esaDoctorsSchema = {
       "@id": "https://myesatherapist.com/esa-doctors/dr-gaurav-patel/#person",
       "name": "Gaurav Patel, MD",
       "jobTitle": "Family Medicine Physician",
-      "description": "Dr. Gaurav Patel is a board-certified family medicine physician with experience providing evidence-based care across inpatient, urgent care, outpatient, and telemedicine settings, combining clinical assessment, diagnostic expertise, and patient education.",
+      "description": "Gaurav Patel is a board-certified family medicine physician with experience providing evidence-based care across inpatient, urgent care, outpatient, and telemedicine settings, combining clinical assessment, diagnostic expertise, and patient education.",
       "image": {
         "@type": "ImageObject",
         "url": "https://myesatherapist.com/images/doctors/dr-gaurav-patel-image.webp"

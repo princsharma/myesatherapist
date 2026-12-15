@@ -470,7 +470,7 @@ export const SEO_SETTINGS: Record<string, SheetSeo> = {
   },
   "/esa-doctors/dr-gaurav-patel/": {
     "title": "Gaurav Patel, MD: Family Medicine Physician | My ESA Therapist",
-    "description": "Consult Dr. Gaurav Patel, MD, a Family Medicine Physician offering professional medical guidance and compassionate support through secure online consultations.",
+    "description": "Consult Gaurav Patel, MD, a Family Medicine Physician offering professional medical guidance and compassionate support through secure online consultations.",
     "robots": "image",
     "ogType": "website"
   },

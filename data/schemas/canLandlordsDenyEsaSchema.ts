@@ -134,7 +134,7 @@ export const canLandlordsDenyEsaSchema = {
     {
       "@type": "Person",
       "@id": "https://myesatherapist.com/esa-doctors/dr-robert-staaf/#person",
-      "name": "Dr. Robert Staaf",
+      "name": "Robert Staaf",
       "url": "https://myesatherapist.com/esa-doctors/dr-robert-staaf/",
       "jobTitle": "Licensed Clinical Social Worker",
       "worksFor": {

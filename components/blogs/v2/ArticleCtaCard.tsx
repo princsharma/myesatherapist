@@ -6,7 +6,7 @@ import { CtaButton } from "@/components/common/CtaButton";
 const CLINICIANS = [
   { src: "/images/doctors/robert-staaf-profile-image.webp", alt: "Robert Staaf" },
   { src: "/images/doctors/leslie-k.-gamble-licsw-image.webp", alt: "Leslie K. Gamble" },
-  { src: "/images/doctors/dr-gaurav-patel-image.webp", alt: "Dr. Gaurav Patel" },
+  { src: "/images/doctors/dr-gaurav-patel-image.webp", alt: "Gaurav Patel" },
 ];
 
 /** Conversion card for the article sidebar (and inline on smaller screens). */

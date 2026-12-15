@@ -4,8 +4,8 @@ export const gauravPatelSchemas = [
     "@type": "ProfilePage",
     "@id": "https://myesatherapist.com/esa-doctors/dr-gaurav-patel/#webpage",
     "url": "https://myesatherapist.com/esa-doctors/dr-gaurav-patel/",
-    "name": "Dr. Gaurav Patel, MD | Family Medicine Physician | My ESA Therapist",
-    "description": "Consult Dr. Gaurav Patel, MD, a board-certified Family Medicine Physician offering professional medical guidance and compassionate support through secure online consultations.",
+    "name": "Gaurav Patel, MD | Family Medicine Physician | My ESA Therapist",
+    "description": "Consult Gaurav Patel, MD, a board-certified Family Medicine Physician offering professional medical guidance and compassionate support through secure online consultations.",
     "isPartOf": {
       "@id": "https://myesatherapist.com/#website"
     },
@@ -76,7 +76,7 @@ export const gauravPatelSchemas = [
       {
         "@type": "ListItem",
         "position": 3,
-        "name": "Dr. Gaurav Patel",
+        "name": "Gaurav Patel",
         "item": "https://myesatherapist.com/esa-doctors/dr-gaurav-patel/"
       }
     ]
@@ -85,7 +85,7 @@ export const gauravPatelSchemas = [
     "@context": "https://schema.org",
     "@type": "Service",
     "serviceType": "Emotional Support Animal (ESA) Evaluation",
-    "name": "ESA Evaluation with Dr. Gaurav Patel, MD",
+    "name": "ESA Evaluation with Gaurav Patel, MD",
     "url": "https://myesatherapist.com/esa-doctors/dr-gaurav-patel/",
     "provider": {
       "@id": "https://myesatherapist.com/esa-doctors/dr-gaurav-patel/#person"
