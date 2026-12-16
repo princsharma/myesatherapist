@@ -19,6 +19,11 @@ const BY_SLUG: Record<string, NextLink[]> = {
   "esa-letter-sample": [ONLINE, HOUSING, PRICING],
   "who-can-write-an-esa-letter": [ONLINE, STATES, PRICING],
   "emotional-support-animal": [ONLINE, PSD, STATES],
+  "what-is-an-esa-letter": [
+    { href: "/blog/esa-guide/how-to-get-an-esa-letter-online/", label: "How to Get an ESA Letter Online" },
+    { href: "/blog/esa-guide/how-to-verify-an-esa-letter/", label: "How to Verify an ESA Letter" },
+    { href: "/state/", label: "How to Get an ESA Letter in Your State" },
+  ],
   "esa-for-children": [ONLINE, HOUSING, STATES],
   "prepare-esa-for-rental-housing": [HOUSING, LAWS, STATES],
   "8-basic-obedience-commands-every-esa-should-know": [HOUSING, PSD, ONLINE],

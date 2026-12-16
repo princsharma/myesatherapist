@@ -149,7 +149,7 @@ export const pricingSchema = {
       "seller": {
         "@id": "https://myesatherapist.com/#organization"
       },
-      "description": "Your card is charged when you book. If the evaluation cannot be completed, you receive a full refund. A completed evaluation is non-refundable, whether or not a letter is issued."
+      "description": "Your card is authorized when you book your ESA evaluation. You are charged only after your evaluation is completed and an ESA letter is issued."
     },
     {
       "@type": "ItemList",
@@ -218,7 +218,7 @@ export const pricingSchema = {
       "seller": {
         "@id": "https://myesatherapist.com/#organization"
       },
-      "description": "Your card is charged when you book. If the evaluation cannot be completed, you receive a full refund. A completed evaluation is non-refundable, whether or not a letter is issued."
+      "description": "Your card is authorized when you book your ESA evaluation. You are charged only after your evaluation is completed and an ESA letter is issued."
     },
     {
       "@type": "ItemList",
@@ -287,7 +287,7 @@ export const pricingSchema = {
       "seller": {
         "@id": "https://myesatherapist.com/#organization"
       },
-      "description": "Your card is charged when you book. If the evaluation cannot be completed, you receive a full refund. A completed evaluation is non-refundable, whether or not a letter is issued."
+      "description": "Your card is authorized when you book your ESA evaluation. You are charged only after your evaluation is completed and an ESA letter is issued."
     },
     {
       "@type": "ItemList",
@@ -356,7 +356,7 @@ export const pricingSchema = {
       "seller": {
         "@id": "https://myesatherapist.com/#organization"
       },
-      "description": "Your card is charged when you book. If the evaluation cannot be completed, you receive a full refund. A completed evaluation is non-refundable, whether or not a letter is issued."
+      "description": "Your card is authorized when you book your ESA evaluation. You are charged only after your evaluation is completed and an ESA letter is issued."
     },
     {
       "@type": "ItemList",
@@ -405,7 +405,7 @@ export const pricingSchema = {
           "@type": "HowToStep",
           "position": 2,
           "name": "Card Authorization",
-          "text": "Your card is authorized (not charged) to hold your appointment slot."
+          "text": "A temporary card authorization is placed, with no immediate charge."
         },
         {
           "@type": "HowToStep",
@@ -430,7 +430,7 @@ export const pricingSchema = {
           "name": "When exactly is my card charged?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Your card is charged when you book. If the evaluation cannot be completed, you receive a full refund. A completed evaluation is non-refundable, whether or not a letter is issued."
+            "text": "Your card is authorized at booking to hold your appointment slot, but the actual charge only occurs after your telehealth evaluation is completed and you are approved by the licensed professional. If you are not approved, no charge is made."
           }
         },
         {

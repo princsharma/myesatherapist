@@ -56,7 +56,7 @@ export function applySheetSeo(metadata: Metadata): Metadata {
 }
 
 export const CHARGE_AND_REFUND =
-  "Your card is charged when you book. If the evaluation cannot be completed, you receive a full refund under our Refund Policy. A completed evaluation is non-refundable, whether or not a letter is issued.";
+  "Your card is authorized at booking to hold your appointment slot, but the actual charge only occurs after your telehealth evaluation is completed and you are approved by the licensed professional. If you are not approved, no charge is made.";
 
 export const REFUND_NOTE =
   "100% Refund If No ESA Letter Is Issued";

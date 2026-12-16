@@ -40,7 +40,8 @@ export function ArticleFooter({ article }: { article: BlogArticle }) {
       <section aria-labelledby="blog-next-step" className="rounded-[24px] bg-white p-6 ring-1 ring-line-200 sm:p-8">
         <h2 id="blog-next-step" className="heading-h2 font-heading font-bold text-primary">Your Next Step</h2>
         <p className="mt-2 font-sans text-[16px] leading-[27px] text-body-text">
-          ESA documentation is issued only after an evaluation by a licensed professional. These pages explain the process and requirements.
+          {article.nextStepIntro ||
+            "ESA documentation is issued only after an evaluation by a licensed professional. These pages explain the process and requirements."}
         </p>
         <ul className="mt-5 grid gap-3 sm:grid-cols-3">
           {links.map((l) => (

@@ -237,6 +237,8 @@ export interface BlogArticle {
   faqSectionTitle?: string;
   faqSectionSubtitle?: string;
   faqSectionId?: string;
+  /** Replaces the shared "Your Next Step" sentence when the article supplies its own. */
+  nextStepIntro?: string;
   schema?: Record<string, any>;
 }
 

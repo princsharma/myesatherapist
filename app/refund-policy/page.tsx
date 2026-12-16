@@ -11,7 +11,7 @@ import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 
 export const metadata: Metadata = applySheetSeo({
-  title: "Refund & Cancellation Policy | My ESA Therapist",
+  title: "Refund & Cancelation Policy",
   description:
     "Review the refund policy of My ESA Therapist. Learn about eligibility, conditions, and how refunds are handled for ESA letter evaluations and services.",
   robots: {
@@ -24,7 +24,7 @@ export const metadata: Metadata = applySheetSeo({
   },
   openGraph: {
     images: DEFAULT_OG_IMAGES,
-    title: "Refund & Cancellation Policy | My ESA Therapist",
+    title: "Refund & Cancelation Policy",
     description:
       "Review the refund policy of My ESA Therapist. Learn about eligibility, conditions, and how refunds are handled for ESA letter evaluations and services.",
     url: "https://myesatherapist.com/refund-policy/",
@@ -36,7 +36,7 @@ export const metadata: Metadata = applySheetSeo({
     card: "summary_large_image",
     site: "@MyESATherapist",
     creator: "@MyESATherapist",
-    title: "Refund & Cancellation Policy | My ESA Therapist",
+    title: "Refund & Cancelation Policy",
     description:
       "Review the refund policy of My ESA Therapist. Learn about eligibility, conditions, and how refunds are handled for ESA letter evaluations and services.",
   },
@@ -56,7 +56,7 @@ export default function RefundPolicyPage() {
         "@type": "WebPage",
         "@id": "https://myesatherapist.com/refund-policy/#webpage",
         "url": "https://myesatherapist.com/refund-policy/",
-        "name": "Refund & Cancellation Policy | My ESA Therapist",
+        "name": "Refund & Cancelation Policy",
         "description":
           "Review the refund policy of My ESA Therapist. Learn about eligibility, conditions, and how refunds are handled for ESA letter evaluations and services.",
         "dateModified": "2025-12-30",

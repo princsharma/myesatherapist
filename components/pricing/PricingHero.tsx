@@ -28,7 +28,7 @@ export function PricingHero() {
         Choose the Right Package For You
       </h1>
       <p className="body-large text-body-text mx-auto mt-3 max-w-[320px] sm:mx-0 sm:max-w-[553px]">
-        No hidden fees. No upfront charges. Your card is authorized at booking but only charged after your evaluation is completed by a licensed mental health professional.
+        Your card is authorized when you book your ESA evaluation. You are charged only after your evaluation is completed and an ESA letter is issued.
       </p>
       <div className="mt-6 flex w-full max-w-[360px] flex-col items-center gap-3 sm:max-w-none sm:items-start">
         <HeroStatPills stats={STATS} className="sm:hidden" />
