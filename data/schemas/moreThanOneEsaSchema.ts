@@ -47,7 +47,7 @@ export const moreThanOneEsaSchema = {
     },
     {
       "@type": "ImageObject",
-      "@id": "https://myesatherapist.com/blog/esa-guide/more-than-one-esa/#primaryimage",
+      "@id": "https://myesatherapist.com/blog/esa-guide/esa-letter-for-multiple-pets/#primaryimage",
       "url": "https://myesatherapist.com/images/blog/og/more-than-one-esa.webp",
       "contentUrl": "https://myesatherapist.com/images/blog/og/more-than-one-esa.webp",
       "width": 1200,
@@ -55,31 +55,31 @@ export const moreThanOneEsaSchema = {
     },
     {
       "@type": "WebPage",
-      "@id": "https://myesatherapist.com/blog/esa-guide/more-than-one-esa/#webpage",
-      "url": "https://myesatherapist.com/blog/esa-guide/more-than-one-esa/",
+      "@id": "https://myesatherapist.com/blog/esa-guide/esa-letter-for-multiple-pets/#webpage",
+      "url": "https://myesatherapist.com/blog/esa-guide/esa-letter-for-multiple-pets/",
       "name": "ESA Letter for Multiple Pets: Can You Have 2 ESAs? - My ESA Therapist",
       "isPartOf": { "@id": "https://myesatherapist.com/#website" },
       "primaryImageOfPage": {
-        "@id": "https://myesatherapist.com/blog/esa-guide/more-than-one-esa/#primaryimage",
+        "@id": "https://myesatherapist.com/blog/esa-guide/esa-letter-for-multiple-pets/#primaryimage",
       },
-      "mainEntity": { "@id": "https://myesatherapist.com/blog/esa-guide/more-than-one-esa/#article" },
-      "breadcrumb": { "@id": "https://myesatherapist.com/blog/esa-guide/more-than-one-esa/#breadcrumb" },
+      "mainEntity": { "@id": "https://myesatherapist.com/blog/esa-guide/esa-letter-for-multiple-pets/#article" },
+      "breadcrumb": { "@id": "https://myesatherapist.com/blog/esa-guide/esa-letter-for-multiple-pets/#breadcrumb" },
       "datePublished": "2026-12-16",
       "dateModified": "2026-12-16",
       "inLanguage": "en-US",
     },
     {
       "@type": ["Article", "BlogPosting"],
-      "@id": "https://myesatherapist.com/blog/esa-guide/more-than-one-esa/#article",
-      "url": "https://myesatherapist.com/blog/esa-guide/more-than-one-esa/",
+      "@id": "https://myesatherapist.com/blog/esa-guide/esa-letter-for-multiple-pets/#article",
+      "url": "https://myesatherapist.com/blog/esa-guide/esa-letter-for-multiple-pets/",
       "mainEntityOfPage": {
-        "@id": "https://myesatherapist.com/blog/esa-guide/more-than-one-esa/#webpage",
+        "@id": "https://myesatherapist.com/blog/esa-guide/esa-letter-for-multiple-pets/#webpage",
       },
       "headline": "Can You Have More Than One ESA? Multiple Emotional Support Animals and Documentation",
       "description":
         "Can you have more than one ESA? See how housing law treats multiple emotional support animals and what documentation each animal needs.",
       "image": {
-        "@id": "https://myesatherapist.com/blog/esa-guide/more-than-one-esa/#primaryimage",
+        "@id": "https://myesatherapist.com/blog/esa-guide/esa-letter-for-multiple-pets/#primaryimage",
       },
       "datePublished": "2026-12-16",
       "dateModified": "2026-12-16",
@@ -91,7 +91,7 @@ export const moreThanOneEsaSchema = {
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://myesatherapist.com/blog/esa-guide/more-than-one-esa/#breadcrumb",
+      "@id": "https://myesatherapist.com/blog/esa-guide/esa-letter-for-multiple-pets/#breadcrumb",
       "itemListElement": [
         { "@type": "ListItem", position: 1, name: "Home", item: "https://myesatherapist.com/" },
         { "@type": "ListItem", position: 2, name: "Blog", item: "https://myesatherapist.com/blog/" },
@@ -100,13 +100,13 @@ export const moreThanOneEsaSchema = {
           "@type": "ListItem",
           position: 4,
           name: "Can You Have More Than One ESA?",
-          item: "https://myesatherapist.com/blog/esa-guide/more-than-one-esa/",
+          item: "https://myesatherapist.com/blog/esa-guide/esa-letter-for-multiple-pets/",
         },
       ],
     },
     {
       "@type": "FAQPage",
-      "@id": "https://myesatherapist.com/blog/esa-guide/more-than-one-esa/#faq",
+      "@id": "https://myesatherapist.com/blog/esa-guide/esa-letter-for-multiple-pets/#faq",
       "mainEntity": [
         {
           "@type": "Question",

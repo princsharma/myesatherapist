@@ -121,6 +121,11 @@ const nextConfig: NextConfig = {
         destination: "/esa-letter-for-dog/",
         statusCode: 301,
       },
+      ...withSlashVariants(
+        "/blog/esa-guide/more-than-one-esa",
+        "/blog/esa-guide/esa-letter-for-multiple-pets/",
+        301,
+      ),
       ...Object.entries(ALIASES).flatMap(([src, dest]) => withSlashVariants(src, dest, 301)),
       ...Object.entries(LEGACY).flatMap(([src, dest]) => withSlashVariants(src, dest, 301)),
       ...STATE_SLUGS.flatMap((slug) => withSlashVariants(`/${slug}`, `/esa-letter-${slug}/`, 301)),
