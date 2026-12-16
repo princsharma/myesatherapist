@@ -12,7 +12,7 @@ const SITE = "https://myesatherapist.com";
 // datePublished / dateModified as published on the live WordPress site (Nov 2026).
 export const WP_POST_DATES: Record<string, { published: string; modified: string }> = {
   "what-is-an-esa-letter": { published: "2026-12-16", modified: "2026-12-16" },
-  "more-than-one-esa": { published: "2026-12-16", modified: "2026-12-16" },
+  "esa-letter-for-multiple-pets": { published: "2026-12-16", modified: "2026-12-16" },
   "emotional-support-cat-training": { published: "2026-12-07", modified: "2026-12-07" },
   "is-esa-letter-worth-it": { published: "2026-12-07", modified: "2026-12-07" },
   "esa-public-access-rights": { published: "2026-12-07", modified: "2026-12-07" },

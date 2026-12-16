@@ -104,7 +104,7 @@ Articles:
 - [Is ESA Registration Legit?](https://myesatherapist.com/blog/esa-guide/is-esa-registration-legit/): Why ESA registries have no legal standing.
 - [HUD Guidance for Emotional Support Animals](https://myesatherapist.com/blog/esa-guide/hud-guidance-for-emotional-support-animals/)
 - [Can Landlords Deny Emotional Support Animals?](https://myesatherapist.com/blog/esa-guide/can-landlords-deny-emotional-support-animals/)
-- [Can You Have More Than One ESA?](https://myesatherapist.com/blog/esa-guide/more-than-one-esa/)
+- [Can You Have More Than One ESA?](https://myesatherapist.com/blog/esa-guide/esa-letter-for-multiple-pets/)
 - [Are Online ESA Letters Legit?](https://myesatherapist.com/blog/esa-guide/are-online-esa-letters-legit/)
 - [How to Get an ESA Letter Online](https://myesatherapist.com/blog/esa-guide/how-to-get-an-esa-letter-online/)
 - [ESA vs Service Animal](https://myesatherapist.com/blog/esa-guide/esa-vs-service-animal/)
