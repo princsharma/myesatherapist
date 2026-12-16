@@ -19,6 +19,7 @@ import { EsaOnlineSupportAnimals } from "@/components/esa-online/EsaOnlineSuppor
 import { EsaOnlineAllStates } from "@/components/esa-online/EsaOnlineAllStates";
 
 import { WhyChooseUs } from "@/components/home/WhyChooseUs";
+import { TherapistsSection } from "@/components/home/TherapistsSection";
 import { EsaOnlineComparison } from "@/components/esa-online/EsaOnlineComparison";
 import { TestimonialsSection } from "@/components/home/TestimonialsSection";
 import { FaqSection } from "@/components/home/FaqSection";
@@ -70,6 +71,7 @@ export default function EsaLetterOnlinePage() {
         />
         <EsaOnlineTrustCards />
         <EsaOnlineHowItWorks />
+        <TherapistsSection />
         <EsaOnlineWhatIs />
         <EsaOnlineWhatComes />
         <EsaOnlineEligible />
