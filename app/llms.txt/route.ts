@@ -98,11 +98,24 @@ Hubs:
 
 Articles:
 - [What Is an Emotional Support Animal?](https://myesatherapist.com/blog/esa-guide/emotional-support-animal/)
+- [What Is an ESA Letter?](https://myesatherapist.com/blog/esa-guide/what-is-an-esa-letter/)
 - [ESA Letter Sample](https://myesatherapist.com/blog/esa-guide/esa-letter-sample/)
 - [How to Verify an ESA Letter](https://myesatherapist.com/blog/esa-guide/how-to-verify-an-esa-letter/)
 - [Is ESA Registration Legit?](https://myesatherapist.com/blog/esa-guide/is-esa-registration-legit/): Why ESA registries have no legal standing.
 - [HUD Guidance for Emotional Support Animals](https://myesatherapist.com/blog/esa-guide/hud-guidance-for-emotional-support-animals/)
 - [Can Landlords Deny Emotional Support Animals?](https://myesatherapist.com/blog/esa-guide/can-landlords-deny-emotional-support-animals/)
+- [Can You Have More Than One ESA?](https://myesatherapist.com/blog/esa-guide/more-than-one-esa/)
+- [Are Online ESA Letters Legit?](https://myesatherapist.com/blog/esa-guide/are-online-esa-letters-legit/)
+- [How to Get an ESA Letter Online](https://myesatherapist.com/blog/esa-guide/how-to-get-an-esa-letter-online/)
+- [ESA vs Service Animal](https://myesatherapist.com/blog/esa-guide/esa-vs-service-animal/)
+- [ESA Pet Rent and Deposits](https://myesatherapist.com/blog/esa-guide/esa-pet-rent-and-deposits/)
+- [ESA Letter for College Dorms](https://myesatherapist.com/blog/esa-guide/esa-letter-for-college-dorms/)
+- [ESA Public Access Rights](https://myesatherapist.com/blog/esa-guide/esa-public-access-rights/)
+- [ESA Letter from Your Therapist](https://myesatherapist.com/blog/esa-guide/esa-letter-from-your-therapist/)
+- [Can a Landlord Contact Your Therapist to Verify an ESA Letter?](https://myesatherapist.com/blog/esa-guide/can-landlord-contact-therapist-verify-esa-letter/)
+- [30-Day ESA Letter Rule](https://myesatherapist.com/blog/esa-guide/30-day-esa-letter-rule/)
+- [ESA Letter Scams](https://myesatherapist.com/blog/esa-guide/esa-letter-scams/)
+- [Is an ESA Letter Worth It?](https://myesatherapist.com/blog/esa-guide/is-esa-letter-worth-it/)
 - [ESA for Children](https://myesatherapist.com/blog/esa-guide/esa-for-children/)
 - [Who Can Write an ESA Letter?](https://myesatherapist.com/blog/esa-guide/who-can-write-an-esa-letter/)
 - [Conditions That May Qualify for an ESA](https://myesatherapist.com/blog/qualifying-conditions/conditions-that-may-qualify-for-an-esa/)
@@ -111,9 +124,15 @@ Articles:
 - [ESA for PTSD](https://myesatherapist.com/blog/qualifying-conditions/esa-for-ptsd/)
 - [ESA for Bipolar Disorder](https://myesatherapist.com/blog/qualifying-conditions/esa-for-bipolar-disorder/)
 - [ESA for ADHD](https://myesatherapist.com/blog/qualifying-conditions/esa-for-adhd/)
+- [ESA for Social Anxiety](https://myesatherapist.com/blog/qualifying-conditions/esa-for-social-anxiety/)
+- [ESA for Panic Disorder](https://myesatherapist.com/blog/qualifying-conditions/esa-for-panic-disorder/)
+- [ESA for Grief and Bereavement](https://myesatherapist.com/blog/qualifying-conditions/esa-for-grief-and-bereavement/)
 - [8 Basic Obedience Commands Every ESA Should Know](https://myesatherapist.com/blog/esa-training/8-basic-obedience-commands-every-esa-should-know/)
 - [How to Prepare Your ESA for Rental Housing?](https://myesatherapist.com/blog/esa-training/prepare-esa-for-rental-housing/)
 - [ESA Training Myths](https://myesatherapist.com/blog/esa-training/esa-training-myths/)
+- [Train an ESA Around Guests and Strangers](https://myesatherapist.com/blog/esa-training/train-esa-around-guests-and-strangers/)
+- [How to Socialize Your ESA](https://myesatherapist.com/blog/esa-training/how-to-socialize-your-esa/)
+- [Emotional Support Cat Training](https://myesatherapist.com/blog/esa-training/emotional-support-cat-training/)
 
 ## Policies and Legal Resources
 

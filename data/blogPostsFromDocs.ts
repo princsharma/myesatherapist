@@ -8,6 +8,8 @@ import { catAndWorthPosts } from "./blogPostsCatAndWorth";
 import { publicAndTherapistPosts } from "./blogPostsPublicAndTherapist";
 import { thirtyDayEsaRuleSchema } from "./schemas/thirtyDayEsaRuleSchema";
 import { trainEsaAroundGuestsSchema } from "./schemas/trainEsaAroundGuestsSchema";
+import { moreThanOneEsaSchema } from "./schemas/moreThanOneEsaSchema";
+import { whatIsAnEsaLetterSchema } from "./schemas/whatIsAnEsaLetterSchema";
 
 const EVALUATION_HREF = "https://myesatherapist.videovisitmd.com/f/vshop-signIN?straitTo=schedule";
 
@@ -44,6 +46,7 @@ const bottomCta = {
 
 const published = "November 27, 2026";
 const publishedDec = "December 7, 2026";
+const publishedDec16 = "December 16, 2026";
 
 export const DOC_BLOG_POSTS: BlogArticle[] = [
   {
@@ -1410,6 +1413,406 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
     faqSectionTitle: "Frequently Asked Questions",
     faqSectionSubtitle: "Get quick answers about identifying fake ESA letters, checking provider licenses, and spotting scam websites",
     faqSectionId: "faqs",
+    bottomCta,
+  },
+  {
+    id: "more-than-one-esa",
+    slug: "more-than-one-esa",
+    categorySlug: "esa-guide",
+    url: "/blog/esa-guide/more-than-one-esa/",
+    canonicalUrl: "https://myesatherapist.com/blog/esa-guide/more-than-one-esa/",
+    schema: moreThanOneEsaSchema,
+    title: "Can You Have More Than One ESA? Multiple Emotional Support Animals and Documentation",
+    cardTitle: "Can You Have More Than One ESA? Multiple Emotional Support Animals and Documentation",
+    metaTitle: "ESA Letter for Multiple Pets: Can You Have 2 ESAs? - My ESA Therapist",
+    metaDescription:
+      "Can you have more than one ESA? See how housing law treats multiple emotional support animals and what documentation each animal needs.",
+    ogTitle: "ESA Letter for Multiple Pets: Can You Have 2 ESAs? - My ESA Therapist",
+    ogDescription:
+      "Can you have more than one ESA? See how housing law treats multiple emotional support animals and what documentation each animal needs.",
+    shortDescription:
+      "You can request more than one ESA for housing, but approval depends on whether each animal has a disability-related purpose and if the accommodation is considered reasonable under applicable fair housing rules.",
+    keyHighlights: [
+      "You can request more than one ESA for housing. The Fair Housing Act does not set a fixed numerical limit.",
+      "Approval depends on a disability-related need for each animal and whether the accommodation is reasonable.",
+      "Two people in the same household can each request a separate ESA if each person has a disability-related need.",
+      "One letter can cover more than one animal if it identifies each animal and explains the need for each.",
+      "A housing provider can deny a specific animal in limited situations, and that decision does not automatically apply to the other animals.",
+    ],
+    category: "ESA Guide",
+    author: allyson,
+    reviewedBy: { ...maxPhillips, date: publishedDec16 },
+    publishDate: publishedDec16,
+    lastUpdated: publishedDec16,
+    cardImage: "/blog-images/more-than-one-esa/two-esas-at-home.webp",
+    ogImageAlt: "Woman at home with a dog and a cat beside a folder for a housing request",
+    ...heroes,
+    questionCallout: {
+      question: "Can two people in the same household have separate ESAs?",
+      answer:
+        "Yes. Two people in the same household can each request a separate ESA as a housing accommodation if each person has a disability-related need for their animal. Each request is evaluated based on the individual's circumstances and applicable fair housing requirements.",
+    },
+    introParagraphs: [
+      "You can request more than one emotional support animal (ESA) as a housing accommodation. The Fair Housing Act (FHA) does not specify a fixed numerical limit on emotional support animals. However, requesting multiple animals as ESAs does not automatically mean a housing provider must approve all of them. The disability-related need for each animal and the circumstances of the request matter.",
+      "Recent changes to the Department of Housing and Urban Development (HUD)'s enforcement policy have also affected how requests involving untrained ESAs are handled. This guide explains the rules, documentation considerations, and situations in which a housing provider may challenge an ESA accommodation request.",
+    ],
+    introImage: {
+      src: "/blog-images/more-than-one-esa/two-esas-at-home.webp",
+      alt: "Woman sitting at home between a dog and a cat, with a folder on the coffee table",
+      width: 1280,
+      height: 720,
+      fullWidth: true,
+    },
+    tocItems: [
+      { id: "istheresaesalimit", label: "Is There an ESA Limit?" },
+      { id: "fairhousing", label: "How the Fair Housing Act Treats Multiple Emotional Support Animals" },
+      { id: "multiplepetsletter", label: "ESA Letter for Multiple Pets: What It Should Include" },
+      { id: "howmanyesas", label: "How Many ESAs Can You Have? What Your Provider Will Consider" },
+      { id: "practicaltips", label: "Practical Tips Before Requesting Two or More Emotional Support Animals" },
+      { id: "travelandpublicplaces", label: "What About Travel and Public Places?" },
+      { id: "faqs", label: "Frequently Asked Questions" },
+    ],
+    sections: [
+      {
+        id: "istheresaesalimit",
+        title: "Is There an ESA Limit?",
+        paragraphs: [
+          "The Fair Housing Act does not establish a specific numerical limit on assistance animals. Instead, its reasonable accommodation provision focuses on whether an accommodation is necessary to give a person with a disability an equal opportunity to use and enjoy their home.",
+          "This means there is no automatic federal rule limiting every person to one ESA. However, requesting two or more ESAs does not guarantee approval. The disability-related need for each animal and the reasonableness of the requested accommodation are important considerations.",
+          "For example, a person may explain that two animals provide different forms of disability-related support. However, simply wanting another animal or having a strong bond with an animal does not establish a disability-related need for that animal as an ESA.",
+          "The legal treatment of untrained emotional support animals has also become more complicated following HUD's 2025 withdrawal of its previous assistance animal guidance and its May 2026 enforcement update.",
+          "If you are new to the topic, our overview of [what an emotional support animal is and how ESAs are protected](/blog/esa-guide/emotional-support-animal/) is a good place to start.",
+        ],
+      },
+      {
+        id: "fairhousing",
+        title: "How the Fair Housing Act Treats Multiple Emotional Support Animals",
+        paragraphs: [
+          "The Fair Housing Act requires housing providers to consider reasonable accommodation requests from people with disabilities. Under [24 CFR § 100.204](https://www.ecfr.gov/current/title-24/subtitle-B/chapter-I/part-100/subpart-D/section-100.204), refusing a necessary and reasonable accommodation to housing rules or policies may violate the FHA.",
+          "However, HUD's approach to animal-related accommodation requests has changed.",
+        ],
+        subsections: [
+          {
+            title: "Recent HUD Updates on Emotional Support Animals",
+            paragraphs: [
+              "HUD withdrew its January 2020 assistance animal guidance (FHEO-2020-01), effective as of September 17, 2025. This guidance previously explained how housing providers should evaluate requests involving emotional support animals, including requests for multiple animals.",
+              "On May 22, 2026, HUD's Office of Fair Housing and Equal Opportunity (FHEO) issued a new enforcement memorandum. It directed the agency to prioritize complaints involving animals individually trained to perform disability-related tasks. Under this policy, requests involving untrained ESAs are no longer treated as presumptively reasonable in HUD's enforcement process. In other words, HUD no longer provides enforcement and guidance related to ESAs. The FHA and individual states are now fully responsible for setting and enforcing ESA guidance.",
+              "However, while the memorandum changes HUD's enforcement approach, it does not amend the Fair Housing Act. It also does not eliminate the right to bring a private legal action related to ESAs under the FHA.",
+              "As a result, the legal treatment of untrained ESAs requires careful consideration of the applicable laws and individual circumstances. People requesting accommodation for multiple ESAs should understand that approval is not automatic.",
+            ],
+          },
+          {
+            title: "What a Landlord Can Ask",
+            paragraphs: [
+              "When your disability or need is not obvious, a housing provider can ask for reliable documentation affirming that you have an eligible disability. For a request involving multiple animals, the individual may need to explain how each animal relates to the requested accommodations. The information required will depend on the individual’s circumstances and applicable laws.",
+              "In practice, they may want to see:",
+            ],
+            listItems: [
+              "That you have a disability, as defined under fair housing law",
+              "That each animal provides support related to that disability",
+              "Basic details about each animal, such as the type of animal",
+            ],
+            afterListParagraphs: [
+              "A landlord generally cannot ask for your diagnosis, your medical records, or details about your mental health or disability treatment. They also cannot require a specific form or a certification from an ESA registry, as there are no official state, national, or federal ESA registries. Certificates, vests, patches, or other identifying documents purchased online also do not provide proof of need for an ESA.",
+            ],
+          },
+          {
+            title: "When a Landlord Can Say No to a Specific Animal",
+            paragraphs: [
+              "A housing provider can deny a request for a particular ESA in limited situations. Under the FHA's guidance, these include when the specific animal:",
+            ],
+            listItems: [
+              "Poses a direct threat to the health or safety of others that cannot be reduced by another accommodation",
+              "Would cause substantial physical damage to others' property that cannot be reduced by another accommodation",
+              "Would create an undue financial and administrative burden to the landlord, or fundamentally change the housing provider's operations",
+            ],
+            afterListParagraphs: [
+              "These decisions should be based on the individual animal's actual behavior, not fears about a breed or species. Space can come into play too. Several large dogs in a small studio apartment may raise questions that two cats would not. If one animal is denied, that decision does not automatically apply to the other. Rather, each individual animal will receive their own approval or denial by the landlord.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "multiplepetsletter",
+        title: "ESA Letter for Multiple Pets: What It Should Include",
+        paragraphs: [
+          "An ESA letter for multiple pets works best when it clearly addresses each animal and how they individually support specific disability needs. You can usually have one letter that lists all of your animals or separate ESA letters for each. Either way, the letter should leave no doubt that every animal is part of your accommodation request and disability treatment plan.",
+          "A strong letter typically includes:",
+        ],
+        listItems: [
+          "The provider's information: Name, license type, license number, state of licensure, and contact details.",
+          "A statement of disability: Affirmation that you have a condition that substantially limits one or more major life activities, without needing to name the diagnosis.",
+          "Each animal identified: The species and, where helpful, the name of each animal.",
+          "The need for each animal: A short explanation of how each animal helps with your disability symptoms and daily functioning.",
+          "A date and signature: Landlords often prefer recent letters, so check whether yours is current/issued within the past year.",
+        ],
+        afterListParagraphs: [
+          "Want to see how this looks on paper? Review our [ESA letter sample and breakdown](/blog/esa-guide/esa-letter-sample/) to understand the format before you request your own.",
+          "The letter must come from a licensed healthcare professional who has evaluated you. That can include psychologists, licensed clinical social workers, licensed counselors, psychiatrists, and other qualified clinicians. Learn more about [who can write an ESA letter](/blog/esa-guide/who-can-write-an-esa-letter/) and what qualifications to look for.",
+        ],
+        bannerImage: {
+          src: "/blog-images/more-than-one-esa/letter-for-two-animals.webp",
+          alt: "A letter on a desk next to small photos of a dog and a cat",
+          width: 1280,
+          height: 720,
+          fullWidth: true,
+        },
+        bannerPosition: "bottom",
+      },
+      {
+        id: "howmanyesas",
+        title: "How Many ESAs Can You Have? What Your Provider Will Consider",
+        paragraphs: [
+          "There is no set answer to how many ESAs you can have. A licensed provider will use clinical judgment to decide whether each animal is part of your disability treatment plan. They may ask questions like:",
+        ],
+        listItems: [
+          "How does each animal help with your symptoms?",
+          "Do the animals help in different ways, or at different times of day?",
+          "How long have you had each animal, and what changes have you noticed related to your disability and daily living activities?",
+          "Can you care for all of the animals in your current living situation?",
+        ],
+        afterListParagraphs: [
+          "Some people find that one animal helps calm anxiety at night while another encourages daily routine, like walks or a regular feeding schedule. Others find that simply one animal meets their needs well. A provider will not recommend more animals than your disability situation supports, and an honest conversation leads to more useful supporting documentation.",
+          "Some states have their own rules about ESA documentation. California has additional requirements for healthcare practitioners issuing an [ESA letter in California](/esa-letter-california/), including conditions involving the provider-client relationship. However, [AB 468](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB468) did not change existing fair housing protections or the right to request an ESA as a housing accommodation in California.",
+        ],
+      },
+      {
+        id: "practicaltips",
+        title: "Practical Tips Before Requesting Two or More Emotional Support Animals",
+        paragraphs: [
+          "Planning can make a request for two or more emotional support animals smoother for you and your landlord.",
+        ],
+        listItems: [
+          "Submit your request in writing. Include your letter and a brief note listing each animal. Keep copies of the letter as well as communications with your housing provider.",
+          "Be upfront. Request all animals at the same time when possible, rather than adding one later without notice or planning.",
+          "Show responsible ownership. Vaccination records, licensing where required, and proof of good behavior can help address safety concerns. Many landlords will require vaccination records to show your ESA is safe to be around other animals.",
+          "Know the fee rules. Requests to waive pet fees or deposits for assistance animals must be considered in light of the applicable fair housing law and the circumstances of the request. Although HUD's former 2020 guidance generally opposed these charges, that guidance has been withdrawn. A 2025 federal court decision also illustrates that an ESA-related fee waiver is not automatically guaranteed in every situation. Consult your local disability rights agency for further guidance.",
+          "Respect community rules. Leash rules, waste cleanup, and noise policies still apply to ESAs. Your animal must demonstrate it is safe to be around people, property, and other animals.",
+        ],
+        afterListParagraphs: [
+          "If you are ready to talk with a licensed professional about your needs, you can [start an ESA letter evaluation online](/esa-letter-online/). A provider will decide whether an ESA letter is appropriate for you and, if so, how many animals are appropriate.",
+        ],
+      },
+      {
+        id: "travelandpublicplaces",
+        title: "What About Travel and Public Places?",
+        paragraphs: [
+          "ESA housing protections do not carry over to air travel or public places. In December 2020, the U.S. Department of Transportation revised its rules so that airlines are no longer required to accept emotional support animals as a reasonable accommodation. Most airlines now treat ESAs as pets, which means pet fees and size limits apply to each animal you travel with.",
+          "ESAs also do not have the same public access rights as service animals under the Americans with Disabilities Act (ADA). Stores, restaurants and hotels can apply their usual pet policies to your animals. It is best practice to contact the business or organization to ask about their animal policies prior to attempting to bring your ESA.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can I have two emotional support animals in one apartment?",
+        a: "Yes, if a licensed provider documents a disability-related need for each animal and the landlord has no valid reason to deny a specific animal. The landlord can review each animal individually.",
+      },
+      {
+        q: "Do I need a separate ESA letter for each animal?",
+        a: "Not necessarily. One letter can cover more than one animal, as long as it clearly identifies each animal and explains the disability-related need for each. Some landlords may prefer separate letters, so ask what they expect.",
+      },
+      {
+        q: "Can a landlord limit me to one ESA because of a pet policy?",
+        a: "A general pet limit does not automatically apply to a reasonable accommodation request under the Fair Housing Act. However, a housing provider may evaluate whether the requested accommodation is necessary and reasonable based on the individual circumstances and applicable law.",
+      },
+      {
+        q: "Can I add a second ESA later?",
+        a: "Yes. If your needs change, talk with your provider about whether updated documentation makes sense for you and your situation. Then submit a new accommodation request to your housing provider before the animal moves into the property with you.",
+      },
+      {
+        q: "Does an ESA registry help with multiple animals?",
+        a: "No. An online registration or certificate does not independently establish a disability-related need for multiple animals. Documentation should come from an appropriate healthcare provider and provide sufficient information to support the accommodation request.",
+      },
+    ],
+    faqSectionTitle: "Frequently Asked Questions",
+    faqSectionSubtitle:
+      "Find quick answers about having multiple ESAs, documenting the need for each animal, landlord approval, separate ESA letters, and housing accommodation rules.",
+    faqSectionId: "faqs",
+    bottomCta,
+  },
+  {
+    id: "what-is-an-esa-letter",
+    slug: "what-is-an-esa-letter",
+    categorySlug: "esa-guide",
+    url: "/blog/esa-guide/what-is-an-esa-letter/",
+    canonicalUrl: "https://myesatherapist.com/blog/esa-guide/what-is-an-esa-letter/",
+    schema: whatIsAnEsaLetterSchema,
+    title: "ESA Letter Explained: What It Is, Who Needs One, and What It Covers",
+    cardTitle: "ESA Letter Explained: What It Is, Who Needs One, and What It Covers",
+    metaTitle: "What Is an ESA Letter? Who Needs One & What It Covers",
+    metaDescription:
+      "ESA letter explained: what it is, what it includes, who may need one, and how it differs from an ESA registration or service dog documentation.",
+    ogTitle: "What Is an ESA Letter and What Does It Include?",
+    ogDescription:
+      "ESA letter explained: what it is, what it includes, who may need one, and how it differs from an ESA registration or service dog documentation.",
+    shortDescription:
+      "An ESA letter is a document issued by a state-licensed mental health professional after an evaluation. It confirms a person's disability-related need for an emotional support animal and can support housing accommodation requests under the Fair Housing Act (FHA).",
+    keyHighlights: [
+      "An ESA letter is issued by a state-licensed mental health professional after an evaluation.",
+      "It confirms a disability-related need for an emotional support animal and can support a housing request under the Fair Housing Act.",
+      "It is not a pet registration, certificate, or license, and it does not give the same public access rights as a trained service animal.",
+      "It does not serve as a medical certificate, formal diagnosis, or proof of disability for every legal purpose.",
+      "The letter generally includes the professional's details, the disability-related need, how the animal helps, the date, and a signature. It should not disclose medical history.",
+    ],
+    category: "ESA Guide",
+    author: allyson,
+    reviewedBy: { ...maxPhillips, date: publishedDec16 },
+    publishDate: publishedDec16,
+    lastUpdated: publishedDec16,
+    cardImage: "/blog-images/what-is-an-esa-letter/letter-by-the-window.webp",
+    ogImageAlt: "Man sitting by a window with a dog, holding a closed envelope",
+    ...heroes,
+    questionCallout: {
+      question: "Can an ESA letter be used as proof of a disability?",
+      answer:
+        "No. An ESA letter confirms a person's disability-related need for an emotional support animal, but it does not serve as a medical certificate, formal diagnosis, or proof of disability for every legal purpose. It provides housing providers with documentation to consider an ESA accommodation request under the Fair Housing Act (FHA).",
+    },
+    introParagraphs: [
+      "What makes an animal an Emotional Support Animal (ESA)? Is it the support they provide, the bond they have with their owners, or the documentation? The answer goes beyond simple companionship. Pets can offer comfort and emotional support, but an animal is not an ESA just because it is a pet. What matters is the owner's disability-related need for the animal, which is explored through a disability evaluation by a licensed healthcare professional.",
+      "This is where an [ESA letter evaluation](/) becomes important. So, what is an ESA letter? It confirms an individual’s disability-related need for an ESA. However, an ESA letter is not a pet registration, certificate, or license. It also does not give an emotional support animal the same public access rights as a [trained service animal](https://www.ada.gov/topics/service-animals/) under the Americans with Disabilities Act (ADA).",
+      "Knowing who needs an ESA letter and who may qualify is important. It also helps to understand the housing protections an ESA letter may provide.",
+    ],
+    introImage: {
+      src: "/blog-images/what-is-an-esa-letter/letter-by-the-window.webp",
+      alt: "Man sitting by a window with a black and white dog, holding a closed envelope",
+      width: 1280,
+      height: 720,
+      fullWidth: true,
+    },
+    tocItems: [
+      { id: "whatisan", label: "What Is an ESA Letter? What You Need to Know" },
+      { id: "whocanwrite", label: "Who Can Write an ESA Letter?" },
+      { id: "whoneeds", label: "Who Needs an ESA Letter?" },
+      { id: "whatcovers", label: "What Does an ESA Letter Cover?" },
+      { id: "howtoget", label: "How to Get an ESA Letter Online?" },
+      { id: "conclusion", label: "In Conclusion" },
+      { id: "faqs", label: "Frequently Asked Questions" },
+    ],
+    sections: [
+      {
+        id: "whatisan",
+        title: "What Is an ESA Letter? What You Need to Know",
+        paragraphs: [
+          "An emotional support animal letter confirms an individual’s disability-related need for an ESA. It explains how the animal helps with a disability-related need and is typically issued by a licensed healthcare or mental health professional who has completed an evaluation with the individual who applied for the ESA.",
+          "Under the Fair Housing Act (FHA), an ESA letter may support a request for housing accommodation to live with an ESA where pets may not otherwise be allowed. However, owning a pet or having a strong bond with it does not automatically qualify someone for an ESA.",
+          "**Note:** The cost of an ESA letter depends on the provider and their evaluation services. Before starting with the evaluation, check the [ESA letter cost](/pricing/) and what is included in the fees. Beware of ESA scams, instant ESA letters, and fake sites selling certifications or registries. There is no official government registry or certification for ESAs in the United States, so any site selling one is not offering a recognized document or any legal protections.",
+        ],
+      },
+      {
+        id: "whocanwrite",
+        title: "Who Can Write an ESA Letter?",
+        paragraphs: [
+          "A licensed mental health professional (LMHP) issues an ESA letter after an individual evaluation. The professional must be licensed in the state where the client lives and qualified to assess their mental health needs. LMHPs [who can write an ESA letter](/blog/esa-guide/who-can-write-an-esa-letter/) may include licensed psychologists, psychiatrists, clinical social workers, counselors, and other qualified mental health practitioners.",
+          "During the ESA evaluation, the professional will discuss your disability and mental health concerns. They will also consider how these concerns affect your daily life and whether an ESA could help improve quality of life. The decision to issue an ESA letter rests with the professional and their clinical judgment.",
+          "An ESA letter cannot be issued simply by purchasing a certificate, registering a pet online, or completing an automated questionnaire. A valid letter requires a proper evaluation. The professional must also confirm a disability-related need for the animal. In other words, the only way to obtain legitimate ESA accommodations is through a valid mental health evaluation and subsequent ESA approval letter.",
+        ],
+      },
+      {
+        id: "whoneeds",
+        title: "Who Needs an ESA Letter?",
+        paragraphs: [
+          "An ESA letter may help people with mental or emotional disabilities. Some may find that an ESA helps them manage everyday challenges. People dealing with conditions such as anxiety, depression, or post-traumatic stress disorder (PTSD) may consider an ESA evaluation. These conditions and other [disorders listed in the DSM-5](/blog/qualifying-conditions/conditions-that-may-qualify-for-an-esa/) can affect daily life. Emotional support from an animal may help some individuals manage these challenges.",
+          "However, having a mental health condition alone does not automatically make someone eligible for an ESA letter. The person must have a qualifying disability. They must also show a disability-related need for the animal. A state-licensed mental health professional evaluates these factors to see whether an ESA is appropriate for the person’s individual circumstances.",
+          "People who require an ESA letter for housing accommodation may use it to support a request under the Fair Housing Act (FHA). For example, someone living in an apartment with a no-pets policy may request to keep their ESA as part of reasonable accommodation under the FHA. The decision, however, depends on the individual’s circumstances and applicable housing laws. [ESA laws](/esa-laws/) can vary by state. Simply owning a pet or having a disability diagnosis will not automatically give you the right to keep your animal with you in rental housing.",
+        ],
+      },
+      {
+        id: "whatcovers",
+        title: "What Does an ESA Letter Cover?",
+        paragraphs: [
+          "An ESA letter contains information that confirms the individual’s disability-related need for an emotional support animal. It is written by a state-licensed mental health professional after an appropriate ESA evaluation. The document generally includes the following details:",
+        ],
+        listItems: [
+          "**Mental Health Professional’s Details:** The professional’s name, license type, license number, and contact details.",
+          "**Disability-Related Need:** A statement confirming that the individual has a mental or emotional disability and needs an ESA.",
+          "**ESA Recommendation:** A statement explaining how the animal supports the individual’s mental or emotional health symptoms and needs.",
+          "**Date of Issue:** The date the ESA letter was issued as well as the date of the evaluation.",
+          "**Professional’s Signature:** The signature of the licensed professional who issued the letter.",
+        ],
+        afterListParagraphs: [
+          "Remember what an ESA letter should not include. It should not disclose your medical history or past diagnoses. Housing providers generally need to see only the information required to verify the disability and need for an ESA. Anything beyond that is not legally required and should not be disclosed without the individual’s consent. You can also refer to an [ESA letter sample](/blog/esa-guide/esa-letter-sample/) to understand what information is actually included in the document, as well as what isn’t included.",
+        ],
+        bannerImage: {
+          src: "/blog-images/what-is-an-esa-letter/reviewing-the-letter.webp",
+          alt: "A clinician reading a letter at a desk while a small dog sits beside her",
+          width: 1280,
+          height: 720,
+          fullWidth: true,
+        },
+        bannerPosition: "bottom",
+      },
+      {
+        id: "howtoget",
+        title: "How to Get an ESA Letter Online?",
+        paragraphs: [
+          "Getting an [ESA letter online](/esa-letter-online/) starts with an evaluation conducted by a licensed mental health professional. In this, the professional determines whether an ESA would be right for you. Here’s how the process of getting an ESA letter usually works:",
+        ],
+        subsections: [
+          {
+            title: "Step 1: Find a State-Licensed Mental Health Professional",
+            paragraphs: [
+              "Look for an LMHP who is licensed and authorized to practice in your state. This could be a psychologist, licensed clinical social worker, or other qualified practitioner.",
+            ],
+          },
+          {
+            title: "Step 2: Complete an ESA Evaluation",
+            paragraphs: [
+              "During the evaluation, the professional will ask you about a few things. These include your mental health, symptoms, and how they affect your daily life. They will also ask questions about your animal and your ability to care for it.",
+            ],
+          },
+          {
+            title: "Step 3: Explain Your Need for an ESA",
+            paragraphs: [
+              "Talk about how your animal provides comfort and support to you in your daily life. Explain how having the animal helps manage your daily challenges related to your mental health struggles, such as anxiety and depression.",
+            ],
+          },
+          {
+            title: "Step 4: Clinical Decision (You May Receive an ESA Letter)",
+            paragraphs: [
+              "The LMHP will make a clinical decision based on your evaluation. If the professional finds that an ESA is appropriate for your needs and disability treatment plan, they may issue an ESA letter.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "conclusion",
+        title: "In Conclusion",
+        paragraphs: [
+          "An emotional support animal can be a meaningful part of someone’s life. It offers comfort during difficult moments and support through daily challenges. Deciding whether to get an ESA letter and go through an ESA evaluation is a personal step that should be based on an individual’s circumstances and mental health needs.",
+          "Before starting the process, take time to understand the requirements, responsibilities, and how ESA documentation may be used. An ESA letter is not a registration; it supports housing requests only, and it comes from a licensed professional after evaluation.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How long is an ESA letter valid?",
+        a: "There is no fixed expiration date for an ESA letter under the Fair Housing Act (FHA). Landlords may ask for reliable, current documentation, and requirements can vary. Check FHA guidance and your state's rules. Reach out to a local disability rights organization for further guidance and support.",
+      },
+      {
+        q: "Can I move to another state during an ESA evaluation?",
+        a: "If you move to any other state during your ESA evaluation, you must inform your evaluating professional. They should be licensed in the state you are moving to for the ESA letter to be issued. Licensing information varies by state, so they will check whether they can continue the ESA evaluation or refer you to a new professional for your ESA evaluation. Some healthcare providers are licensed in multiple states to help alleviate issues such as this.",
+      },
+      {
+        q: "Can I take my ESA to public places if I have an ESA letter?",
+        a: "No. An ESA letter does not give public access rights to emotional support animals under the Americans with Disabilities Act (ADA). You generally cannot take your ESA to stores, restaurants, or other public places. Check the rules of each place and your state before taking your ESA out. See the ADA's guidance on service animals.",
+      },
+      {
+        q: "Can a landlord reject an ESA letter?",
+        a: "A landlord generally cannot reject an ESA accommodation request simply because of a no-pets policy. However, they may deny it if the request does not meet FHA requirements, the animal poses a direct threat to others, or causes an undue financial burden on the landlord.",
+      },
+      {
+        q: "Can I use the same ESA letter for a new apartment?",
+        a: "Possibly. A new housing provider may accept the same letter if it is current and still reflects your need, but they may ask for updated documentation. The new housing provider may review the letter as a part of your reasonable accommodation request.",
+      },
+      {
+        q: "Does an ESA letter apply to all types of housing?",
+        a: "No. Under the Fair Housing Act (FHA), an ESA letter may apply to almost all types of housing, but certain exceptions could exist. These include owner-occupied buildings with four or fewer units and certain single-family homes rented directly by the owner without involving a real estate agent.",
+      },
+    ],
+    faqSectionTitle: "Frequently Asked Questions",
+    faqSectionId: "faqs",
+    nextStepIntro:
+      "Now that you know what an ESA letter is, these guides can help you learn more about getting one and what to explore next.",
     bottomCta,
   },
   ...publicAndTherapistPosts({ allyson, maxPhillips, heroes, bottomCta, publishedDec }),
