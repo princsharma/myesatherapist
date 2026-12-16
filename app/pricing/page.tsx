@@ -19,7 +19,7 @@ import { CHARGE_AND_REFUND, pageSocial, applySheetSeo } from "@/lib/seo";
 
 const PRICING_TITLE = "How Much Does an ESA Letter Cost in 2026? | My ESA Therapist";
 const PRICING_DESCRIPTION =
-  "Discover ESA letter pricing, what's included, and how the evaluation works. Transparent costs with licensed professionals no hidden fees.";
+  "Your card is authorized when you book your ESA evaluation. You are charged only after your evaluation is completed and an ESA letter is issued.";
 
 export const metadata: Metadata = applySheetSeo({
   title: PRICING_TITLE,
@@ -91,7 +91,7 @@ export default function PricingPage() {
 
         <FaqSection
           title="Frequently Asked Questions About ESA Letter Pricing and Payment"
-          subtitle="Get answers to common questions about ESA letters and our service."
+          subtitle="Get answers to common questions about ESA & PSD letter pricing and how payment works."
           faqs={PRICING_FAQS}
         />
 
@@ -99,7 +99,7 @@ export default function PricingPage() {
           title="Ready to Start Your ESA Evaluation With a Licensed Professional?"
           description={
             <>
-              Choose your package and book your appointment today. You are only charged when you book. See the{" "}
+              Choose your package and book your appointment today. Your card is authorized when you book your ESA evaluation. You are charged only after your evaluation is completed and an ESA letter is issued. See the{" "}
               <Link href="/refund-policy/" className="underline underline-offset-2 hover:text-white">
                 Refund Policy
               </Link>{" "}

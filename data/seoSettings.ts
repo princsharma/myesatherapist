@@ -43,7 +43,7 @@ export const SEO_SETTINGS: Record<string, SheetSeo> = {
     "ogType": "website"
   },
   "/refund-policy/": {
-    "title": "Refund & Cancellation Policy | My ESA Therapist",
+    "title": "Refund & Cancelation Policy",
     "description": "Review the refund policy of My ESA Therapist. Learn about eligibility, conditions, and how refunds are handled for ESA letter evaluations and services.",
     "robots": "image",
     "ogType": "article"
@@ -182,7 +182,7 @@ export const SEO_SETTINGS: Record<string, SheetSeo> = {
   },
   "/pricing/": {
     "title": "How Much Does an ESA Letter Cost in 2026? | My ESA Therapist",
-    "description": "Discover ESA letter pricing, what's included, and how the evaluation works. Transparent costs with licensed professionals no hidden fees.",
+    "description": "Your card is authorized when you book your ESA evaluation. You are charged only after your evaluation is completed and an ESA letter is issued.",
     "robots": "full",
     "ogType": "website"
   },

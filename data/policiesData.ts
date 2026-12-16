@@ -1541,11 +1541,11 @@ export const POLICIES_DATA: PolicyDocument[] = [
           {
             "type": "subblock",
             "tag": "4.1",
-            "title": "Evaluation Completed",
+            "title": "ESA Letter Issued",
             "paragraphs": [
               {
-                "html": "Once an evaluation has been conducted, fees are considered earned for professional services rendered, regardless of outcome.",
-                "text": "Once an evaluation has been conducted, fees are considered earned for professional services rendered, regardless of outcome."
+                "html": "Once an evaluation has been conducted and an ESA letter has been issued upon the clinical determination of the licensed mental health provider, no refunds will be issued.",
+                "text": "Once an evaluation has been conducted and an ESA letter has been issued upon the clinical determination of the licensed mental health provider, no refunds will be issued."
               }
             ],
             "items": []

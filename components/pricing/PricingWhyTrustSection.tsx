@@ -12,7 +12,7 @@ const EVALUATION_STEPS = [
   },
   {
     title: "Card Authorization",
-    description: "Your card is charged when you book the evaluation.",
+    description: "A temporary card authorization is placed, with no immediate charge.",
     icon: "/esa-icons/icon-14.svg",
   },
   {
@@ -36,7 +36,7 @@ export function PricingWhyTrustSection() {
             You Only Pay After Your Evaluation: How Billing Works
           </h2>
           <p className="body-large max-w-[854px] mx-auto">
-            Your card is charged when you book. A refund applies only if the evaluation cannot be completed. A completed evaluation is non-refundable.
+            Your card is authorized when you book your ESA evaluation. You are charged only after your evaluation is completed and an ESA letter is issued.
           </p>
         </div>
 

@@ -80,7 +80,7 @@ export async function generateMetadata({ params }: PolicyPageProps): Promise<Met
 
   if (slug === "refund-policy") {
     return applySheetSeo({
-      title: "Refund & Cancellation Policy | My ESA Therapist",
+      title: "Refund & Cancelation Policy",
       description:
         "Review the refund policy of My ESA Therapist. Learn about eligibility, conditions, and how refunds are handled for ESA letter evaluations and services.",
       robots: {
