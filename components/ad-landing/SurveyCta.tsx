@@ -23,7 +23,7 @@ function subscribe(fn: () => void) {
     listeners.delete(fn);
   };
 }
-function useChosenState() {
+export function useChosenState() {
   return useSyncExternalStore(subscribe, () => chosenState, () => "");
 }
 
@@ -51,7 +51,7 @@ export function SurveyCta({
   letter,
   tone = "gold",
   className = "",
-  showArrow = true,
+  showArrow = false,
 }: {
   children: React.ReactNode;
   letter?: Letter;

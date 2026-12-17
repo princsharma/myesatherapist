@@ -2,9 +2,10 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { Check, X, Phone, Home, PiggyBank, PawPrint, ShieldCheck, Lock } from "lucide-react";
+import { Check, X, Phone, ShieldCheck, Lock } from "lucide-react";
 import { SurveyCta, SurveyTextLink, StateStart } from "@/components/ad-landing/SurveyCta";
 import { VideoStory } from "@/components/ad-landing/VideoStory";
+import { LetterPreview } from "@/components/ad-landing/LetterPreview";
 
 // Paid-ads landing page. Kept out of search and the sitemap on purpose.
 export const metadata: Metadata = {
@@ -18,22 +19,30 @@ export const metadata: Metadata = {
 const PHONE_HREF = "tel:+18884124041";
 const PHONE_TEXT = "(888) 412-4041";
 
-const BENEFITS = [
+const CLAUSES = [
   {
-    icon: Home,
+    rule: "No pets are allowed on the premises.",
     title: "Live with your pet, even in no-pet housing",
-    text: "Under the Fair Housing Act you can ask for a reasonable accommodation to keep your emotional support animal at home.",
+    text: "An emotional support animal is not treated as a pet. You can ask for a reasonable accommodation to keep yours at home.",
   },
   {
-    icon: PiggyBank,
+    rule: "Monthly pet rent and a pet deposit apply.",
     title: "No pet rent or pet deposit",
     text: "When an ESA letter is accepted, pet deposits and monthly pet rent typically do not apply, subject to provider review.",
   },
   {
-    icon: PawPrint,
+    rule: "Restricted breeds and large dogs are not permitted.",
     title: "No breed or size limits",
     text: "When an ESA accommodation request is granted, ESAs are generally exempt from breed and size limitations.",
   },
+];
+
+const RECEIPT: [string, string][] = [
+  ["Online ESA evaluation", "$99"],
+  ["Licensed mental health professional", "included"],
+  ["ESA letter if clinically approved", "included"],
+  ["Secure email delivery", "included"],
+  ["Phone, email and chat support", "included"],
 ];
 
 const COMPARE: { label: string; us: boolean; them: boolean }[] = [
@@ -48,14 +57,6 @@ const STEPS = [
   { title: "Answer a few questions", text: "About 4 minutes, from your phone. Free to start." },
   { title: "Meet your clinician", text: "A video or phone visit with a clinician licensed in your state." },
   { title: "Get your letter by email", text: "If approved, usually within 24 to 72 hours of your visit." },
-];
-
-const INCLUDED = [
-  "Online ESA evaluation",
-  "Licensed mental health professional",
-  "ESA letter if clinically approved",
-  "Secure email delivery",
-  "Phone, email and chat support",
 ];
 
 const CLINICIANS = [
@@ -109,32 +110,15 @@ function Stars({ className = "size-4" }: { className?: string }) {
   );
 }
 
-function Eyebrow({ children, light = false }: { children: React.ReactNode; light?: boolean }) {
-  return (
-    <span className={`font-sans text-[13px] font-bold uppercase tracking-[0.14em] ${light ? "text-accent" : "text-[#8A6A0B]"}`}>{children}</span>
-  );
-}
-
-function Tick({ children, light = false }: { children: React.ReactNode; light?: boolean }) {
-  return (
-    <li className="flex items-start gap-3">
-      <span className={`mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full ${light ? "bg-white/15 text-accent" : "bg-[#E4F1EE] text-[#1D6E72]"}`}>
-        <Check aria-hidden strokeWidth={3} className="size-3.5" />
-      </span>
-      <span className={`font-sans text-[16px] font-semibold leading-6 ${light ? "text-white" : "text-[#1A3D4F]"}`}>{children}</span>
-    </li>
-  );
-}
-
 function Reassure({ light = false }: { light?: boolean }) {
   return (
-    <p className={`flex flex-wrap items-center gap-x-4 gap-y-1 font-sans text-[13px] font-semibold ${light ? "text-white/85" : "text-[#5F6B6F]"}`}>
+    <div className={`flex flex-wrap items-center gap-x-4 gap-y-1 font-sans text-[13px] font-semibold ${light ? "text-white/85" : "text-[#5F6B6F]"}`}>
       <span className="flex items-center gap-1.5">
         <Lock aria-hidden className="size-3.5" /> Free to start
       </span>
       <span>About 4 minutes</span>
       <span>No charge unless approved</span>
-    </p>
+    </div>
   );
 }
 
@@ -144,6 +128,10 @@ export default function EsaLetterOnlineAdPage() {
       <style>{`
         .adlp-faq summary::-webkit-details-marker { display: none; }
         .adlp-faq[open] .adlp-faq-plus { transform: rotate(45deg); }
+        @keyframes adlp-write { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+        .adlp-write { animation: adlp-write 0.7s ease-out both; }
+        @media (prefers-reduced-motion: reduce) { .adlp-write { animation: none; } }
+        .adlp-receipt { --tooth: 14px; -webkit-mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) bottom / var(--tooth) 51% repeat-x, linear-gradient(#000 0 0) top / 100% 50% no-repeat; mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) bottom / var(--tooth) 51% repeat-x, linear-gradient(#000 0 0) top / 100% 50% no-repeat; }
         @media (max-width: 1023px) { .met-live-chat { bottom: calc(96px + env(safe-area-inset-bottom)) !important; } }
       `}</style>
 
@@ -167,64 +155,40 @@ export default function EsaLetterOnlineAdPage() {
       </header>
 
       <main className="flex-1">
-        {/* Hero: the outcome, the proof, and step one of the evaluation in the same view */}
-        <section className="color-gradient relative overflow-hidden">
-          <div className="mx-auto grid max-w-[1200px] items-center gap-6 px-4 pb-10 pt-6 sm:gap-8 sm:px-6 sm:pt-8 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14 lg:px-8 lg:pb-20 lg:pt-16">
-            <div>
+        {/* Hero: the letter itself is the picture. Picking a state writes it onto the page. */}
+        <section className="relative bg-[#16384A]">
+          <div className="mx-auto grid max-w-[1200px] gap-8 px-4 pb-10 pt-7 sm:px-6 lg:grid-cols-[1fr_470px] lg:gap-12 lg:px-8 lg:pb-0 lg:pt-16">
+            <div className="lg:pb-20">
               <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
                 <Stars />
                 <span className="font-sans text-[14px] font-bold text-white">4.9 on ConsumerAffairs</span>
-                <span className="font-sans text-[14px] font-semibold text-white/80">6,500+ clients</span>
+                <span className="font-sans text-[14px] font-semibold text-white/75">6,500+ clients</span>
               </div>
-              <h1 className="mt-3 font-heading !text-[30px] font-bold !leading-[1.12] text-white sm:mt-4 sm:!text-[48px] lg:!text-[58px]">
-                Keep your pet home with you.
-                <span className="mt-1 block text-accent">Legit ESA letter, $99.</span>
+              <h1 className="mt-3 font-heading !text-[32px] font-bold !leading-[1.1] text-white sm:mt-5 sm:!text-[52px] lg:!text-[64px] lg:!leading-[1.04]">
+                Your lease says no pets. This letter says otherwise.
               </h1>
-              <p className="mt-3 font-sans text-[16px] leading-6 text-white/90 sm:hidden">
-                A licensed clinician in your state. Pay only if you are approved.
-              </p>
-              <p className="mt-4 hidden max-w-[540px] font-sans text-[18px] leading-7 text-white/90 sm:block">
-                Meet a clinician licensed in your state by video or phone. If you are approved, your ESA letter is emailed to you. If
-                not, you pay nothing.
-              </p>
-              <ul className="mt-6 hidden space-y-3 lg:block">
-                <Tick light>Real evaluation, signed by a licensed clinician</Tick>
-                <Tick light>100% refund if no ESA letter is issued</Tick>
-                <Tick light>Private, HIPAA-compliant visit from home</Tick>
-              </ul>
+              <div className="mt-3 max-w-[520px] font-sans text-[16px] leading-6 text-white/85 sm:mt-5 sm:text-[19px] sm:leading-8">
+                A real ESA letter evaluation with a clinician licensed in your state. $99, and only if you are approved.
+              </div>
+
+              <div className="mt-6 max-w-[520px] rounded-[20px] bg-white p-4 shadow-[0_24px_50px_-28px_rgba(0,0,0,0.7)] sm:mt-8 sm:p-5">
+                <label className="block font-sans text-[15px] font-bold text-[#16384A]">Where do you live?</label>
+                <div className="mt-2.5">
+                  <StateStart buttonLabel="See if I qualify" />
+                </div>
+                <div className="mt-3">
+                  <Reassure />
+                </div>
+              </div>
             </div>
 
-            {/* Step one, on the page */}
-            <div className="rounded-[26px] bg-white p-5 shadow-[0_30px_60px_-30px_rgba(0,0,0,0.6)] sm:p-7">
-              <div className="flex items-center justify-between">
-                <span className="font-sans text-[12px] font-bold uppercase tracking-[0.14em] text-[#8A6A0B]">Step 1 of 3</span>
-                <span className="flex gap-1.5" aria-hidden>
-                  <span className="h-1.5 w-8 rounded-full bg-[#1D6E72]" />
-                  <span className="h-1.5 w-8 rounded-full bg-line-200" />
-                  <span className="h-1.5 w-8 rounded-full bg-line-200" />
-                </span>
-              </div>
-              <h2 className="mt-3 font-heading text-[26px] font-bold leading-8 text-[#1A3D4F]">Where do you live?</h2>
-              <p className="mt-1 font-sans text-[15px] leading-6 text-[#5F6B6F]">We match you with a clinician licensed in your state.</p>
-              <div className="mt-4">
-                <StateStart stack buttonLabel="See if I qualify" />
-              </div>
-              <div className="mt-3">
-                <Reassure />
-              </div>
-              <div className="mt-5 flex items-center gap-3 rounded-[16px] bg-[#FBF4DC] p-3.5">
-                <Image src="/badges/money-back-guarantee-seal.svg" alt="" width={48} height={48} unoptimized className="size-12 shrink-0" />
-                <p className="font-sans text-[14px] font-semibold leading-5 text-[#1A3D4F]">
-                  100% refund if no ESA letter is issued. Your card is charged only after you are approved.
-                </p>
-              </div>
-            </div>
+            <LetterPreview />
           </div>
         </section>
 
         {/* Trust seals */}
         <section aria-label="Why people trust us" className="border-b border-line-200 bg-white">
-          <ul className="mx-auto grid max-w-[1200px] grid-cols-2 gap-x-4 gap-y-4 px-4 py-6 sm:px-6 lg:grid-cols-4 lg:px-8">
+          <ul className="mx-auto grid max-w-[1200px] grid-cols-2 gap-x-4 gap-y-4 px-4 pb-6 pt-14 sm:px-6 lg:grid-cols-2 lg:gap-x-10 lg:py-9 lg:pr-[520px] lg:pl-8">
             {[
               ["/badges/state-licensed-clinicians-seal.svg", "State-licensed clinicians"],
               ["/badges/hipaa-compliant-seal.svg", "HIPAA-compliant visits"],
@@ -239,72 +203,92 @@ export default function EsaLetterOnlineAdPage() {
           </ul>
         </section>
 
-        {/* What the letter does for the reader */}
-        <section className="py-14 lg:py-20">
-          <div className="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8">
-            <div className="mx-auto max-w-[720px] text-center">
-              <Eyebrow>Why get an ESA letter</Eyebrow>
-              <h2 className="heading-h2 mt-3">Stop choosing between your home and your pet</h2>
+        {/* The lease clauses an ESA letter speaks to */}
+        <section className="py-14 lg:py-24">
+          <div className="mx-auto grid max-w-[1200px] gap-10 px-4 sm:px-6 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16 lg:px-8">
+            <div className="lg:sticky lg:top-28 lg:self-start">
+              <h2 className="heading-h2">Three lines in your lease that an ESA letter speaks to</h2>
+              <div className="body-large mt-4">
+                Under the Fair Housing Act you can ask your housing provider for a reasonable accommodation to live with your emotional
+                support animal.
+              </div>
+              <div className="mt-7 flex flex-col items-start gap-3">
+                <SurveyCta>See if I qualify</SurveyCta>
+                <Reassure />
+              </div>
             </div>
-            <div className="mt-9 grid gap-5 lg:grid-cols-3">
-              {BENEFITS.map((item) => (
-                <article key={item.title} className="rounded-[22px] bg-white p-6 ring-1 ring-line-200">
-                  <span className="flex size-12 items-center justify-center rounded-full bg-[#1A3D4F] text-accent">
-                    <item.icon aria-hidden className="size-6" />
-                  </span>
-                  <h3 className="mt-4 font-sans text-[19px] font-bold leading-7 text-[#1A3D4F]">{item.title}</h3>
-                  <p className="body-text mt-2">{item.text}</p>
-                </article>
-              ))}
-            </div>
-            <div className="mt-9 flex flex-col items-center gap-3">
-              <SurveyCta>See if I qualify</SurveyCta>
-              <Reassure />
+
+            <div className="relative rounded-[6px] bg-[#FFFEFA] px-5 py-7 shadow-[0_30px_60px_-40px_rgba(22,56,74,0.6)] ring-1 ring-[#E6DFD0] sm:px-10 sm:py-10">
+              <span aria-hidden className="absolute left-1/2 top-0 h-7 w-24 -translate-x-1/2 -translate-y-1/2 rotate-[-2deg] bg-[#E8B92C]/55" />
+              <div className="font-heading text-[15px] font-bold tracking-[0.02em] text-[#7A8388]">Residential lease agreement, page 4</div>
+              <ol className="mt-5 space-y-7">
+                {CLAUSES.map((clause) => (
+                  <li key={clause.rule} className="border-t border-dashed border-[#D9D2C2] pt-6 first:border-t-0 first:pt-0">
+                    <div className="font-heading text-[21px] leading-8 text-[#8A8F92] line-through decoration-[#B4432F] decoration-[3px] sm:text-[24px]">
+                      {clause.rule}
+                    </div>
+                    <div className="mt-3 flex items-start gap-3">
+                      <span className="mt-0.5 flex size-7 shrink-0 items-center justify-center rounded-full bg-[#16384A] text-accent">
+                        <Check aria-hidden strokeWidth={3} className="size-4" />
+                      </span>
+                      <div>
+                        <div className="font-sans text-[18px] font-bold leading-7 text-[#16384A]">{clause.title}</div>
+                        <div className="body-text mt-1">{clause.text}</div>
+                      </div>
+                    </div>
+                  </li>
+                ))}
+              </ol>
             </div>
           </div>
         </section>
 
-        {/* The offer */}
-        <section className="bg-white py-14 lg:py-20">
-          <div className="mx-auto grid max-w-[1200px] items-center gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:gap-14 lg:px-8">
-            <div className="relative mx-auto w-full max-w-[560px]">
-              <div className="overflow-hidden rounded-[22px] shadow-[0_30px_60px_-34px_rgba(26,61,79,0.7)] ring-1 ring-line-200">
-                <Image
-                  src="/images/blog/emotional-support-animal-letter-sample-image.webp"
-                  alt="Sample ESA letter on a clipboard beside a dog"
-                  width={1024}
-                  height={576}
-                  quality={85}
-                  sizes="(min-width: 1024px) 560px, 92vw"
-                  className="h-auto w-full"
-                />
-              </div>
-              <span className="absolute -top-3 left-4 rounded-full bg-[#1A3D4F] px-4 py-2 font-sans text-[13px] font-bold text-white shadow-lg">
-                Sample letter
-              </span>
-            </div>
+        {/* The offer, written as the receipt it is */}
+        <section className="bg-[#16384A] py-14 lg:py-24">
+          <div className="mx-auto grid max-w-[1100px] items-center gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8">
             <div>
-              <Eyebrow>One price, nothing hidden</Eyebrow>
-              <h2 className="heading-h2 mt-3">Your ESA letter evaluation</h2>
-              <div className="mt-4 flex flex-wrap items-end gap-x-3 gap-y-1">
-                <span className="font-heading text-[64px] font-bold leading-none text-[#1A3D4F]">$99</span>
-                <span className="pb-2 font-sans text-[16px] font-semibold text-[#5F6B6F]">one time, charged only if approved</span>
+              <h2 className="heading-h2 !text-white">One price. Here is the whole bill.</h2>
+              <div className="mt-4 max-w-[460px] font-sans text-[18px] leading-8 text-white/85">
+                Starting is free. Your card is authorized when you book, and charged only after you are approved.
               </div>
-              <ul className="mt-6 space-y-3">
-                {INCLUDED.map((item) => (
-                  <Tick key={item}>{item}</Tick>
-                ))}
-              </ul>
               <div className="mt-7 flex flex-col items-start gap-3">
                 <SurveyCta letter="esa" className="w-full sm:w-auto">
                   Start my ESA evaluation
                 </SurveyCta>
-                <Reassure />
+                <Reassure light />
               </div>
-              <p className="mt-5 font-sans text-[14px] leading-6 text-[#5F6B6F]">
+              <div className="mt-6 max-w-[460px] font-sans text-[14px] leading-6 text-white/75">
                 Need a psychiatric service dog letter? The PSD evaluation is $99, or $179 with the ESA evaluation.{" "}
-                <SurveyTextLink className="font-bold text-[#1D6E72] underline underline-offset-4">Start here</SurveyTextLink>
-              </p>
+                <SurveyTextLink className="font-bold text-accent underline underline-offset-4">Start here</SurveyTextLink>
+              </div>
+            </div>
+
+            <div className="adlp-receipt mx-auto w-full max-w-[400px] bg-[#FFFEFA] px-6 pb-10 pt-7 font-sans text-[#16384A] shadow-[0_30px_60px_-30px_rgba(0,0,0,0.7)] lg:rotate-[1.5deg]">
+              <div className="text-center font-heading text-[22px] font-bold">My ESA Therapist</div>
+              <div className="mt-1 text-center text-[13px] font-semibold text-[#7A8388]">ESA letter evaluation</div>
+              <div className="mt-5 space-y-2.5 border-y border-dashed border-[#BFB8A8] py-4 text-[15px]">
+                {RECEIPT.map(([item, price]) => (
+                  <div key={item} className="flex items-baseline justify-between gap-4">
+                    <span className="font-semibold">{item}</span>
+                    <span className="shrink-0 font-bold tabular-nums">{price}</span>
+                  </div>
+                ))}
+              </div>
+              <div className="mt-4 space-y-2 text-[15px]">
+                <div className="flex items-baseline justify-between gap-4">
+                  <span className="font-semibold">To start today</span>
+                  <span className="font-bold tabular-nums">$0</span>
+                </div>
+                <div className="flex items-baseline justify-between gap-4">
+                  <span className="font-semibold">If no letter is issued</span>
+                  <span className="font-bold tabular-nums">$0</span>
+                </div>
+                <div className="flex items-baseline justify-between gap-4 border-t-2 border-[#16384A] pt-3">
+                  <span className="text-[17px] font-extrabold">If you are approved</span>
+                  <span className="font-heading text-[40px] font-bold leading-none tabular-nums">$99</span>
+                </div>
+              </div>
+              <div className="mt-5 text-center text-[13px] font-semibold text-[#7A8388]">One time. No subscription. No registration fees.</div>
             </div>
           </div>
         </section>
@@ -313,12 +297,11 @@ export default function EsaLetterOnlineAdPage() {
         <section className="py-14 lg:py-20">
           <div className="mx-auto max-w-[900px] px-4 sm:px-6 lg:px-8">
             <div className="text-center">
-              <Eyebrow>Know the difference</Eyebrow>
               <h2 className="heading-h2 mt-3">A real evaluation, not an online registry</h2>
-              <p className="body-large mx-auto mt-3 max-w-[640px]">
+              <div className="body-large mx-auto mt-3 max-w-[640px]">
                 ID cards and registrations are not proof of an assistance animal. A letter from a licensed professional who evaluated
                 you is.
-              </p>
+              </div>
             </div>
             <div className="mt-8 overflow-hidden rounded-[22px] bg-white ring-1 ring-line-200">
               <div className="grid grid-cols-[1fr_84px_84px] items-end gap-2 border-b border-line-200 bg-cream-100 px-4 py-3 sm:grid-cols-[1fr_150px_150px] sm:px-6">
@@ -347,7 +330,6 @@ export default function EsaLetterOnlineAdPage() {
         <section className="bg-white py-14 lg:py-20">
           <div className="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8">
             <div className="mx-auto max-w-[720px] text-center">
-              <Eyebrow>Client stories</Eyebrow>
               <h2 className="heading-h2 mt-3">Hear it from people who did it</h2>
               <div className="mt-3 flex items-center justify-center gap-2">
                 <Stars className="size-5" />
@@ -370,7 +352,6 @@ export default function EsaLetterOnlineAdPage() {
         <section className="py-14 lg:py-20">
           <div className="mx-auto grid max-w-[1200px] gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:gap-14 lg:px-8">
             <div>
-              <Eyebrow>How it works</Eyebrow>
               <h2 className="heading-h2 mt-3">Three steps, all from home</h2>
               <ol className="mt-7 space-y-5">
                 {STEPS.map((step, index) => (
@@ -380,14 +361,13 @@ export default function EsaLetterOnlineAdPage() {
                     </span>
                     <div>
                       <h3 className="font-sans text-[18px] font-bold leading-7 text-[#1A3D4F]">{step.title}</h3>
-                      <p className="body-text mt-0.5">{step.text}</p>
+                      <div className="body-text mt-0.5">{step.text}</div>
                     </div>
                   </li>
                 ))}
               </ol>
             </div>
             <div>
-              <Eyebrow>Who you will meet</Eyebrow>
               <h2 className="heading-h2 mt-3">Licensed clinicians, not a form</h2>
               <ul className="mt-7 space-y-3">
                 {CLINICIANS.map((person) => (
@@ -404,24 +384,24 @@ export default function EsaLetterOnlineAdPage() {
                   </li>
                 ))}
               </ul>
-              <p className="mt-4 font-sans text-[14px] leading-6 text-[#5F6B6F]">
+              <div className="mt-4 font-sans text-[14px] leading-6 text-[#5F6B6F]">
                 You are matched with a clinician licensed in your state. Availability varies by state.
-              </p>
+              </div>
             </div>
           </div>
         </section>
 
         {/* Guarantee */}
-        <section className="color-gradient py-14 lg:py-20">
+        <section className="bg-[#16384A] py-14 lg:py-20">
           <div className="mx-auto flex max-w-[900px] flex-col items-center gap-6 px-4 text-center sm:px-6 lg:px-8">
             <span className="flex size-20 items-center justify-center rounded-full bg-white/12 text-accent ring-1 ring-white/25">
               <ShieldCheck aria-hidden className="size-10" />
             </span>
             <h2 className="heading-h2 !text-white">No letter, no charge</h2>
-            <p className="max-w-[640px] font-sans text-[18px] leading-8 text-white/90">
+            <div className="max-w-[640px] font-sans text-[18px] leading-8 text-white/90">
               Your card is authorized when you book, to hold your appointment. You are charged only after your evaluation is completed
               and you are approved. If no ESA letter is issued, you get a 100% refund.
-            </p>
+            </div>
             <SurveyCta>See if I qualify</SurveyCta>
             <Reassure light />
           </div>
@@ -431,7 +411,6 @@ export default function EsaLetterOnlineAdPage() {
         <section className="bg-white py-14 lg:py-20">
           <div className="mx-auto max-w-[820px] px-4 sm:px-6 lg:px-8">
             <div className="text-center">
-              <Eyebrow>Before you start</Eyebrow>
               <h2 className="heading-h2 mt-3">Quick answers</h2>
             </div>
             <div className="mt-8 space-y-3">
@@ -443,16 +422,16 @@ export default function EsaLetterOnlineAdPage() {
                       +
                     </span>
                   </summary>
-                  <p className="body-text px-5 pb-5">{faq.a}</p>
+                  <div className="body-text px-5 pb-5">{faq.a}</div>
                 </details>
               ))}
             </div>
-            <p className="mt-6 text-center font-sans text-[15px] font-semibold text-[#1A3D4F]">
+            <div className="mt-6 text-center font-sans text-[15px] font-semibold text-[#1A3D4F]">
               Still unsure? Call us at{" "}
               <a href={PHONE_HREF} className="font-bold text-[#1D6E72] underline underline-offset-4">
                 {PHONE_TEXT}
               </a>
-            </p>
+            </div>
           </div>
         </section>
 
@@ -460,7 +439,7 @@ export default function EsaLetterOnlineAdPage() {
         <section className="py-14 lg:py-20">
           <div className="mx-auto max-w-[560px] px-4 text-center sm:px-6">
             <h2 className="heading-h2">Find out if you qualify today</h2>
-            <p className="body-large mt-3">Pick your state to start. It is free, and you are charged only if you are approved.</p>
+            <div className="body-large mt-3">Pick your state to start. It is free, and you are charged only if you are approved.</div>
             <div className="mt-6 text-left">
               <StateStart stack buttonLabel="See if I qualify" />
             </div>
@@ -490,21 +469,21 @@ export default function EsaLetterOnlineAdPage() {
               </li>
             ))}
           </ul>
-          <p className="mt-6 max-w-[980px] font-sans text-[13px] leading-6 text-white/75">
+          <div className="mt-6 max-w-[980px] font-sans text-[13px] leading-6 text-white/75">
             My ESA Therapist connects you with independent, state-licensed mental health professionals. An ESA or PSD letter is issued only
             after an evaluation and only when the clinician finds it clinically appropriate. Approval is not guaranteed. Housing providers
             review each accommodation request under the Fair Housing Act and applicable state law. We do not sell registrations,
             certificates or ID cards. Services are available where our clinicians are licensed.
-          </p>
-          <p className="mt-4 font-sans text-[13px] text-white/75">Questions? Call +1 {PHONE_TEXT} or email info@myesatherapist.com</p>
-          <p className="mt-4 font-sans text-[13px] text-white/60">&copy; My ESA Therapist</p>
+          </div>
+          <div className="mt-4 font-sans text-[13px] text-white/75">Questions? Call +1 {PHONE_TEXT} or email info@myesatherapist.com</div>
+          <div className="mt-4 font-sans text-[13px] text-white/60">&copy; My ESA Therapist</div>
         </div>
       </footer>
 
       {/* Sticky action on phones and tablets */}
       <div className="fixed inset-x-0 bottom-0 z-40 border-t border-line-200 bg-white/95 px-4 pb-[max(0.625rem,env(safe-area-inset-bottom))] pt-2.5 backdrop-blur lg:hidden">
         <SurveyCta className="w-full">See if I qualify</SurveyCta>
-        <p className="mt-1.5 text-center font-sans text-[12px] font-semibold text-[#5F6B6F]">$99 only if approved. Free to start.</p>
+        <div className="mt-1.5 text-center font-sans text-[12px] font-semibold text-[#5F6B6F]">$99 only if approved. Free to start.</div>
       </div>
     </div>
   );
