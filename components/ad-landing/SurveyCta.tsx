@@ -95,10 +95,10 @@ export function SurveyChoice({ children, letter }: { children: React.ReactNode; 
   );
 }
 
-export function StateStart({ buttonLabel = "See if I qualify" }: { buttonLabel?: string }) {
+export function StateStart({ buttonLabel = "See if I qualify", stack = false }: { buttonLabel?: string; stack?: boolean }) {
   const state = useChosenState();
   return (
-    <div className="flex w-full max-w-[520px] flex-col gap-3 sm:flex-row sm:items-center">
+    <div className={`flex w-full flex-col gap-3 ${stack ? "" : "max-w-[520px] sm:flex-row sm:items-center"}`}>
       <label className="relative block flex-1">
         <span className="sr-only">Your state</span>
         <select
@@ -117,7 +117,7 @@ export function StateStart({ buttonLabel = "See if I qualify" }: { buttonLabel?:
           <path d="M5 7.5l5 5 5-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
       </label>
-      <SurveyCta className="w-full sm:w-auto">{buttonLabel}</SurveyCta>
+      <SurveyCta className={stack ? "w-full !h-[58px] !text-[17px]" : "w-full sm:w-auto"}>{buttonLabel}</SurveyCta>
     </div>
   );
 }
