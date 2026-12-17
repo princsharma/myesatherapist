@@ -36,6 +36,39 @@ const CLAUSES = [
   },
 ];
 
+const SITUATIONS = [
+  {
+    title: "My landlord asked me for a letter",
+    text: "This is the most common reason people start. After your visit, approved letters are usually emailed within 24 to 72 hours, so you can hand it in quickly.",
+  },
+  {
+    title: "I am applying for a new place",
+    text: "It is generally best to submit your ESA letter before moving in. Providing documentation early helps avoid delays or misunderstandings.",
+  },
+  {
+    title: "I already live there with my pet",
+    text: "You can still ask. Housing providers must still consider reasonable accommodation requests even after tenancy has begun.",
+  },
+  {
+    title: "My landlord turned me down",
+    text: "A landlord may deny a request only when the legal requirements for denial are met. A letter from a licensed clinician who evaluated you is the supporting information a housing provider can ask for.",
+  },
+  {
+    title: "I live in student or campus housing",
+    text: "Students with disabilities may request an assistance animal as a reasonable accommodation in college or university housing when fair housing laws cover the housing.",
+  },
+  {
+    title: "I live in a condo or HOA community",
+    text: "You can make the same reasonable accommodation request to a condo association or HOA as you would to a landlord.",
+  },
+];
+
+const CARD_STEPS = [
+  { when: "When you book", text: "You pick a visit time and add your card. It is authorized to hold your appointment. It is not charged." },
+  { when: "After your visit", text: "If you are approved, your card is charged $99 and your letter is emailed to you." },
+  { when: "If you are not approved", text: "No charge is made. You pay nothing." },
+];
+
 const RECEIPT: [string, string][] = [
   ["Online ESA evaluation", "$99"],
   ["Licensed mental health professional", "included"],
@@ -92,8 +125,16 @@ const FAQS = [
     a: "The questions take about 4 minutes. After your visit, approved letters are usually emailed within 24 to 72 hours, depending on clinician availability in your state.",
   },
   {
+    q: "I already live there with my pet. Is it too late?",
+    a: "No. It is generally best to submit your letter early, but housing providers must still consider reasonable accommodation requests even after tenancy has begun.",
+  },
+  {
+    q: "Why do you ask for my card before the visit?",
+    a: "To hold your appointment with the clinician. The card is authorized, not charged. You are charged only after your evaluation is completed and you are approved.",
+  },
+  {
     q: "What if I have more than one pet, or need a PSD letter?",
-    a: "You can add another animal at checkout. A psychiatric service dog letter evaluation is $99, or $179 together with the ESA letter evaluation.",
+    a: "Each additional animal requires its own clinical evaluation and documentation. You can select this add-on at checkout. A psychiatric service dog letter evaluation is $99, or $179 together with the ESA letter evaluation.",
   },
 ];
 
@@ -272,9 +313,32 @@ export default function EsaLetterOnlineAdPage() {
           </div>
         </section>
 
+        {/* The situations real sign-ups described before they stopped */}
+        <section className="bg-white py-16 lg:py-24">
+          <div className="mx-auto max-w-[1160px] px-4 sm:px-6 lg:px-8">
+            <div className="mx-auto max-w-[720px] text-center">
+              <h2 className="heading-h2">Where are you with your landlord right now?</h2>
+              <div className="body-large mt-4">Find your situation. The first step is the same for all of them.</div>
+            </div>
+            <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {SITUATIONS.map((item) => (
+                <article key={item.title} className="rounded-[24px] bg-background p-6 ring-1 ring-line-200 sm:p-7">
+                  <h3 className="!font-sans !text-[19px] !leading-7 font-bold text-[#16384A]">&ldquo;{item.title}&rdquo;</h3>
+                  <div className="body-text mt-3">{item.text}</div>
+                </article>
+              ))}
+            </div>
+            <div className="mt-10 flex flex-col items-center gap-3">
+              <SurveyCta>See if I qualify</SurveyCta>
+              <Reassure />
+            </div>
+          </div>
+        </section>
+
         {/* The offer */}
-        <section className="px-4 sm:px-6 lg:px-8">
-          <div className="mx-auto grid max-w-[1160px] items-center gap-10 rounded-[32px] bg-[#16384A] px-5 py-10 sm:px-10 lg:grid-cols-2 lg:gap-16 lg:px-16 lg:py-16">
+        <section className="px-4 pt-16 sm:px-6 lg:px-8 lg:pt-24">
+          <div className="mx-auto max-w-[1160px] rounded-[32px] bg-[#16384A] px-5 py-10 sm:px-10 lg:px-16 lg:py-16">
+          <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
             <div>
               <h2 className="heading-h2 !text-white">One price. Here is the whole bill.</h2>
               <div className="mt-4 max-w-[440px] font-sans text-[18px] leading-8 text-white/85">
@@ -320,6 +384,18 @@ export default function EsaLetterOnlineAdPage() {
                   <div className="mt-1.5 text-[13px] font-semibold text-[#5F6B6F]">if no letter is issued</div>
                 </div>
               </div>
+            </div>
+          </div>
+            <div className="mt-10 border-t border-white/15 pt-8">
+              <h3 className="!font-sans !text-[19px] !leading-7 font-bold text-white">What happens to your card</h3>
+              <ol className="mt-5 grid gap-4 lg:grid-cols-3">
+                {CARD_STEPS.map((step) => (
+                  <li key={step.when} className="rounded-[20px] bg-white/8 p-5 ring-1 ring-white/15">
+                    <div className="font-sans text-[15px] font-bold text-accent">{step.when}</div>
+                    <div className="mt-1.5 font-sans text-[15px] leading-6 text-white/90">{step.text}</div>
+                  </li>
+                ))}
+              </ol>
             </div>
           </div>
         </section>
