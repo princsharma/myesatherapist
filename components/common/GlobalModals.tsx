@@ -37,7 +37,11 @@ export function GlobalModals() {
     window.addEventListener(OPEN_ESA_CHECKER_EVENT, onChecker);
 
     const delay = window.location.hash === "#exit-preview" ? 200 : 9500;
-    const timer = window.setTimeout(() => setExitMounted(true), delay);
+    // Ad landing pages (/get/...) keep one job: start the evaluation. No exit popup there.
+    const adPage = window.location.pathname.startsWith("/get/");
+    const timer = window.setTimeout(() => {
+      if (!adPage) setExitMounted(true);
+    }, delay);
 
     return () => {
       window.removeEventListener(OPEN_STATE_MODAL_EVENT, onState);
