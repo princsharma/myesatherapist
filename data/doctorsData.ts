@@ -83,9 +83,9 @@ export const DOCTORS_DATA: DoctorProfile[] = [
     licensedIn: "15+ States",
     method: "Video or Phone",
     focus: "Depression, PTSD",
-    avatar: "/doctors/leslie-kgamble-dr.webp",
-    avatarTablet: "/doctors/leslie-kgamble-dr-tablet.webp",
-    avatarMobile: "/doctors/leslie-kgamble-dr-mobile.webp",
+    avatar: "/doctors/leslie-k-gamble.webp",
+    avatarTablet: "/doctors/leslie-k-gamble-tablet.webp",
+    avatarMobile: "/doctors/leslie-k-gamble-mobile.webp",
     linkedin: "https://www.linkedin.com/in/leslie-gamble-727571366",
     trustStats: [
       {
@@ -190,9 +190,9 @@ export const DOCTORS_DATA: DoctorProfile[] = [
     licensedIn: "30+ States",
     method: "Video or Phone",
     focus: "Anxiety, Stress",
-    avatar: "/doctors/robert-staff-dr.webp",
-    avatarTablet: "/doctors/robert-staff-dr-tablet.webp",
-    avatarMobile: "/doctors/robert-staff-dr-mobile.webp",
+    avatar: "/doctors/robert-staaf.webp",
+    avatarTablet: "/doctors/robert-staaf-tablet.webp",
+    avatarMobile: "/doctors/robert-staaf-mobile.webp",
     linkedin: "https://www.linkedin.com/in/robert-staaf-b57b53333/",
     trustStats: [
       {
