@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useMemo, useState } from "react";
+import { startTransition, useEffect, useMemo, useState } from "react";
 import { ArrowRight, ArrowUpRight, Clock, Search, X } from "lucide-react";
 import { openEsaEligibilityChecker } from "@/components/common/evaluationCta";
 import { contributorProfileHref } from "@/data/contributorsData";
@@ -109,6 +109,7 @@ export function PostCard({ p, wide = false, priority = false }: { p: HubPost; wi
         <span className="text-base font-bold uppercase tracking-[0.14em] text-gold-600">{p.category}</span>
         <Link
           href={p.url}
+          prefetch={false}
           className={`mt-2 block font-heading font-bold leading-snug text-[#1A3D4F] transition-colors group-hover:text-[#1D6E72] after:absolute after:inset-0 ${
             wide ? "text-[28px] md:text-[28px]" : "text-[20px]"
           }`}
@@ -169,18 +170,30 @@ export function BlogHubExplorer({
   featured: HubPost;
 }) {
   const [q, setQ] = useState("");
+  const [filterQ, setFilterQ] = useState("");
 
   // Support links like /blog/?q=landlord
   useEffect(() => {
     const initial = new URLSearchParams(window.location.search).get("q");
     if (!initial) return;
-    const t = window.setTimeout(() => setQ(initial), 0);
+    const t = window.setTimeout(() => {
+      setQ(initial);
+      setFilterQ(initial);
+    }, 0);
     return () => window.clearTimeout(t);
   }, []);
 
-  const results = useMemo(() => searchPosts(posts, q), [posts, q]);
+  useEffect(() => {
+    if (q === filterQ) return;
+    const t = window.setTimeout(() => {
+      startTransition(() => setFilterQ(q));
+    }, 120);
+    return () => window.clearTimeout(t);
+  }, [q, filterQ]);
 
-  const filtering = q.trim() !== "";
+  const results = useMemo(() => searchPosts(posts, filterQ), [posts, filterQ]);
+
+  const filtering = filterQ.trim() !== "";
   const latest = posts[0] ? new Date(posts[0].updatedTs).toLocaleDateString("en-US", { month: "short", year: "numeric" }) : "";
   const toResults = () => document.getElementById("articles")?.scrollIntoView({ behavior: "smooth", block: "start" });
 
@@ -336,7 +349,7 @@ export function BlogHubExplorer({
 
       {filtering ? (
         /* ───── Results ───── */
-        <section className="bg-background py-12 md:py-16">
+        <section className="cv-auto bg-background py-12 md:py-16">
           <div className="mx-auto max-w-[1278px] px-4 sm:px-6 xl:px-0">
             <h2 className="heading-h2 text-primary">
               <>Results for &ldquo;{q.trim()}&rdquo;</>
@@ -411,7 +424,7 @@ export function BlogHubExplorer({
             const list = posts.filter((p) => p.categorySlug === c.slug);
             const [lead, ...rest] = list;
             return (
-              <section key={c.slug} id={c.slug} className={`scroll-mt-28 py-14 md:py-20 ${ci % 2 ? "bg-white" : "bg-background"}`}>
+              <section key={c.slug} id={c.slug} className={`cv-auto scroll-mt-28 py-14 md:py-20 ${ci % 2 ? "bg-white" : "bg-background"}`}>
                 <div className="mx-auto max-w-[1278px] px-4 sm:px-6 xl:px-0">
                   <div className="grid gap-6 border-b border-line-200 pb-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)] lg:items-end">
                     <div>

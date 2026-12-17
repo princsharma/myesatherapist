@@ -3,7 +3,7 @@
 import { track } from "@/lib/track";
 import React, { useState } from "react";
 import { BreakpointImage } from "@/components/common/BreakpointImage";
-// import { ChevronDown } from "lucide-react";
+type StateHeroData = Pick<StateData, "name" | "slug" | "heroTitle" | "heroSubtitle">;
 import { StateData } from "@/data/statesData";
 import { ReviewBadges } from "@/components/common/ReviewBadges";
 import { HeroStatPills } from "@/components/common/HeroStatPills";
@@ -145,7 +145,7 @@ function EvaluationFormCard({
   return (
     <div
       data-state-hero-form
-      className={`w-full bg-[rgba(245,166,54,0.26)] backdrop-blur-[18px] border border-[rgba(245,166,54,0.09)] shadow-[0px_2px_4px_rgba(0,0,0,0.15)] ${
+      className={`w-full bg-[rgba(250,242,224,0.92)] border border-[rgba(245,166,54,0.22)] shadow-[0px_2px_4px_rgba(0,0,0,0.15)] ${
         compact
           ? "rounded-[22px] p-4 sm:p-5"
           : tight
@@ -289,7 +289,7 @@ function EvaluationFormCard({
   );
 }
 
-export function StateHeroSection({ data }: { data: StateData }) {
+export function StateHeroSection({ data }: { data: StateHeroData }) {
   const stateName = data.name;
   const [formData, setFormData] = useState<HeroFormData>({
     firstName: "",

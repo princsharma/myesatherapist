@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useMemo, useState, type ReactNode } from "react";
+import { startTransition, useEffect, useMemo, useState, type ReactNode } from "react";
 import { ArrowRight, Search, X } from "lucide-react";
 import { CtaTile, Meta, PostCard, searchPosts, type HubPost } from "./BlogHubExplorer";
 
@@ -30,8 +30,16 @@ export function CategoryHubExplorer({
   gridTitle: string;
 }) {
   const [q, setQ] = useState("");
-  const results = useMemo(() => searchPosts(posts, q), [posts, q]);
-  const searching = q.trim() !== "";
+  const [filterQ, setFilterQ] = useState("");
+  useEffect(() => {
+    if (q === filterQ) return;
+    const t = window.setTimeout(() => {
+      startTransition(() => setFilterQ(q));
+    }, 120);
+    return () => window.clearTimeout(t);
+  }, [q, filterQ]);
+  const results = useMemo(() => searchPosts(posts, filterQ), [posts, filterQ]);
+  const searching = filterQ.trim() !== "";
   const toResults = () => document.getElementById("articles")?.scrollIntoView({ behavior: "smooth", block: "start" });
   const latest = posts[0] ? new Date(posts[0].updatedTs).toLocaleDateString("en-US", { month: "short", year: "numeric" }) : "";
   const minutes = posts.reduce((n, p) => n + p.minutes, 0);

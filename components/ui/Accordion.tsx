@@ -22,7 +22,7 @@ export function AccordionItem({
   return (
     <div
       className={cn(
-        "rounded-2xl border transition-all duration-200 overflow-hidden",
+        "rounded-2xl border transition-colors duration-200 overflow-hidden",
         isOpen
           ? "border-[#0F5B4C]/40 bg-white shadow-sm ring-1 ring-[#0F5B4C]/15"
           : "border-slate-200 bg-white/70 hover:bg-white hover:border-slate-300"

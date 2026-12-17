@@ -18,17 +18,23 @@ const RoutePrefetch = dynamic(
 
 /**
  * Loads non-visual root helpers (resize zoom scaler, hover prefetch, nav progress)
- * after first paint/idle so they don't compete with initial hydration or TBT.
+ * strictly during idle so they never compete with initial hydration or first-input INP.
  */
 export function DeferredChrome() {
-  const [ready, setReady] = useState(false);
+  const [config, setConfig] = useState<{
+    ready: boolean;
+    needsScaler: boolean;
+    hasHover: boolean;
+  }>({ ready: false, needsScaler: false, hasHover: false });
 
   useEffect(() => {
-    let done = false;
+    let cancelled = false;
     const activate = () => {
-      if (done) return;
-      done = true;
-      setReady(true);
+      if (cancelled) return;
+      const w = window.innerWidth;
+      const needsScaler = w >= 1024 && w < 1440;
+      const hasHover = window.matchMedia?.("(hover: hover) and (pointer: fine)").matches ?? false;
+      setConfig({ ready: true, needsScaler, hasHover });
     };
 
     const w = window as Window & {
@@ -36,28 +42,26 @@ export function DeferredChrome() {
       cancelIdleCallback?: (id: number) => void;
     };
 
+    let idleId: number | undefined;
     const timer = window.setTimeout(() => {
-      if (w.requestIdleCallback) w.requestIdleCallback(activate, { timeout: 1200 });
+      if (w.requestIdleCallback) idleId = w.requestIdleCallback(activate, { timeout: 2000 });
       else activate();
-    }, 1200);
-
-    window.addEventListener("pointerdown", activate, { once: true, passive: true });
-    window.addEventListener("keydown", activate, { once: true, passive: true });
+    }, 1500);
 
     return () => {
+      cancelled = true;
       window.clearTimeout(timer);
-      window.removeEventListener("pointerdown", activate);
-      window.removeEventListener("keydown", activate);
+      if (idleId !== undefined && w.cancelIdleCallback) w.cancelIdleCallback(idleId);
     };
   }, []);
 
-  if (!ready) return null;
+  if (!config.ready) return null;
 
   return (
     <>
-      <GlobalDesktopScaler />
+      {config.needsScaler && <GlobalDesktopScaler />}
       <NavigationProgress />
-      <RoutePrefetch />
+      {config.hasHover && <RoutePrefetch />}
     </>
   );
 }

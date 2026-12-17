@@ -56,7 +56,7 @@ function MobileSection({
         </span>
       </button>
       <div id={`m-${id}`} className={open ? "pb-5" : "hidden"}>
-        {children}
+        {open ? children : null}
       </div>
     </div>
   );
@@ -67,7 +67,7 @@ function MobileLinks({ items }: { items: { label: string; href: string; note?: s
     <ul className="space-y-1.5">
       {items.map((item) => (
         <li key={item.label}>
-          <Link href={item.href} className="flex min-h-[52px] items-center justify-between gap-3 rounded-xl bg-white px-4 py-2.5 ring-1 ring-line-200">
+          <Link href={item.href} prefetch={false} className="flex min-h-[52px] items-center justify-between gap-3 rounded-xl bg-white px-4 py-2.5 ring-1 ring-line-200">
             <span>
               <span className="block text-[16px] font-semibold leading-snug text-[#1A3D4F]">{item.label}</span>
               {item.note && <span className="block text-base leading-snug text-body-text">{item.note}</span>}
@@ -272,39 +272,17 @@ export function Header() {
     return () => document.removeEventListener("keydown", onKey);
   }, [menu, sheet, close]);
 
-  // Phones: pin the page behind the open sheet (iOS-safe).
+  // Phones: lock background scroll without mutating body.position or forcing reflow.
   useEffect(() => {
     if (!sheet) return;
-    const body = document.body;
-    const header = headerRef.current;
-    const scrollY = window.scrollY;
-    const prev = { o: body.style.overflow, p: body.style.position, t: body.style.top, w: body.style.width, pt: body.style.paddingTop };
-    if (header) {
-      header.style.position = "fixed";
-      header.style.inset = "0 0 auto 0";
-      body.style.paddingTop = `${header.offsetHeight}px`;
-    }
-    document.documentElement.style.overflow = "hidden";
-    body.style.overflow = "hidden";
-    body.style.position = "fixed";
-    body.style.top = `-${scrollY}px`;
-    body.style.width = "100%";
+    const html = document.documentElement;
+    const prevOverflow = html.style.overflow;
+    html.style.overflow = "hidden";
     return () => {
-      document.documentElement.style.overflow = "";
-      body.style.overflow = prev.o;
-      body.style.position = prev.p;
-      body.style.top = prev.t;
-      body.style.width = prev.w;
-      body.style.paddingTop = prev.pt;
-      if (header) {
-        header.style.position = "";
-        header.style.inset = "";
-      }
+      html.style.overflow = prevOverflow;
       if (pendingFormScroll.current) {
         pendingFormScroll.current = false;
         requestAnimationFrame(() => scrollToStateHeroForm());
-      } else {
-        window.scrollTo(0, scrollY);
       }
     };
   }, [sheet]);

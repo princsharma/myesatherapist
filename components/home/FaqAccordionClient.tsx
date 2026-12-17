@@ -40,7 +40,7 @@ export function FaqAccordionClient({
           <details
             key={idx}
             open={isOpen}
-            className="w-full rounded-[20px] overflow-hidden shadow-sm transition-all duration-200"
+            className="w-full rounded-[20px] overflow-hidden shadow-sm transition-shadow duration-200"
           >
             <summary
               onClick={(event) => {
@@ -52,7 +52,7 @@ export function FaqAccordionClient({
                   window.setTimeout(() => setOpenIdx(next), 0);
                 });
               }}
-              className="w-full min-h-[58px] sm:min-h-[68px] xl:min-h-[74px] flex items-stretch text-left rounded-[20px] overflow-hidden transition-all duration-200 relative color-gradient cursor-pointer list-none [&::-webkit-details-marker]:hidden"
+              className="w-full min-h-[58px] sm:min-h-[68px] xl:min-h-[74px] flex items-stretch text-left rounded-[20px] overflow-hidden transition-colors duration-200 relative color-gradient cursor-pointer list-none [&::-webkit-details-marker]:hidden"
             >
               <div className="w-[56px] sm:w-[68px] xl:w-[78px] shrink-0 bg-accent flex items-center justify-center heading-h3 text-primary leading-none rounded-l-[20px] self-stretch">
                 {faq.num}

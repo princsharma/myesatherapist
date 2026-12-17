@@ -183,7 +183,7 @@ export function PolicyLeftSidebar({ currentSlug, policy }: PolicyLeftSidebarProp
             </button>
 
             <div
-              className={`fixed inset-0 z-[99999] h-[100dvh] max-h-[100dvh] flex transition-all duration-300 ${
+              className={`fixed inset-0 z-[99999] h-[100dvh] max-h-[100dvh] flex ${
                 isOpen ? "pointer-events-auto visible" : "pointer-events-none invisible"
               }`}
               role="dialog"
@@ -191,7 +191,7 @@ export function PolicyLeftSidebar({ currentSlug, policy }: PolicyLeftSidebarProp
             >
               <div
                 onClick={() => setIsOpen(false)}
-                className={`fixed inset-0 bg-black/60 backdrop-blur-xs transition-opacity duration-300 ease-in-out touch-none ${
+                className={`fixed inset-0 bg-black/60 transition-opacity duration-200 ease-in-out touch-none ${
                   isOpen ? "opacity-100" : "opacity-0"
                 }`}
               />

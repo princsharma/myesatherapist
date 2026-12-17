@@ -1,15 +1,32 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import { createPortal } from "react-dom";
 import Image from "next/image";
 import { X, ChevronRight } from "lucide-react";
 
 import { StateData } from "@/data/statesData";
 
+type StateTocData = Pick<
+  StateData,
+  | "tableOfContents"
+  | "therapistsTitle"
+  | "processTitle"
+  | "whoQualifiesTitle"
+  | "whyChooseTitle"
+  | "reviewsTitle"
+  | "benefitsTitle"
+  | "lawsTitle"
+  | "scamsTitle"
+  | "psdVsEsaTitle"
+  | "citiesTitle"
+  | "faqTitle"
+  | "ctaTitle"
+>;
+
 interface Props {
   stateName: string;
-  data?: StateData;
+  data?: StateTocData;
 }
 
 export function StateTableOfContents({ stateName, data }: Props) {
@@ -17,79 +34,81 @@ export function StateTableOfContents({ stateName, data }: Props) {
   const [isOpen, setIsOpen] = useState<boolean>(false);
   const [mounted, setMounted] = useState<boolean>(false);
 
-  const defaultTocItems = [
-    {
-      id: "therapists",
-      label: data?.therapistsTitle || "Our Licensed Clinicians",
-    },
-    {
-      id: "process",
-      label: data?.processTitle || `How the ${stateName} ESA Evaluation Process Works?`,
-    },
-    {
-      id: "who-qualifies",
-      label: data?.whoQualifiesTitle || `Who May Qualify for an ESA Letter in ${stateName}?`,
-    },
-    {
-      id: "why-choose",
-      label: data?.whyChooseTitle || "Why Choose My ESA Therapist?",
-    },
-    {
-      id: "reviews",
-      label: data?.reviewsTitle || "See What Our Clients Say",
-    },
-    {
-      id: "benefits",
-      label: data?.benefitsTitle || `Benefits of Having an ESA Letter in ${stateName}`,
-    },
-    {
-      id: "laws",
-      label: data?.lawsTitle || `ESA Laws for Tenants and Landlords in ${stateName}`,
-    },
-    {
-      id: "scams",
-      label: data?.scamsTitle || `${stateName} ESA Scams: What’s Real vs. Fake`,
-    },
-    {
-      id: "psd-vs-esa",
-      label: data?.psdVsEsaTitle || `Psychiatric Service Dogs vs. Emotional Support Animals in ${stateName}`,
-    },
-    {
-      id: "trusted-reviews",
-      label: `Trusted by Thousands of Pet Owners in ${stateName}`,
-    },
-    {
-      id: "pricing",
-      label: `Emotional Support Animal Plans & Pricing in ${stateName}`,
-    },
-    {
-      id: "available-cities",
-      label: data?.citiesTitle || `Available Everywhere in ${stateName}`,
-    },
-    {
-      id: "faq",
-      label: data?.faqTitle || "Frequently Asked Questions",
-    },
-    {
-      id: "cta",
-      label: data?.ctaTitle || "Ready to Start Your ESA Evaluation?",
-    },
-  ];
-
-  const tocItems = (data?.tableOfContents && data.tableOfContents.length > 0) ? data.tableOfContents : defaultTocItems;
+  const tocItems = useMemo(() => {
+    if (data?.tableOfContents && data.tableOfContents.length > 0) {
+      return data.tableOfContents;
+    }
+    return [
+      {
+        id: "therapists",
+        label: data?.therapistsTitle || "Our Licensed Clinicians",
+      },
+      {
+        id: "process",
+        label: data?.processTitle || `How the ${stateName} ESA Evaluation Process Works?`,
+      },
+      {
+        id: "who-qualifies",
+        label: data?.whoQualifiesTitle || `Who May Qualify for an ESA Letter in ${stateName}?`,
+      },
+      {
+        id: "why-choose",
+        label: data?.whyChooseTitle || "Why Choose My ESA Therapist?",
+      },
+      {
+        id: "reviews",
+        label: data?.reviewsTitle || "See What Our Clients Say",
+      },
+      {
+        id: "benefits",
+        label: data?.benefitsTitle || `Benefits of Having an ESA Letter in ${stateName}`,
+      },
+      {
+        id: "laws",
+        label: data?.lawsTitle || `ESA Laws for Tenants and Landlords in ${stateName}`,
+      },
+      {
+        id: "scams",
+        label: data?.scamsTitle || `${stateName} ESA Scams: What’s Real vs. Fake`,
+      },
+      {
+        id: "psd-vs-esa",
+        label: data?.psdVsEsaTitle || `Psychiatric Service Dogs vs. Emotional Support Animals in ${stateName}`,
+      },
+      {
+        id: "trusted-reviews",
+        label: `Trusted by Thousands of Pet Owners in ${stateName}`,
+      },
+      {
+        id: "pricing",
+        label: `Emotional Support Animal Plans & Pricing in ${stateName}`,
+      },
+      {
+        id: "available-cities",
+        label: data?.citiesTitle || `Available Everywhere in ${stateName}`,
+      },
+      {
+        id: "faq",
+        label: data?.faqTitle || "Frequently Asked Questions",
+      },
+      {
+        id: "cta",
+        label: data?.ctaTitle || "Ready to Start Your ESA Evaluation?",
+      },
+    ];
+  }, [stateName, data]);
 
   useEffect(() => {
     setMounted(true);
   }, []);
 
   useEffect(() => {
-    if (isOpen) {
-      document.body.style.overflow = "hidden";
-    } else {
-      document.body.style.overflow = "";
-    }
+    if (!isOpen) return;
+    const html = document.documentElement;
+    const prev = html.style.overflow;
+    html.style.overflow = "hidden";
     return () => {
-      document.body.style.overflow = "";
+      html.style.overflow = prev;
     };
   }, [isOpen]);
 
@@ -147,13 +166,13 @@ export function StateTableOfContents({ stateName, data }: Props) {
 
       {isOpen && (
         <div
-          className="fixed inset-0 z-[99999] flex transition-all duration-300 pointer-events-auto visible"
+          className="fixed inset-0 z-[99999] flex pointer-events-auto visible"
           role="dialog"
           aria-modal="true"
         >
           <div
             onClick={() => setIsOpen(false)}
-            className="fixed inset-0 bg-black/60 backdrop-blur-xs transition-opacity duration-300 ease-in-out opacity-100"
+            className="fixed inset-0 bg-black/60"
           />
 
           <div
