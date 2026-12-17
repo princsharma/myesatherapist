@@ -258,7 +258,7 @@ export const arizonaSchema = {
       "description": "Licensed Independent Clinical Social Worker with 13+ years of experience providing behavioral health care and ESA evaluations.",
       "image": {
         "@type": "ImageObject",
-        "url": "https://myesatherapist.com/images/doctors/leslie-k.-gamble-licsw-image.webp",
+        "url": "https://myesatherapist.com/images/doctors/leslie-k-gamble.webp",
       },
       "url": "https://myesatherapist.com/esa-doctors/dr-leslie-k-gamble/",
       "sameAs": ["https://www.linkedin.com/in/leslie-gamble-727571366"],

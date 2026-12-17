@@ -266,7 +266,7 @@ export const newHampshireSchema = {
       "description": "Licensed Independent Clinical Social Worker with 13+ years of experience providing behavioral health care and ESA evaluations.",
       "image": {
         "@type": "ImageObject",
-        "url": "https://myesatherapist.com/images/doctors/leslie-k.-gamble-licsw-image.webp"
+        "url": "https://myesatherapist.com/images/doctors/leslie-k-gamble.webp"
       },
       "url": "https://myesatherapist.com/esa-doctors/dr-leslie-k-gamble/",
       "sameAs": [

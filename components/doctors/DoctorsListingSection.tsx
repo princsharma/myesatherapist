@@ -37,7 +37,7 @@ const DOCTORS: Doctor[] = [
     licensedIn: "30+ States",
     method: "Video or Phone",
     focus: "Anxiety, Stress",
-    avatar: "/doctors/robert-staff-dr.webp",
+    avatar: "/doctors/robert-staaf.webp",
     linkedin: "https://www.linkedin.com/in/robert-staaf-b57b53333/",
   },
   {
@@ -49,7 +49,7 @@ const DOCTORS: Doctor[] = [
     licensedIn: "15+ States",
     method: "Video or Phone",
     focus: "Depression, PTSD",
-    avatar: "/doctors/leslie-kgamble-dr.webp",
+    avatar: "/doctors/leslie-k-gamble.webp",
     linkedin: "https://www.linkedin.com/in/leslie-gamble-727571366",
   },
   {

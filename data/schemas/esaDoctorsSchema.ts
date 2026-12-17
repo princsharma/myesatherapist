@@ -140,7 +140,7 @@ export const esaDoctorsSchema = {
       "description": "Leslie Gamble is a licensed therapist with 13 years of experience primarily in the healthcare field, working with individuals of all ages as well as couples and families. She values flexible, patient-focused care and implements practical homework assignments to help clients continue progress outside of sessions.",
       "image": {
         "@type": "ImageObject",
-        "url": "https://myesatherapist.com/images/doctors/leslie-k.-gamble-licsw-image.webp"
+        "url": "https://myesatherapist.com/images/doctors/leslie-k-gamble.webp"
       },
       "url": "https://myesatherapist.com/esa-doctors/dr-leslie-k-gamble/",
       "sameAs": [

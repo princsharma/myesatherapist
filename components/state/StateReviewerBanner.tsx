@@ -30,7 +30,7 @@ export function StateReviewerBanner({
   reviewerName = "Robert Staaf",
   reviewLabel = "Content reviewed by",
   updatedDate = "November 3, 2026",
-  reviewerImage = "/images/doctors/robert-staff-dr.webp",
+  reviewerImage = "/images/doctors/robert-staaf.webp",
   reviewerHref,
   reviewerLinkedin,
   className = "",
