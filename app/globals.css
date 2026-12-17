@@ -906,6 +906,11 @@ iframe[title="Visit tawk.to"] {
   height: 0 !important;
 }
 
+/* Prevent scrollbar layout shift when modals or drawers lock scroll */
+html {
+  scrollbar-gutter: stable;
+}
+
 /* Defer layout and paint cost for self-contained below-the-fold sections to improve TBT & INP. */
 .cv-auto {
   content-visibility: auto;

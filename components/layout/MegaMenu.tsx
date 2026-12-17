@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useMemo, useState, type ReactNode } from "react";
+import { useDeferredValue, useMemo, useState, type ReactNode } from "react";
 import { ArrowRight, ArrowUpRight, Mail, Phone, Search } from "lucide-react";
 import { CtaButton } from "@/components/common/CtaButton";
 import { openEsaEligibilityChecker } from "@/components/common/evaluationCta";
@@ -140,8 +140,9 @@ const SORTED_STATES = [...STATE_INDEX].sort((a, b) => a.name.localeCompare(b.nam
 
 export function useStateFilter() {
   const [q, setQ] = useState("");
+  const deferredQ = useDeferredValue(q);
   const groups = useMemo(() => {
-    const needle = q.trim().toLowerCase();
+    const needle = deferredQ.trim().toLowerCase();
     const list = SORTED_STATES.filter(
       (s) => !needle || s.name.toLowerCase().includes(needle) || s.abbreviation.toLowerCase() === needle,
     );
@@ -151,7 +152,7 @@ export function useStateFilter() {
       (by[letter] ||= []).push(s);
     }
     return Object.entries(by).sort(([a], [b]) => a.localeCompare(b));
-  }, [q]);
+  }, [deferredQ]);
   return { q, setQ, groups };
 }
 

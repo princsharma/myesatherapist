@@ -29,7 +29,7 @@ export function PricingTabSwitcher({
           role="tab"
           aria-selected={active === "esa"}
           onClick={() => setActive("esa")}
-          className={`flex-1 h-[51px] rounded-full body-large font-semibold transition-all duration-200 cursor-pointer flex items-center justify-center ${
+          className={`flex-1 h-[51px] rounded-full body-large font-semibold transition-colors duration-200 cursor-pointer flex items-center justify-center ${
             active === "esa"
               ? "bg-primary text-background shadow-[0px_2px_4px_-2px_rgba(0,0,0,0.12)]"
               : "text-primary hover:bg-primary/5"
@@ -42,7 +42,7 @@ export function PricingTabSwitcher({
           role="tab"
           aria-selected={active === "psd"}
           onClick={() => setActive("psd")}
-          className={`flex-1 h-[51px] rounded-full body-large font-semibold transition-all duration-200 cursor-pointer flex items-center justify-center ${
+          className={`flex-1 h-[51px] rounded-full body-large font-semibold transition-colors duration-200 cursor-pointer flex items-center justify-center ${
             active === "psd"
               ? "bg-primary text-background shadow-[0px_2px_4px_-2px_rgba(0,0,0,0.12)]"
               : "text-primary hover:bg-primary/5"

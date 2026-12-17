@@ -48,7 +48,7 @@ export function FaqRow({
         </h3>
         <span
           aria-hidden
-          className={`mt-[2px] flex size-7 shrink-0 items-center justify-center rounded-full ring-1 transition-all duration-300 ${
+          className={`mt-[2px] flex size-7 shrink-0 items-center justify-center rounded-full ring-1 transition-[transform,background-color,color] duration-200 ${
             open ? "rotate-45 bg-accent text-primary ring-accent" : "text-primary ring-primary/20 group-hover:ring-primary/40"
           }`}
         >

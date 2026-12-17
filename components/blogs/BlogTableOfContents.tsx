@@ -32,13 +32,12 @@ export function BlogTableOfContents({ items }: BlogTableOfContentsProps = {}) {
   }, []);
 
   useEffect(() => {
-    if (isOpen) {
-      document.body.style.overflow = "hidden";
-    } else {
-      document.body.style.overflow = "";
-    }
+    if (!isOpen) return;
+    const html = document.documentElement;
+    const prev = html.style.overflow;
+    html.style.overflow = "hidden";
     return () => {
-      document.body.style.overflow = "";
+      html.style.overflow = prev;
     };
   }, [isOpen]);
 
@@ -62,17 +61,23 @@ export function BlogTableOfContents({ items }: BlogTableOfContentsProps = {}) {
       if (el) observer.observe(el);
     });
 
+    let raf = 0;
     const handleScroll = () => {
-      if (window.innerHeight + window.pageYOffset >= document.documentElement.scrollHeight - 120) {
-        if (currentItems.length > 0) {
-          setActiveId(currentItems[currentItems.length - 1].id);
+      if (raf) return;
+      raf = window.requestAnimationFrame(() => {
+        raf = 0;
+        if (window.innerHeight + window.pageYOffset >= document.documentElement.scrollHeight - 120) {
+          if (currentItems.length > 0) {
+            setActiveId(currentItems[currentItems.length - 1].id);
+          }
         }
-      }
+      });
     };
     window.addEventListener("scroll", handleScroll, { passive: true });
 
     return () => {
       observer.disconnect();
+      if (raf) window.cancelAnimationFrame(raf);
       window.removeEventListener("scroll", handleScroll);
     };
   }, [currentItems]);
@@ -163,14 +168,14 @@ export function BlogTableOfContents({ items }: BlogTableOfContentsProps = {}) {
               <ChevronRight className="w-5 h-5 sm:w-6 sm:h-6 text-background stroke-[2.5] group-hover:translate-x-0.5 group-hover:text-accent transition-all" />
             </button>
             <div
-              className={`fixed inset-0 z-[99999] flex overflow-hidden transition-all duration-300 ${isOpen ? "pointer-events-auto visible" : "pointer-events-none invisible"
+              className={`fixed inset-0 z-[99999] flex overflow-hidden ${isOpen ? "pointer-events-auto visible" : "pointer-events-none invisible"
                 }`}
               role="dialog"
               aria-modal="true"
             >
               <div
                 onClick={() => setIsOpen(false)}
-                className={`fixed inset-0 bg-black/60 backdrop-blur-xs transition-opacity duration-300 ease-in-out ${isOpen ? "opacity-100" : "opacity-0"
+                className={`fixed inset-0 bg-black/60 transition-opacity duration-200 ease-in-out ${isOpen ? "opacity-100" : "opacity-0"
                   }`}
               />
 

@@ -37,12 +37,21 @@ export function GlobalModals() {
     window.addEventListener(OPEN_ESA_CHECKER_EVENT, onChecker);
 
     const delay = window.location.hash === "#exit-preview" ? 200 : 9500;
-    const timer = window.setTimeout(() => setExitMounted(true), delay);
+    const w = window as Window & {
+      requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number;
+      cancelIdleCallback?: (id: number) => void;
+    };
+    let idleId: number | undefined;
+    const timer = window.setTimeout(() => {
+      if (w.requestIdleCallback) idleId = w.requestIdleCallback(() => setExitMounted(true), { timeout: 2500 });
+      else setExitMounted(true);
+    }, delay);
 
     return () => {
       window.removeEventListener(OPEN_STATE_MODAL_EVENT, onState);
       window.removeEventListener(OPEN_ESA_CHECKER_EVENT, onChecker);
       window.clearTimeout(timer);
+      if (idleId !== undefined && w.cancelIdleCallback) w.cancelIdleCallback(idleId);
     };
   }, []);
 

@@ -113,10 +113,34 @@ export default async function DynamicStatePage({ params }: Props) {
       <TopBanner />
       <Header />
 
-      <StateTableOfContents stateName={data.name} data={data} />
+      <StateTableOfContents
+        stateName={data.name}
+        data={{
+          tableOfContents: data.tableOfContents,
+          therapistsTitle: data.therapistsTitle,
+          processTitle: data.processTitle,
+          whoQualifiesTitle: data.whoQualifiesTitle,
+          whyChooseTitle: data.whyChooseTitle,
+          reviewsTitle: data.reviewsTitle,
+          benefitsTitle: data.benefitsTitle,
+          lawsTitle: data.lawsTitle,
+          scamsTitle: data.scamsTitle,
+          psdVsEsaTitle: data.psdVsEsaTitle,
+          citiesTitle: data.citiesTitle,
+          faqTitle: data.faqTitle,
+          ctaTitle: data.ctaTitle,
+        }}
+      />
 
       <main className="flex-1 bg-background">
-        <StateHeroSection data={data} />
+        <StateHeroSection
+          data={{
+            name: data.name,
+            slug: data.slug,
+            heroTitle: data.heroTitle,
+            heroSubtitle: data.heroSubtitle,
+          }}
+        />
         <StateTrustBar data={data} />
         <AsSeenOnSection bgColor="bg-background" />
         <div id="therapists">
