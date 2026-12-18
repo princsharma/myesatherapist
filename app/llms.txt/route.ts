@@ -99,6 +99,8 @@ Hubs:
 Articles:
 - [What Is an Emotional Support Animal?](https://myesatherapist.com/blog/esa-guide/emotional-support-animal/)
 - [What Is an ESA Letter?](https://myesatherapist.com/blog/esa-guide/what-is-an-esa-letter/)
+- [Is My ESA Evaluation Private?](https://myesatherapist.com/blog/esa-guide/is-esa-evaluation-private/)
+- [What to Expect in an ESA Evaluation](https://myesatherapist.com/blog/esa-guide/esa-evaluation-questions/)
 - [ESA Letter Sample](https://myesatherapist.com/blog/esa-guide/esa-letter-sample/)
 - [How to Verify an ESA Letter](https://myesatherapist.com/blog/esa-guide/how-to-verify-an-esa-letter/)
 - [Is ESA Registration Legit?](https://myesatherapist.com/blog/esa-guide/is-esa-registration-legit/): Why ESA registries have no legal standing.
@@ -150,7 +152,7 @@ Articles:
 State-specific ESA letter pages (all 50 states plus Washington, DC). Use the state page when a query names that state; otherwise prefer the Find Your State and ESA Laws hubs.
 `;
 
-const LAST_REVIEWED = "November 5, 2026";
+const LAST_REVIEWED = "December 18, 2026";
 
 export function GET() {
   const states = Object.values(STATES_DATA)
