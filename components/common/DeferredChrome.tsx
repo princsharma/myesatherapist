@@ -44,7 +44,7 @@ export function DeferredChrome() {
 
     let idleId: number | undefined;
     const timer = window.setTimeout(() => {
-      if (w.requestIdleCallback) idleId = w.requestIdleCallback(activate, { timeout: 2000 });
+      if (w.requestIdleCallback) idleId = w.requestIdleCallback(activate);
       else activate();
     }, 1500);
 
