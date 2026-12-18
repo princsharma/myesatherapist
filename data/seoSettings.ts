@@ -217,8 +217,8 @@ export const SEO_SETTINGS: Record<string, SheetSeo> = {
     "ogType": "article"
   },
   "/blog/qualifying-conditions/esa-for-anxiety/": {
-    "title": "ESA for Anxiety: Eligibility & How to Qualify | My ESA Therapist",
-    "description": "Wondering if anxiety qualifies for an ESA? Explore eligibility requirements, potential benefits, housing protections, and what you need to qualify.",
+    "title": "Emotional Support Animal for Anxiety: Do You Qualify? - My ESA Therapist",
+    "description": "Does anxiety qualify for an emotional support animal? See ESA eligibility, benefits, housing protections, and how a licensed professional evaluates you.",
     "robots": "image",
     "ogType": "article"
   },
@@ -631,8 +631,8 @@ export const SEO_SETTINGS: Record<string, SheetSeo> = {
     "ogType": "article"
   },
   "/blog/qualifying-conditions/esa-for-depression/": {
-    "title": "ESA for Depression: Eligibility & How to Qualify | My ESA Therapist",
-    "description": "Learn how to qualify for an ESA for depression, who can evaluate your eligibility, and how emotional support animals may help with daily life.",
+    "title": "Emotional Support Animal for Depression: Do You Qualify? - My ESA Therapist",
+    "description": "Can an emotional support animal help with depression? Learn who qualifies, how a licensed professional evaluates you, and how to get an ESA letter.",
     "robots": "image",
     "ogType": "article"
   },
