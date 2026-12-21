@@ -921,6 +921,12 @@ iframe[title="Visit tawk.to"] {
   width: 0 !important;
   height: 0 !important;
 }
+/* Tawk puts inline display/visibility !important on its iframes, which beats the rule above.
+   Its wrapper divs carry no inline style, so hide those instead. */
+div:has(> iframe[title="Chat widget"]),
+div:has(> iframe[title="Visit tawk.to"]) {
+  display: none !important;
+}
 
 /* Prevent scrollbar layout shift when modals or drawers lock scroll */
 html {
