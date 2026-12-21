@@ -503,6 +503,10 @@ small,
   animation-play-state: paused;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee { animation: none; }
+}
+
 @media screen and (max-width: 767px) {
 
   input,
@@ -828,10 +832,22 @@ h5, h6 { font-size: 20px !important; line-height: 28px !important; }
   transition: transform 0.2s ease;
 }
 .met-buddy:hover { transform: scale(1.06); }
-.met-ear { transform-box: fill-box; animation: met-ear-sway 2.8s ease-in-out infinite; }
+/* SVG part animations repaint on the main thread under the drop-shadow filter, on every page.
+   Run them only while the dog greets or is hovered/focused, never forever (INP). */
+.met-live-chat { contain: layout style; }
+.met-ear { transform-box: fill-box; }
 .met-ear-left { transform-origin: 75% 80%; }
-.met-ear-right { transform-origin: 25% 80%; animation-direction: reverse; }
-.met-buddy-eyes { transform-box: fill-box; transform-origin: center; animation: met-buddy-blink 4.2s ease infinite; }
+.met-ear-right { transform-origin: 25% 80%; }
+.met-buddy-eyes { transform-box: fill-box; transform-origin: center; }
+.met-live-chat.is-greeting .met-ear,
+.met-live-chat:hover .met-ear,
+.met-live-chat:focus-within .met-ear { animation: met-ear-sway 2.8s ease-in-out infinite; }
+.met-live-chat.is-greeting .met-ear-right,
+.met-live-chat:hover .met-ear-right,
+.met-live-chat:focus-within .met-ear-right { animation-direction: reverse; }
+.met-live-chat.is-greeting .met-buddy-eyes,
+.met-live-chat:hover .met-buddy-eyes,
+.met-live-chat:focus-within .met-buddy-eyes { animation: met-buddy-blink 4.2s ease infinite; }
 @keyframes met-ear-sway {
   0%, 100% { transform: rotate(0deg); }
   50% { transform: rotate(-8deg); }

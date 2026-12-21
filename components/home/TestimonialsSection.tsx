@@ -104,7 +104,7 @@ export function TestimonialsSection({
                   />
                   <span aria-hidden className="absolute inset-0 bg-[linear-gradient(180deg,rgba(15,42,53,0)_45%,rgba(15,42,53,0.92)_100%)]" />
                   <span className="absolute left-1/2 top-1/2 flex size-[76px] -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-white/95 shadow-[0_10px_30px_rgba(0,0,0,0.35)] transition-transform duration-300 group-hover:scale-110">
-                    <span aria-hidden className="absolute inset-0 animate-ping rounded-full bg-white/40 [animation-duration:2.2s]" />
+                    <span aria-hidden className="absolute inset-0 animate-ping rounded-full bg-white/40 [animation-duration:2.2s] [animation-iteration-count:3]" />
                     <Play aria-hidden className="relative ml-1 size-7 fill-primary text-primary" />
                   </span>
                   <span className="absolute inset-x-0 bottom-0 p-6 text-left">

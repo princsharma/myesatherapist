@@ -6,8 +6,10 @@ export function playCtaClick(event: { currentTarget: EventTarget & Element; deta
   const clientY = event.clientY;
   const detail = event.detail;
   // Measuring and animating here used to run inside the click, on both
-  // phones and desktops. Let the click paint first.
-  window.setTimeout(() => {
+  // phones and desktops. Let the click paint first: rAF + timeout runs after
+  // the next frame is presented, so the ripple never lands in the INP frame.
+  const afterPaint = (fn: () => void) => requestAnimationFrame(() => window.setTimeout(fn, 0));
+  afterPaint(() => {
     if (!target.isConnected) return;
     const rect = target.getBoundingClientRect();
     const fromPointer = detail !== 0;
@@ -40,5 +42,5 @@ export function playCtaClick(event: { currentTarget: EventTarget & Element; deta
       ],
       { duration: 460, easing: "linear" },
     );
-  }, 0);
+  });
 }
