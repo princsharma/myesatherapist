@@ -108,12 +108,14 @@ function MobileSheet({
   const toggle = (k: MenuKey) => setSection((s) => (s === k ? null : k));
   const [letters, , learn, about] = NAV;
 
+  // Fixed overlay under the 72px bar: opening or closing must not push the
+  // page down and back up (a full-document relayout on every tap, INP).
   return (
     <div
       id="mobile-navigation"
       aria-hidden={!open}
       onClick={(e) => (e.target as HTMLElement).closest("a") && close()}
-      className={`menu-drop flex h-[calc(100dvh-72px)] flex-col bg-background lg:hidden ${open ? "" : "hidden"}`}
+      className={`menu-drop fixed inset-x-0 top-[72px] bottom-0 flex flex-col bg-background lg:hidden ${open ? "" : "hidden"}`}
     >
       <div className="flex-1 overflow-y-auto overscroll-contain px-5 pb-6">
         <MobileSection id="letters" title={letters.label} open={section === "letters"} onToggle={() => toggle("letters")}>

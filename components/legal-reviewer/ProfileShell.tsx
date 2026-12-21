@@ -190,7 +190,7 @@ export function ProfileShell(props: ProfileShellProps) {
               >
                 <div
                   onClick={() => setIsOpen(false)}
-                  className={`fixed inset-0 bg-black/60 backdrop-blur-xs transition-opacity duration-300 ${isOpen ? "opacity-100" : "opacity-0"}`}
+                  className={`fixed inset-0 bg-black/65 transition-opacity duration-300 ${isOpen ? "opacity-100" : "opacity-0"}`}
                 />
 
                 <div

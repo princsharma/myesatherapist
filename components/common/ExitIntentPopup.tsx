@@ -173,7 +173,7 @@ function ExitDialog({ path, onClose }: { path: string; onClose: () => void }) {
 
   return (
     <div
-      className="menu-fade fixed inset-0 z-[120] flex items-end justify-center bg-[#1A3D4F]/55 backdrop-blur-[2px] sm:items-center sm:p-6"
+      className="menu-fade fixed inset-0 z-[120] flex items-end justify-center bg-[#1A3D4F]/65 sm:items-center sm:p-6"
       onMouseDown={(e) => e.target === e.currentTarget && onClose()}
     >
       <div

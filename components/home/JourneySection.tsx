@@ -57,7 +57,7 @@ export function JourneySection() {
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent pointer-events-none" />
 
                 <div className="absolute inset-x-0 bottom-0 flex flex-col items-center justify-end pb-3 z-10">
-                  <div className="w-[103px] h-[103px] rounded-full bg-[rgba(239,255,241,0.85)] shadow-md flex flex-col items-center justify-center p-1.5 backdrop-blur-[2px]">
+                  <div className="w-[103px] h-[103px] rounded-full bg-[rgba(239,255,241,0.92)] shadow-md flex flex-col items-center justify-center p-1.5">
                     <Image
                       quality={90}
                       src={card.icon}

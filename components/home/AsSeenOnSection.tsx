@@ -117,7 +117,7 @@ export function AsSeenOnSection({ bgColor = "bg-white/40" }: AsSeenOnSectionProp
     logo.imgClassName || "h-[26px] w-auto max-w-[150px] object-contain sm:h-[30px] lg:h-[32px] lg:max-w-[170px]";
 
   return (
-    <section className={`relative z-10 overflow-hidden py-10 sm:py-12 ${bgColor}`}>
+    <section className={`relative z-10 overflow-hidden py-10 sm:py-12 [content-visibility:auto] [contain-intrinsic-size:auto_220px] ${bgColor}`}>
       <div className="mb-7 flex items-center justify-center gap-4 px-4 sm:mb-8">
         <span aria-hidden className="h-px w-10 bg-accent sm:w-16" />
         <h2 className="heading-h2 text-primary">Press &amp; Mentions</h2>

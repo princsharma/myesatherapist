@@ -303,7 +303,7 @@ export function QualifyingConditions({
                   {isVisible && (
                     <>
                       <div
-                        className="fixed inset-0 bg-black/40 backdrop-blur-xs z-40 animate-fadeIn"
+                        className="fixed inset-0 bg-black/50 z-40 animate-fadeIn"
                         onClick={() => setHoveredCondition(null)}
                       />
                       <div className="fixed inset-x-4 top-1/2 -translate-y-1/2 bg-white rounded-[16px] px-3.5 pt-2.5 pb-3.5 sm:px-4 sm:pt-3 sm:pb-4 shadow-[0_12px_40px_rgba(0,0,0,0.2)] border border-slate-100 z-50 w-full max-w-[260px] mx-auto animate-fadeIn">
