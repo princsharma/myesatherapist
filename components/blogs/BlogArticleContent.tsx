@@ -758,9 +758,6 @@ export function BlogArticleContent({ article, variant = "classic" }: BlogArticle
               Text 988
             </a>
           </div>
-          {disclaimer.footer && (
-            <p className="body-small mt-4 text-body-text">{renderFormattedText(disclaimer.footer)}</p>
-          )}
         </section>
       )}
 
