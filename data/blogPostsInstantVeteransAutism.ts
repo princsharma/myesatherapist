@@ -105,7 +105,7 @@ export function instantVeteransAutismPosts({
           paragraphs: [
             "No, not without an evaluation. A letter cannot be guaranteed instantly because it depends on a clinician's evaluation, which includes a clinician's assessment of your symptoms and needs for managing that disability. A fast turnaround is possible only after a genuine assessment by a licensed healthcare provider. An online ESA evaluation may start with a questionnaire to gather basic information. It may also include a scheduled meeting to talk with a licensed mental health professional about the person’s mental health. This professional must decide whether the person has a disability and whether the animal helps with a disability-related need. There are additional factors the clinician considers as well, including the person’s ability to care for the animal.",
             "An instant ESA letter service may promise approval without an evaluation, seeming as though it will save time and maybe even save money. There is a key difference between the two processes, however: Starting an application quickly vs. getting an ESA letter after a formal clinical evaluation.",
-            "**Note:** In a few states like Iowa, California, Arkansas, Louisiana, and Montana, a provider relationship of 30 days is required, so a same-day letter isn't possible there",
+            "**Note:** In a few states like Iowa, California, Arkansas, Louisiana, and Montana, a [provider relationship of 30 days](/blog/esa-guide/30-day-esa-letter-rule/) is required, so a same-day letter isn't possible there",
           ],
         },
         {
