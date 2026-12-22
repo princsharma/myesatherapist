@@ -4,8 +4,15 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { BlogArticle, BlogCalloutBox, BlogQuoteBox } from "@/data/blogsData";
+import { generalDisclaimer } from "@/data/medicalDisclaimers";
+import { faqPageSchema } from "@/lib/schema";
+import { serializeLd } from "@/lib/site";
 import { BlogFaqSection } from "@/components/blogs/BlogFaqSection";
 import { ArticleFaqAccordion } from "@/components/blogs/ArticleFaqAccordion";
+
+/** Copy as plain text: link labels and bold text without the markup. */
+const toPlainText = (s: string) =>
+  s.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replace(/\*\*/g, "").replace(/<[^>]+>/g, "");
 
 interface BlogArticleContentProps {
   article: BlogArticle;
@@ -15,6 +22,9 @@ interface BlogArticleContentProps {
 
 export function BlogArticleContent({ article, variant = "classic" }: BlogArticleContentProps) {
   const v2 = variant === "v2";
+  // The classic variant renders the state law guides, which are not blog posts.
+  const disclaimer =
+    article.disclaimer ?? (v2 && article.categorySlug !== "qualifying-conditions" ? generalDisclaimer : undefined);
 
   const renderFormattedText = (content: string): React.ReactNode => {
     if (!content) return content;
@@ -691,6 +701,15 @@ export function BlogArticleContent({ article, variant = "classic" }: BlogArticle
           <div id="frequently-asked-questions" className="scroll-mt-28" />
           {v2 ? (
             <div>
+              <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{
+                  __html: serializeLd(
+                    faqPageSchema(article.faqs.map((f) => ({ q: toPlainText(f.q), a: toPlainText(f.a) }))),
+                    { faq: true },
+                  ),
+                }}
+              />
               <h2 className="heading-h2 text-primary">Frequently Asked Questions</h2>
               {article.faqSectionSubtitle ? (
                 <p className="body-text mt-3 text-body-text">{article.faqSectionSubtitle}</p>
@@ -712,23 +731,25 @@ export function BlogArticleContent({ article, variant = "classic" }: BlogArticle
         </div>
       )}
 
-      {article.disclaimer && (
+      {disclaimer && (
         <section className="scroll-mt-28 rounded-[22px] border border-[#f0e3b8] border-l-[6px] border-l-[#efbf2f] bg-[#fdf6e3] px-6 py-7 sm:px-8 sm:py-8 text-[#134c5f]">
-          {article.disclaimer.label && (
+          {disclaimer.label && (
             <p className="body-small font-bold uppercase tracking-[1.5px] text-[#b8901a]">
-              {article.disclaimer.label}
+              {disclaimer.label}
             </p>
           )}
-          <h2 className="heading-h2 mt-1 text-[#082935]">{article.disclaimer.title}</h2>
-          <p className="body-text mt-4 text-body-text">{article.disclaimer.intro}</p>
-          <ul className="mt-4 space-y-3">
-            {article.disclaimer.items.map((item) => (
-              <li key={item.title} className="body-text">
-                <strong className="font-bold text-[#082935]">{item.title}</strong> {item.text}
-              </li>
-            ))}
-          </ul>
-          <p className="body-text mt-5">{renderFormattedText(article.disclaimer.urgent)}</p>
+          <h2 className="heading-h2 mt-1 text-[#082935]">{disclaimer.title}</h2>
+          <p className="body-text mt-4 text-body-text">{disclaimer.intro}</p>
+          {disclaimer.items.length > 0 && (
+            <ul className="mt-4 space-y-3">
+              {disclaimer.items.map((item) => (
+                <li key={item.title} className="body-text">
+                  <strong className="font-bold text-[#082935]">{item.title}</strong> {item.text}
+                </li>
+              ))}
+            </ul>
+          )}
+          <p className="body-text mt-5">{renderFormattedText(disclaimer.urgent)}</p>
           <div className="mt-4 flex flex-wrap gap-3">
             <a href="tel:988" className="inline-flex items-center rounded-full border-2 border-[#efbf2f] bg-[#efbf2f] px-5 py-2 body-small font-bold text-[#134c5f]">
               Call 988
@@ -737,8 +758,8 @@ export function BlogArticleContent({ article, variant = "classic" }: BlogArticle
               Text 988
             </a>
           </div>
-          {article.disclaimer.footer && (
-            <p className="body-small mt-4 text-body-text">{renderFormattedText(article.disclaimer.footer)}</p>
+          {disclaimer.footer && (
+            <p className="body-small mt-4 text-body-text">{renderFormattedText(disclaimer.footer)}</p>
           )}
         </section>
       )}

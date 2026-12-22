@@ -1,3 +1,4 @@
+import { conditionDisclaimer, ptsdDisclaimer } from "./medicalDisclaimers";
 import { howToVerifyAnEsaLetterSchema } from "./schemas/howToVerifyAnEsaLetterSchema";
 import { isEsaRegistrationLegitSchema } from "./schemas/isEsaRegistrationLegitSchema";
 import { hudGuidanceSchema } from "./schemas/hudGuidanceSchema";
@@ -2422,6 +2423,7 @@ export const BLOG_POSTS: BlogArticle[] = [
   "metaTitle": "Which DSM-5 Conditions May Qualifies for an ESA Letter? My ESA Therapist",
   "metaDescription": "Explore which DSM-5 conditions may qualify for an ESA letter, including anxiety, depression, PTSD, ADHD, OCD, and other mental health conditions. Learn how eligibility works.",
   schema: conditionsThatMayQualifySchema,
+  disclaimer: conditionDisclaimer("A mental health condition", "A mental health condition", "their mental health condition"),
   "title": "Which DSM-5 Conditions Qualify for an ESA? A Condition-by-Condition Guide",
   "shortDescription": "Anxiety, PTSD, depression, ADHD, bipolar disorder, and several other DSM-5 conditions qualify for an emotional support animal. Learn how eligibility is assessed and how licensed professionals determine eligibility for an ESA letter.",
   keyHighlights: [
@@ -2636,6 +2638,7 @@ export const BLOG_POSTS: BlogArticle[] = [
   "metaTitle": "Emotional Support Animal for Anxiety: Do You Qualify? - My ESA Therapist",
   "metaDescription": "Does anxiety qualify for an emotional support animal? See ESA eligibility, benefits, housing protections, and how a licensed professional evaluates you.",
   schema: esaForAnxietySchema,
+  disclaimer: conditionDisclaimer("An anxiety disorder", "Anxiety", "their anxiety"),
   "title": "ESA for Anxiety: Eligibility, Benefits, and How to Qualify",
   "shortDescription": "An emotional support animal can offer comfort, companionship, and stability for people living with anxiety. For those whose anxiety affects daily life, an ESA may offer meaningful emotional support as part of their care.",
   keyHighlights: [
@@ -3285,6 +3288,7 @@ export const BLOG_POSTS: BlogArticle[] = [
   "faqSectionTitle": "Frequently Asked Questions",
   "faqSectionSubtitle": "Find quick answers about ESA eligibility for depression, evaluation requirements, emotional support benefits, and housing protections.",
   schema: esaForDepressionSchema,
+  disclaimer: conditionDisclaimer("A major depressive disorder (MDD)", "MDD", "their MDD"),
 },
 {
   id: "esa-for-ptsd",
@@ -3514,6 +3518,7 @@ export const BLOG_POSTS: BlogArticle[] = [
   faqSectionSubtitle: "Find quick answers about ESA eligibility for PTSD, emotional support benefits, evaluation requirements, and housing protections.",
   faqSectionId: "frequently-asked-questions",
   schema: esaForPtsdSchema,
+  disclaimer: ptsdDisclaimer,
 },
 {
   id: "prepare-esa-for-rental-housing",

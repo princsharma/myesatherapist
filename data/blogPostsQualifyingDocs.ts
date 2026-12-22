@@ -1,4 +1,5 @@
 import type { BlogArticle } from "./blogsData";
+import { conditionDisclaimer } from "./medicalDisclaimers";
 import { esaForGriefSchema, esaForPanicDisorderSchema, esaForSocialAnxietySchema } from "./schemas/qualifyingDocSchemas";
 
 const EVALUATION_HREF = "https://myesatherapist.videovisitmd.com/f/vshop-signIN?straitTo=schedule";
@@ -40,6 +41,7 @@ export const QUALIFYING_DOC_POSTS: BlogArticle[] = [
   {
     id: "esa-for-social-anxiety",
     slug: "esa-for-social-anxiety",
+    disclaimer: conditionDisclaimer("A social anxiety disorder", "Social anxiety", "their social anxiety"),
     categorySlug: "qualifying-conditions",
     url: "/blog/qualifying-conditions/esa-for-social-anxiety/",
     canonicalUrl: "https://myesatherapist.com/blog/qualifying-conditions/esa-for-social-anxiety/",
@@ -211,6 +213,7 @@ export const QUALIFYING_DOC_POSTS: BlogArticle[] = [
   {
     id: "esa-for-panic-disorder",
     slug: "esa-for-panic-disorder",
+    disclaimer: conditionDisclaimer("A panic disorder", "Panic disorder", "their panic disorder"),
     categorySlug: "qualifying-conditions",
     url: "/blog/qualifying-conditions/esa-for-panic-disorder/",
     canonicalUrl: "https://myesatherapist.com/blog/qualifying-conditions/esa-for-panic-disorder/",
@@ -376,6 +379,7 @@ export const QUALIFYING_DOC_POSTS: BlogArticle[] = [
   {
     id: "esa-for-grief-and-bereavement",
     slug: "esa-for-grief-and-bereavement",
+    disclaimer: conditionDisclaimer("A prolonged grief disorder", "Grief", "their grief"),
     categorySlug: "qualifying-conditions",
     url: "/blog/qualifying-conditions/esa-for-grief-and-bereavement/",
     canonicalUrl: "https://myesatherapist.com/blog/qualifying-conditions/esa-for-grief-and-bereavement/",

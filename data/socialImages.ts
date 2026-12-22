@@ -109,6 +109,9 @@ const SIZES: Record<string, [number, number]> = {
   "blog-what-is-an-esa-letter": [1200, 630],
   "blog-is-esa-evaluation-private": [1200, 630],
   "blog-esa-evaluation-questions": [1200, 630],
+  "blog-instant-esa-letter": [1200, 630],
+  "blog-esa-for-veterans": [1200, 630],
+  "blog-esa-for-autism": [1200, 630],
 };
 
 const PATHS: Record<string, string> = {
@@ -165,6 +168,9 @@ const PATHS: Record<string, string> = {
   "blog-what-is-an-esa-letter": "/images/blog/og/what-is-an-esa-letter.webp",
   "blog-is-esa-evaluation-private": "/images/blog/og/is-esa-evaluation-private.webp",
   "blog-esa-evaluation-questions": "/images/blog/og/esa-evaluation-questions.webp",
+  "blog-instant-esa-letter": "/images/blog/og/instant-esa-letter.webp",
+  "blog-esa-for-veterans": "/images/blog/og/esa-for-veterans.webp",
+  "blog-esa-for-autism": "/images/blog/og/esa-for-autism.webp",
 };
 
 function imagePath(key: string) {

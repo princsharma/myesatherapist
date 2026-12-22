@@ -10,7 +10,7 @@ import { CtaBanner } from "@/components/home/CtaBanner";
 import { ArticleLayoutV2 } from "@/components/blogs/v2/ArticleLayoutV2";
 import { getBlogBySlug, getAllBlogs } from "@/data/blogsData";
 import { socialImage, hasSocialImage, withFeatureImage } from "@/data/socialImages";
-import { applySheetSeo } from "@/lib/seo";
+import { applySheetSeo, articleTimeFields, contributorProfileUrl } from "@/lib/seo";
 
 interface PageProps {
   params: Promise<{
@@ -40,9 +40,11 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const title = article.metaTitle || `${article.title} | My ESA Therapist`;
   const description = article.metaDescription || article.shortDescription;
   const imageKey = `blog-${article.slug}`;
+  const imageAlt = article.ogImageAlt || article.ogTitle || article.title;
   const socialTitle = article.ogTitle || title;
   const socialDescription = article.ogDescription || description;
-  const image = hasSocialImage(imageKey) ? socialImage(imageKey, socialTitle) : null;
+  const image = hasSocialImage(imageKey) ? socialImage(imageKey, imageAlt) : null;
+  const authorUrl = contributorProfileUrl(article.author.name);
 
   return applySheetSeo({
     title,
@@ -64,7 +66,10 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       type: "article",
       siteName: "My ESA Therapist",
       locale: "en_US",
-      images: image ? image.openGraph : [{ url: article.cardImage, alt: article.title }],
+      ...articleTimeFields(article.publishDate, article.lastUpdated),
+      ...(authorUrl ? { authors: [authorUrl] } : {}),
+      section: article.category,
+      images: image ? image.openGraph : [{ url: article.cardImage, alt: imageAlt }],
     },
     twitter: {
       card: "summary_large_image",
