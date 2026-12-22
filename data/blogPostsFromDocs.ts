@@ -6,6 +6,7 @@ import { esaLetterScamsSchema } from "./schemas/esaLetterScamsSchema";
 import { howToSocializeYourEsaSchema } from "./schemas/howToSocializeYourEsaSchema";
 import { catAndWorthPosts } from "./blogPostsCatAndWorth";
 import { evaluationPrivacyPosts } from "./blogPostsEvaluationPrivacy";
+import { instantVeteransAutismPosts } from "./blogPostsInstantVeteransAutism";
 import { publicAndTherapistPosts } from "./blogPostsPublicAndTherapist";
 import { thirtyDayEsaRuleSchema } from "./schemas/thirtyDayEsaRuleSchema";
 import { trainEsaAroundGuestsSchema } from "./schemas/trainEsaAroundGuestsSchema";
@@ -49,6 +50,7 @@ const published = "November 27, 2026";
 const publishedDec = "December 7, 2026";
 const publishedDec16 = "December 16, 2026";
 const publishedDec18 = "December 18, 2026";
+const publishedDec22 = "December 22, 2026";
 
 export const DOC_BLOG_POSTS: BlogArticle[] = [
   {
@@ -1820,4 +1822,5 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
   ...publicAndTherapistPosts({ allyson, maxPhillips, heroes, bottomCta, publishedDec }),
   ...catAndWorthPosts({ allyson, maxPhillips, heroes, bottomCta, publishedDec }),
   ...evaluationPrivacyPosts({ allyson, maxPhillips, heroes, bottomCta, publishedDec18 }),
+  ...instantVeteransAutismPosts({ allyson, maxPhillips, heroes, bottomCta, publishedDec22 }),
 ];
