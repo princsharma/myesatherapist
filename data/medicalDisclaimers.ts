@@ -51,6 +51,7 @@ export const ptsdDisclaimer: BlogDisclaimer = {
 /** Shown on every post outside Qualifying Conditions unless the post sets its own. */
 export const generalDisclaimer: BlogDisclaimer = {
   ...card,
+  footer: undefined,
   intro:
     "The information provided in this article is intended for general educational purposes and should not be considered a substitute for professional medical advice, diagnosis, or treatment. Always seek guidance from a qualified healthcare professional regarding any medical or mental health concerns.",
   items: [],
