@@ -152,7 +152,6 @@ export function evaluationPrivacyPosts({
           paragraphs: [
             "Before sending your ESA letter to your housing provider, check that it has the details needed for your housing request. Share only the letter itself, not clinical notes, treatment plans, or invoices. Use an encrypted email or portal, and keep a copy of what you sent to the landlord.",
             "An ESA letter may support your accommodation request if it comes from a licensed professional who has assessed your disability needs. It does not guarantee approval for the accommodation. The landlord will review your request under the federal and state fair housing laws.",
-            "Disclaimer: This content is for informational purposes only and is not legal or medical advice. HIPAA protections may vary. Consult a legal advisor or LMHP for guidance on your situation.",
           ],
         },
       ],

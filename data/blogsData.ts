@@ -2639,14 +2639,14 @@ export const BLOG_POSTS: BlogArticle[] = [
   "metaDescription": "Does anxiety qualify for an emotional support animal? See ESA eligibility, benefits, housing protections, and how a licensed professional evaluates you.",
   schema: esaForAnxietySchema,
   disclaimer: conditionDisclaimer("An anxiety disorder", "Anxiety", "their anxiety"),
-  "title": "ESA for Anxiety: Eligibility, Benefits, and How to Qualify",
+  "title": "Understanding ESA Eligibility for Anxiety and Its Benefits",
   "shortDescription": "An emotional support animal can offer comfort, companionship, and stability for people living with anxiety. For those whose anxiety affects daily life, an ESA may offer meaningful emotional support as part of their care.",
   keyHighlights: [
-    "Anxiety can be part of an ESA evaluation when it affects daily life.",
-    "An ESA may offer comfort, companionship, and stability. It does not replace treatment.",
-    "A diagnosis of anxiety alone does not automatically qualify someone.",
-    "A state-licensed mental health professional decides whether there is a disability-related need.",
-    "If a letter is issued, it can support a housing accommodation request.",
+    "Anxiety can be a qualifying condition for an emotional support animal when it substantially affects the daily functioning of an individual.",
+    "Having anxiety does not automatically mean an ESA is appropriate.",
+    "Children or minors below 18 years of age are eligible for an ESA with their parent or guardian’s consent.",
+    "ESAs do not have guaranteed public access in places such as restaurants, stores, and libraries.",
+    "Unlike service animals, emotional support animals are not mandated to undergo specialized task training.",
   ],
   "category": "Qualifying Conditions",
   "author": {
@@ -2672,12 +2672,11 @@ export const BLOG_POSTS: BlogArticle[] = [
   "heroImageDesktop": "/blogs/blog-hero-section.webp",
   "questionCallout": {
     "question": "Can I Get an ESA Letter If I Have Anxiety?",
-    "answer": "Yes. Anxiety disorders are recognized in the DSM-5-TR as a mental health condition and may qualify you for an ESA if they significantly affect your daily life. A licensed mental health professional must evaluate your condition and determine whether an ESA can provide meaningful emotional support."
+    "answer": "Yes. Anxiety disorders are [recognized in the DSM-5-TR](/blog/qualifying-conditions/conditions-that-may-qualify-for-an-esa/) as a mental health condition and may qualify you for an ESA if they significantly affect your daily life. A licensed mental health professional must evaluate your condition and determine whether an ESA can provide meaningful emotional support."
   },
   "introParagraphs": [
     "Everybody experiences anxiety differently. When it comes to having an anxiety disorder, some find themselves in a constant state of fear, leading to difficulty concentrating and feeling detached from daily events, even activities they enjoy. For other people, anxiety might interfere with their daily activities and sleep due to hypervigilance, alarming responses, and physiological arousal. Regardless of how it presents, an anxiety disorder can be debilitating, making it incredibly difficult to participate in and enjoy life.",
-    "Many people with anxiety find great emotional support from animals as part of their mental health care plan. When times are difficult, an emotional support animal (ESA) offers stability and consolation.",
-    "[An ESA can provide emotional support](/blog/esa-guide/emotional-support-animal/) as well as nervous system regulation and may make mental health treatment more effective when combined with a therapist or medication.",
+    "Many people with anxiety find great emotional support from animals as part of their mental health care plan. When times are difficult, an emotional support animal (ESA) offers stability and consolation. An [ESA can provide emotional support](/blog/esa-guide/emotional-support-animal/) as well as nervous system regulation and may make mental health treatment more effective when combined with a therapist or medication.",
     "Having anxiety just by itself, though, does not automatically qualify someone for an ESA. Whether the animal offers support linked to a diagnosed mental health need and a professional assessment will help to determine an individual’s qualification for an ESA."
   ],
   "introImage": {
@@ -2689,11 +2688,11 @@ export const BLOG_POSTS: BlogArticle[] = [
   "tocItems": [
     {
       "id": "can-anxiety-qualify",
-      "label": "Can Anxiety Qualify Me for an ESA?"
+      "label": "Can Anxiety Qualify for an ESA?"
     },
     {
       "id": "esa-help-anxiety",
-      "label": "How Can an ESA Help With Anxiety?"
+      "label": "How Can an ESA Support People With Anxiety?"
     },
     {
       "id": "esa-rights",
@@ -2705,7 +2704,7 @@ export const BLOG_POSTS: BlogArticle[] = [
     },
     {
       "id": "choosing-esa",
-      "label": "How to Choose an ESA for Anxiety?"
+      "label": "How to Choose an ESA for Anxiety Support?"
     },
     {
       "id": "final-thoughts",
@@ -2746,15 +2745,14 @@ export const BLOG_POSTS: BlogArticle[] = [
       "id": "esa-help-anxiety",
       "title": "How Can an ESA Support People With Anxiety?",
       "paragraphs": [
-        "The link between human beings and animals has been studied for many years, especially when linked to the stress response and emotional wellness.",
-        "While an emotional support animal is not a medical treatment, the relationship between an individual and their animal may offer significant emotional benefits for long-term anxiety management."
+        "The link between human beings and animals has been studied for many years, especially when linked to the stress response and emotional wellness. While an emotional support animal is not a medical treatment, the relationship between an individual and their animal may offer significant emotional benefits for long-term anxiety management.",
       ],
       "subsections": [
         {
           "title": "A Calming Presence During Stressful Moments",
           "paragraphs": [
-            "For many ESA owners, an animal’s presence provides reassurance during periods of increased anxiety. Petting an animal or sitting beside one can become a calming routine. Some people also teach an animal to lean against them, similar to a weighted blanket. Research on human–animal interaction has explored stress responses, but it does not show that an ESA treats anxiety or activates a specific nerve pathway. See Brooks et al., BMC Psychiatry (2018), https://doi.org/10.1186/s12888-018-1613-2.",
-            "Some clinicians describe close contact with a calm animal as emotionally grounding. That is an observation about comfort, not a claim that an animal regulates a person’s nervous system or replaces mental health care."
+            "For many ESA owners, an animal’s presence provides reassurance during periods of increased anxiety. In challenging emotional situations, simple interactions like petting an animal or sitting next to them can set up a calming routine. Certain animals may be trained to press against or lie on top of a person’s chest, providing an effect similar to a weighted blanket, and activate the safe and secure vagus nerve response.",
+            "Further research shows that nervous systems co-regulate, or attune, to one another. If an animal is calm while their human is anxious, being close to the animal will help relax the human’s nervous system out of fight or flight and back into a safe and secure state."
           ]
         },
         {
@@ -2767,7 +2765,7 @@ export const BLOG_POSTS: BlogArticle[] = [
         {
           "title": "Provides Consistent Companionship",
           "paragraphs": [
-            "Anxiety can involve feeling isolated. An ESA may offer companionship during those periods. This article does not claim that an ESA reduces suicide risk or treats a mental health condition. If you are thinking about harming yourself, call or text 988 in the United States."
+            "Anxiety can often involve feelings of isolation. An ESA offers a constant companion that can help to reduce feelings of loneliness during challenging times. Although animals cannot communicate in the same ways humans do, they are often incredibly attuned to emotional shifts, particularly in people they are close to. An ESA can provide emotional support even in situations where an individual may feel isolated, providing reduced risk of harmful behaviors such as suicide."
           ]
         },
         {
@@ -2782,12 +2780,18 @@ export const BLOG_POSTS: BlogArticle[] = [
       "id": "esa-rights",
       "title": "What Rights Does an ESA Letter Provide?",
         bannerImage: {"src":"/images/blog/esa-for-anxiety/esa-letter-rights-housing-vs-public-places.webp","alt":"ESA letter rights: housing accommodation under the Fair Housing Act, with no guaranteed access to public places", "fullWidth": true, "mobileSrc": "/images/blog/esa-for-anxiety/esa-letter-rights-housing-vs-public-places-mobile.webp", "mobileWidth": 1120, "mobileHeight": 1228},
-        bannerPosition: "bottom",
+        bannerPosition: "top",
       "paragraphs": [
         "Many people look for ESA paperwork because of issues with their homes. People with qualified impairments may ask for reasonable housing for an emotional support animal under the Fair Housing Act (FHA), even in places with pet restrictions.",
-        "An ESA letter for anxiety, though, does not give an animal endless public access privileges. Unlike service animals, ESAs often lack coverage under the [Americans with Disabilities Act (ADA)](https://www.ada.gov/) for public access. This means that ESAs do not have guaranteed public access in places such as restaurants, stores, and libraries.",
+        "An ESA letter for anxiety, though, does not give an animal endless public access privileges. Unlike service animals, ESAs often lack coverage under the [Americans with Disabilities Act](https://www.ada.gov/) (ADA) for public access. This means that ESAs do not have guaranteed public access in places such as restaurants, stores, and libraries.",
         "Knowing this difference permits ESA owners to know what safeguards they do and do not have."
-      ]
+      ],
+      "ctaBox": {
+        "heading": "Get Evaluated for an ESA Letter for Anxiety",
+        "description": "A licensed mental health professional can evaluate how anxiety affects your daily life and determine whether an emotional support animal may be appropriate for your needs.",
+        "buttonText": "Start Your Evaluation",
+        "buttonHref": "https://myesatherapist.videovisitmd.com/f/vshop-signIN?straitTo=schedule"
+      }
     },
     {
       "id": "esa-training",
@@ -2800,7 +2804,7 @@ export const BLOG_POSTS: BlogArticle[] = [
     },
     {
       "id": "choosing-esa",
-      "title": "How to Choose an ESA for Anxiety Support?",
+      "title": "How to Choose an ESA for Anxiety Support",
         bannerImage: {"src":"/images/blog/esa-for-anxiety/meeting-a-calm-shelter-dog.webp","alt":"Man kneeling to meet a calm adult dog in an animal shelter meeting room"},
         bannerPosition: "bottom",
       "paragraphs": [
@@ -2819,17 +2823,11 @@ export const BLOG_POSTS: BlogArticle[] = [
       ]
     }
   ],
-  "cta": {
-    "heading": "Get Evaluated for an ESA Letter for Anxiety",
-    "description": "A licensed mental health professional can evaluate how anxiety affects your daily life and determine whether an emotional support animal may be appropriate for your needs.",
-    "buttonText": "Start Your Evaluation",
-    "buttonHref": "https://myesatherapist.videovisitmd.com/f/vshop-signIN?straitTo=schedule"
-  },
   "finalThoughts": {
     "title": "Final Thoughts",
     "paragraphs": [
       "An emotional support animal can provide helpful support to people who struggle with anxiety, but it’s not a quick fix or a replacement for mental health care. The purpose of an ESA evaluation is to understand whether an animal can provide genuine emotional support based on an individual’s specific disability needs.",
-      "If anxiety is affecting your quality of life, a licensed clinician can help you decide whether an ESA may be appropriate. This article was reviewed by Max Phillips, MSW, LCSW. It is educational and is not medical advice. Related reading: [ESA for PTSD](/blog/qualifying-conditions/esa-for-ptsd/), [ESA for depression](/blog/qualifying-conditions/esa-for-depression/), [ESA for ADHD](/blog/qualifying-conditions/esa-for-adhd/), [ESA for bipolar disorder](/blog/qualifying-conditions/esa-for-bipolar-disorder/), [how to get an ESA letter online](/esa-letter-online/), and [ESA letter pricing](/pricing/)."
+      "If anxiety is affecting your quality of life, discussing your situation with a licensed mental health professional can help you understand whether an ESA may be an appropriate option for your mental health journey."
     ]
   },
   "faqs": [

@@ -97,7 +97,7 @@ export const allysonValleySchemas = [
         "position": 2,
         "item": {
           "@type": "Article",
-          "headline": "ESA for Anxiety: Eligibility, Benefits, and How to Qualify",
+          "headline": "Understanding ESA Eligibility for Anxiety and Its Benefits",
           "url": "https://myesatherapist.com/blog/qualifying-conditions/esa-for-anxiety/",
           "datePublished": "2026-08-26",
           "dateModified": "2026-10-16",

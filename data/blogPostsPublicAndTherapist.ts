@@ -300,9 +300,6 @@ export function publicAndTherapistPosts({
               ],
             },
           ],
-          afterSubsectionsParagraphs: [
-            "**Content Disclaimer:** An ESA can provide comfort as a part of daily life. It does not treat, replace, or cancel out professional treatment, medication, or other professional mental health support. This content is for general information purposes. It is not legal or medical advice.",
-          ],
         },
       ],
       faqs: [

@@ -185,7 +185,7 @@ export const esaForAnxietySchema = {
         "@id": "https://myesatherapist.com/blog/qualifying-conditions/esa-for-anxiety/"
       },
       "url": "https://myesatherapist.com/blog/qualifying-conditions/esa-for-anxiety/",
-      "headline": "ESA for Anxiety: Eligibility, Benefits, and How to Qualify?",
+      "headline": "Understanding ESA Eligibility for Anxiety and Its Benefits",
       "description": "Wondering if anxiety qualifies for an ESA? Explore eligibility requirements, potential benefits, housing protections, and what you need to qualify.",
       "image": "https://myesatherapist.com/images/blog/how-can-esa-support-with-anxity-image.webp",
       "articleSection": "Qualifying Conditions",

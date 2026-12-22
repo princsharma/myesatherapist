@@ -146,7 +146,7 @@ export function BlogArticleContent({ article, variant = "classic" }: BlogArticle
               </h3>
               )}
               <p className="body-text text-body-text">
-                {article.questionCallout.answer}
+                {renderFormattedText(article.questionCallout.answer)}
               </p>
             </div>
           </div>
