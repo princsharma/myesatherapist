@@ -5,8 +5,14 @@ import Image from "next/image";
 import Link from "next/link";
 import { BlogArticle, BlogCalloutBox, BlogQuoteBox } from "@/data/blogsData";
 import { generalDisclaimer } from "@/data/medicalDisclaimers";
+import { faqPageSchema } from "@/lib/schema";
+import { serializeLd } from "@/lib/site";
 import { BlogFaqSection } from "@/components/blogs/BlogFaqSection";
 import { ArticleFaqAccordion } from "@/components/blogs/ArticleFaqAccordion";
+
+/** Copy as plain text: link labels and bold text without the markup. */
+const toPlainText = (s: string) =>
+  s.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replace(/\*\*/g, "").replace(/<[^>]+>/g, "");
 
 interface BlogArticleContentProps {
   article: BlogArticle;
@@ -16,8 +22,9 @@ interface BlogArticleContentProps {
 
 export function BlogArticleContent({ article, variant = "classic" }: BlogArticleContentProps) {
   const v2 = variant === "v2";
+  // The classic variant renders the state law guides, which are not blog posts.
   const disclaimer =
-    article.disclaimer ?? (article.categorySlug === "qualifying-conditions" ? undefined : generalDisclaimer);
+    article.disclaimer ?? (v2 && article.categorySlug !== "qualifying-conditions" ? generalDisclaimer : undefined);
 
   const renderFormattedText = (content: string): React.ReactNode => {
     if (!content) return content;
@@ -694,6 +701,15 @@ export function BlogArticleContent({ article, variant = "classic" }: BlogArticle
           <div id="frequently-asked-questions" className="scroll-mt-28" />
           {v2 ? (
             <div>
+              <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{
+                  __html: serializeLd(
+                    faqPageSchema(article.faqs.map((f) => ({ q: toPlainText(f.q), a: toPlainText(f.a) }))),
+                    { faq: true },
+                  ),
+                }}
+              />
               <h2 className="heading-h2 text-primary">Frequently Asked Questions</h2>
               {article.faqSectionSubtitle ? (
                 <p className="body-text mt-3 text-body-text">{article.faqSectionSubtitle}</p>
