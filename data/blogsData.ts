@@ -233,6 +233,8 @@ export interface BlogArticle {
   /** Short summary bullets shown in the article hero ("Key highlights"). */
   keyHighlights?: string[];
   disclaimer?: BlogDisclaimer;
+  /** Where the disclaimer card sits; the end of the article by default. */
+  disclaimerPosition?: "after-quick-answer";
   aboutAuthor?: BlogAboutAuthor;
   faqSectionTitle?: string;
   faqSectionSubtitle?: string;

@@ -120,6 +120,37 @@ export function BlogArticleContent({ article, variant = "classic" }: BlogArticle
     </div>
   );
 
+  const disclaimerFirst = article.disclaimerPosition === "after-quick-answer";
+  const disclaimerCard = disclaimer && (
+    <section className="scroll-mt-28 rounded-[22px] border border-[#f0e3b8] border-l-[6px] border-l-[#efbf2f] bg-[#fdf6e3] px-6 py-7 sm:px-8 sm:py-8 text-[#134c5f]">
+      {disclaimer.label && (
+        <p className="body-small font-bold uppercase tracking-[1.5px] text-[#b8901a]">
+          {disclaimer.label}
+        </p>
+      )}
+      <h2 className="heading-h2 mt-1 text-[#082935]">{disclaimer.title}</h2>
+      <p className="body-text mt-4 text-body-text">{disclaimer.intro}</p>
+      {disclaimer.items.length > 0 && (
+        <ul className="mt-4 space-y-3">
+          {disclaimer.items.map((item) => (
+            <li key={item.title} className="body-text">
+              <strong className="font-bold text-[#082935]">{item.title}</strong> {item.text}
+            </li>
+          ))}
+        </ul>
+      )}
+      <p className="body-text mt-5">{renderFormattedText(disclaimer.urgent)}</p>
+      <div className="mt-4 flex flex-wrap gap-3">
+        <a href="tel:988" className="inline-flex items-center rounded-full border-2 border-[#efbf2f] bg-[#efbf2f] px-5 py-2 body-small font-bold text-[#134c5f]">
+          Call 988
+        </a>
+        <a href="sms:988" className="inline-flex items-center rounded-full border-2 border-[#082935] px-5 py-2 body-small font-bold text-[#082935]">
+          Text 988
+        </a>
+      </div>
+    </section>
+  );
+
   return (
     <div className={`w-full flex-1 ${v2 ? "article-v2 max-w-none space-y-10" : "max-w-[870px] space-y-10 lg:space-y-12"} text-body-text font-sans`}>
       
@@ -152,6 +183,8 @@ export function BlogArticleContent({ article, variant = "classic" }: BlogArticle
           </div>
         </div>
       )}
+
+      {disclaimerFirst && disclaimerCard}
 
       <div className="space-y-4">
         {article.introParagraphs.map((para, idx) => (
@@ -731,35 +764,7 @@ export function BlogArticleContent({ article, variant = "classic" }: BlogArticle
         </div>
       )}
 
-      {disclaimer && (
-        <section className="scroll-mt-28 rounded-[22px] border border-[#f0e3b8] border-l-[6px] border-l-[#efbf2f] bg-[#fdf6e3] px-6 py-7 sm:px-8 sm:py-8 text-[#134c5f]">
-          {disclaimer.label && (
-            <p className="body-small font-bold uppercase tracking-[1.5px] text-[#b8901a]">
-              {disclaimer.label}
-            </p>
-          )}
-          <h2 className="heading-h2 mt-1 text-[#082935]">{disclaimer.title}</h2>
-          <p className="body-text mt-4 text-body-text">{disclaimer.intro}</p>
-          {disclaimer.items.length > 0 && (
-            <ul className="mt-4 space-y-3">
-              {disclaimer.items.map((item) => (
-                <li key={item.title} className="body-text">
-                  <strong className="font-bold text-[#082935]">{item.title}</strong> {item.text}
-                </li>
-              ))}
-            </ul>
-          )}
-          <p className="body-text mt-5">{renderFormattedText(disclaimer.urgent)}</p>
-          <div className="mt-4 flex flex-wrap gap-3">
-            <a href="tel:988" className="inline-flex items-center rounded-full border-2 border-[#efbf2f] bg-[#efbf2f] px-5 py-2 body-small font-bold text-[#134c5f]">
-              Call 988
-            </a>
-            <a href="sms:988" className="inline-flex items-center rounded-full border-2 border-[#082935] px-5 py-2 body-small font-bold text-[#082935]">
-              Text 988
-            </a>
-          </div>
-        </section>
-      )}
+      {!disclaimerFirst && disclaimerCard}
 
     </div>
   );
