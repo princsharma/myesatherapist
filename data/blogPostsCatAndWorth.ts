@@ -207,7 +207,6 @@ export function catAndWorthPosts({
         paragraphs: [
           "Training an emotional support cat comes down to consistency, building trust between you and the animal, and teaching a few good everyday habits. Keeping the litter box clean, providing scratching posts, and getting your cat comfortable with gentle handling can make life easier for both of you.",
           "Remember that every cat is different. Some pick up new habits quickly, while others need more time. Be patient, use treats and praise to encourage good behavior, and let your cat adjust at its own pace. A little consistency and care can go a long way in helping your ESA cat feel safe and settled at home. It is normal for a newly adopted or purchased animal to need time to adjust to its new environment.",
-          "**Disclaimer:** This is general educational information and not a substitute for veterinary or behavior advice.",
         ],
       },
       faqs: [

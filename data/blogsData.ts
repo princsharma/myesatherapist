@@ -2829,7 +2829,7 @@ export const BLOG_POSTS: BlogArticle[] = [
     "title": "Final Thoughts",
     "paragraphs": [
       "An emotional support animal can provide helpful support to people who struggle with anxiety, but it’s not a quick fix or a replacement for mental health care. The purpose of an ESA evaluation is to understand whether an animal can provide genuine emotional support based on an individual’s specific disability needs.",
-      "If anxiety is affecting your quality of life, a licensed clinician can help you decide whether an ESA may be appropriate. This article was reviewed by Max Phillips, MSW, LCSW. It is educational and is not medical advice. Related reading: [ESA for PTSD](/blog/qualifying-conditions/esa-for-ptsd/), [ESA for depression](/blog/qualifying-conditions/esa-for-depression/), [ESA for ADHD](/blog/qualifying-conditions/esa-for-adhd/), [ESA for bipolar disorder](/blog/qualifying-conditions/esa-for-bipolar-disorder/), [how to get an ESA letter online](/esa-letter-online/), and [ESA letter pricing](/pricing/)."
+      "If anxiety is affecting your quality of life, a licensed clinician can help you decide whether an ESA may be appropriate. This article was reviewed by Max Phillips, MSW, LCSW. Related reading: [ESA for PTSD](/blog/qualifying-conditions/esa-for-ptsd/), [ESA for depression](/blog/qualifying-conditions/esa-for-depression/), [ESA for ADHD](/blog/qualifying-conditions/esa-for-adhd/), [ESA for bipolar disorder](/blog/qualifying-conditions/esa-for-bipolar-disorder/), [how to get an ESA letter online](/esa-letter-online/), and [ESA letter pricing](/pricing/)."
     ]
   },
   "faqs": [
