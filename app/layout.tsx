@@ -24,7 +24,6 @@ const manrope = localFont({
     { path: "../fonts/manrope-700.woff2", weight: "700", style: "normal" },
     { path: "../fonts/manrope-800.woff2", weight: "800", style: "normal" },
   ],
-  variable: "--font-sans",
   display: "swap",
   adjustFontFallback: "Arial",
   preload: true,
@@ -35,11 +34,19 @@ const playfair = localFont({
     { path: "../fonts/playfair-display-400.woff2", weight: "400", style: "normal" },
     { path: "../fonts/playfair-display-700.woff2", weight: "700", style: "normal" },
   ],
-  variable: "--font-heading",
   display: "swap",
   adjustFontFallback: "Times New Roman",
   preload: true,
 });
+
+// Set inline instead of through the next/font "variable" classes. Those class names
+// are hashed from CSS that includes Vercel's deployment id, and a restored build
+// cache can leave the HTML and the stylesheet with different hashes, which drops
+// every page to Times New Roman.
+const fontVariables = {
+  "--font-sans": manrope.style.fontFamily,
+  "--font-heading": playfair.style.fontFamily,
+} as React.CSSProperties;
 
 const defaultSocial = socialImage("homepage", "Telehealth with a happy companion");
 
@@ -99,10 +106,9 @@ export default function RootLayout({
       lang="en"
       suppressHydrationWarning
       data-scroll-behavior="smooth"
+      style={fontVariables}
       className={cn(
         "h-full antialiased",
-        manrope.variable,
-        playfair.variable,
         "font-sans"
       )}
     >
