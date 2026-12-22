@@ -215,7 +215,6 @@ export function instantVeteransAutismPosts({
             "It might appear that a quick ESA letter might be a nice option, particularly if you require housing documentation instantly or within the same day. But it is essential to keep in mind that any convenience should not come at the cost of a legitimate ESA evaluation.",
             "A valid ESA letter must reflect the person’s specific disability needs. A licensed health professional must assess the person and decide if an ESA would be a beneficial part of their treatment plan.",
             "Before choosing an ESA letter provider, check its providers’ license details, evaluation processes, and privacy and billing policies. Check the state licensing board and the NPI registry for their identifier.",
-            "**Note:** This is general information, not medical or legal advice. ESA laws vary by state. An ESA letter is never guaranteed, and a landlord may ask for further information. Consult with your ESA letter provider or local disability rights organization if you have further questions.",
           ],
         },
       ],
@@ -612,7 +611,6 @@ export function instantVeteransAutismPosts({
           ],
           afterListParagraphs: [
             "However, [landlords can deny an ESA request](/blog/esa-guide/can-landlords-deny-emotional-support-animals/) in some cases. This can happen if an animal poses a direct threat or may cause serious property damage. Note that an ESA letter can support a housing accommodation request, but approval of that request depends on the specific property circumstances and FHA requirements.",
-            "**Disclaimer:** This article is for educational purposes only and is not medical or legal advice. An ESA for autism does not replace therapy or other support. ESA laws vary by state. Talk with your care team about the plan before you move ahead with an evaluation.",
           ],
         },
       ],

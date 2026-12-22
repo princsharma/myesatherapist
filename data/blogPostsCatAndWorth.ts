@@ -361,7 +361,6 @@ export function catAndWorthPosts({
           "It may be worth pursuing an ESA evaluation to determine if you have a genuine disability-related need for an ESA. While the evaluation comes with a cost, it saves you from recurring monthly fees and one-time deposits.",
           "As the comparison showed above, even a $40 monthly pet fee adds up to $480 over a year. Add a one-time pet fee and pet screening cost, and the expenses can become even higher. An [online ESA letter](/esa-letter-online/) could cost between $100 and $500, but it is a one-time assessment expense rather than a monthly rental charge.",
           "If you are considering an ESA for housing accommodations, start by understanding your eligibility and speaking with a licensed mental health professional (LMHP). However, remember that a mental health diagnosis alone is not enough. An LMHP has to assess you and your disability symptoms and the animal's role in managing your symptoms and confirm it as being a helpful part of your treatment plan. Also, the letter does not guarantee that every housing accommodation request will be approved.",
-          "**Disclaimer:** This content is for informative purposes only and is not legal or financial advice. Laws and fees vary by state and landlord",
         ],
       },
       faqs: [
