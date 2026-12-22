@@ -145,7 +145,6 @@ export interface BlogDisclaimer {
   intro: string;
   items: BlogDisclaimerItem[];
   urgent: string;
-  footer?: string;
 }
 
 export interface BlogAboutAuthor {

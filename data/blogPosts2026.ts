@@ -1169,7 +1169,6 @@ export const NEW_BLOG_POSTS: BlogArticle[] = [
       ],
       urgent:
         "**Need urgent help?** If you are in crisis or thinking about harming yourself, call or text [988](tel:988) (Suicide & Crisis Lifeline, U.S.). Veterans can dial 988 then press 1. For a medical emergency, call [911](tel:911).",
-      footer: "See our [Terms of Use](/terms-of-use/) and [Privacy Policy](/privacy-policy/).",
     },
     bottomCta,
   },
@@ -1363,7 +1362,6 @@ export const NEW_BLOG_POSTS: BlogArticle[] = [
       ],
       urgent:
         "**Need urgent help?** If you are in crisis or thinking about harming yourself, call or text [988](tel:988) (Suicide & Crisis Lifeline, U.S.). For a medical emergency, call [911](tel:911).",
-      footer: "See our [Terms of Use](/terms-of-use/) and [Privacy Policy](/privacy-policy/).",
     },
     bottomCta,
   },
