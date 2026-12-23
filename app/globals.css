@@ -943,3 +943,9 @@ html {
   content-visibility: auto;
   contain-intrinsic-size: auto 120px;
 }
+
+/* Sale strip: hidden once closed, and while the phone menu (fixed 72px from the top) is open. */
+html[data-promo-closed] .promo-banner,
+body:has(#mobile-navigation:not(.hidden)) .promo-banner {
+  display: none;
+}
