@@ -57,7 +57,7 @@ export const esaPublicAccessSchema = {
       "@type": "WebPage",
       "@id": "https://myesatherapist.com/blog/esa-guide/esa-public-access-rights/#webpage",
       "url": "https://myesatherapist.com/blog/esa-guide/esa-public-access-rights/",
-      "name": "Can ESAs Go Everywhere? Stores, Restaurants & Public Access - My ESA Therapist",
+      "name": "Where Can ESAs Go? Public Access Guide | My ESA Therapist",
       "isPartOf": { "@id": "https://myesatherapist.com/#website" },
       "primaryImageOfPage": {
         "@id": "https://myesatherapist.com/blog/esa-guide/esa-public-access-rights/#primaryimage",

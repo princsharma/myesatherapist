@@ -460,7 +460,7 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
     schema: trainEsaAroundGuestsSchema,
     title: "Teaching Your ESA to Behave Around Guests and Strangers",
     cardTitle: "Teaching Your ESA to Behave Around Guests and Strangers",
-    metaTitle: "How to Train Your ESA to Behave Around Guests & Strangers - My ESA Therapist",
+    metaTitle: "How to Train Your ESA Around Guests | My ESA Therapist",
     metaDescription:
       "Help your emotional support animal feel comfortable around visitors. Practice 5-10 minutes a day with doorbell drills, calm greetings, and rewards.",
     ogTitle: "Teaching Your ESA to Stay Calm Around Guests and Strangers",
@@ -1010,7 +1010,7 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
     schema: thirtyDayEsaRuleSchema,
     title: "The 30-Day ESA Letter Rule: Which States Require a 30-Day Provider Relationship?",
     cardTitle: "The 30-Day ESA Letter Rule: Which States Require a 30-Day Provider Relationship?",
-    metaTitle: "30-Day ESA Letter Rule: Which States Require It? (2026 Guide) - My ESA Therapist",
+    metaTitle: "30-Day ESA Letter Rule by State | My ESA Therapist",
     metaDescription:
       "Do you have to wait 30 days for an ESA letter? See which states require a 30-day provider relationship and what each state's law says.",
     ogTitle: "The 30-Day ESA Rule: Which States Require It?",

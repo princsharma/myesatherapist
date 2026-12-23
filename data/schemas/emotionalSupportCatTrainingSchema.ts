@@ -59,7 +59,7 @@ export const emotionalSupportCatTrainingSchema = {
       "@type": "WebPage",
       "@id": `${POST}/#webpage`,
       "url": `${POST}/`,
-      "name": "Emotional Support Cat Training: Litter, Scratching & Handling - My ESA Therapist",
+      "name": "ESA Cat Training: Litter & Scratching | My ESA Therapist",
       "isPartOf": { "@id": "https://myesatherapist.com/#website" },
       "primaryImageOfPage": { "@id": `${POST}/#primaryimage` },
       "mainEntity": { "@id": `${POST}/#article` },
