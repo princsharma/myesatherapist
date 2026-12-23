@@ -46,22 +46,24 @@ export function ContactHero() {
     e.preventDefault();
     if (status === "sending") return;
     // TEMPORARY, for testing: localhost and Vercel previews show the popup without
-    // sending. The live site always sends for real.
-    if (/^localhost$|\.vercel\.app$/.test(window.location.hostname)) {
+    // sending. The live site does so only at /contact-us/#popup-test.
+    const { hostname, hash } = window.location;
+    if (/^localhost$|\.vercel\.app$/.test(hostname) || hash === "#popup-test") {
       successRef.current?.showModal();
       return;
     }
     const hp = String(new FormData(e.currentTarget).get("website") ?? "");
-    setStatus("sending");
+    // TEMPORARY: the popup opens on every submit, even if delivery fails, until
+    // /api/contact is connected (docs/exit-popup-google-sheet.md). Then go back to
+    // setStatus("sending") here, setStatus("failed") when !res?.ok, and the popup last.
+    successRef.current?.showModal();
     const res = await fetch("/api/contact/", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ ...formData, hp }),
+      keepalive: true,
     }).catch(() => null);
-    // Keep what was typed when delivery fails, so nothing is lost.
-    if (!res?.ok) return setStatus("failed");
-    setStatus("idle");
-    successRef.current?.showModal();
+    if (!res?.ok) console.error("Contact form: message not delivered", res?.status ?? "network error");
   };
 
   return (
@@ -153,7 +155,7 @@ export function ContactHero() {
           </div>
         </form>
 
-        {/* Opened only once the message has been delivered. */}
+        {/* TEMPORARY: opens on every submit, see handleSubmit. */}
         <dialog
           ref={successRef}
           onClose={clearForm}
