@@ -12,6 +12,7 @@ const companyLinks = [
   { label: "About Us", href: "/about-us/" },
   { label: "Contact Us", href: "/contact-us/" },
   { label: "Meet Our Therapists", href: "/esa-doctors/" },
+  { label: "Our Contributors", href: "/contributors/" },
   { label: "Video Testimonials", href: "/video-testimonials/" },
   { label: "Customer Reviews", href: "/reviews/" },
 ];
