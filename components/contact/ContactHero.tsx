@@ -27,7 +27,7 @@ export function ContactHero() {
     message: "",
   });
   const [settledFields, setSettledFields] = useState<Record<string, boolean>>({});
-  const [submitted, setSubmitted] = useState(false);
+  const [status, setStatus] = useState<"idle" | "sending" | "sent" | "failed">("idle");
   const fieldEvents = (key: string) => ({
     onBlur: (event: React.FocusEvent<HTMLInputElement | HTMLTextAreaElement>) => {
       const hasValue = event.currentTarget.value.trim().length > 0;
@@ -35,13 +35,21 @@ export function ContactHero() {
     },
   });
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    setSubmitted(true);
-    setTimeout(() => {
-      setSubmitted(false);
-      setFormData({ firstName: "", lastName: "", email: "", message: "" });
-    }, 4000);
+    if (status === "sending") return;
+    const hp = String(new FormData(e.currentTarget).get("website") ?? "");
+    setStatus("sending");
+    const res = await fetch("/api/contact/", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ ...formData, hp }),
+    }).catch(() => null);
+    // Keep what was typed when delivery fails, so nothing is lost.
+    if (!res?.ok) return setStatus("failed");
+    setStatus("sent");
+    setFormData({ firstName: "", lastName: "", email: "", message: "" });
+    setSettledFields({});
   };
 
   return (
@@ -66,8 +74,8 @@ export function ContactHero() {
           </p>
         </div>
 
-        {submitted ? (
-          <div className="color-gradient space-y-2 rounded-2xl p-6 text-center text-white shadow-xl">
+        {status === "sent" ? (
+          <div role="status" className="color-gradient space-y-2 rounded-2xl p-6 text-center text-white shadow-xl">
             <div className="mx-auto flex h-10 w-10 items-center justify-center rounded-full bg-accent text-xl font-bold text-[#04161C]">
               ✓
             </div>
@@ -76,6 +84,7 @@ export function ContactHero() {
           </div>
         ) : (
           <form onSubmit={handleSubmit} className="space-y-3 text-left">
+            <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
             <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
               <label className="block space-y-1">
                 <span className="body-text block text-left text-body-text">First Name</span>
@@ -118,6 +127,7 @@ export function ContactHero() {
               <span className="body-text block text-left text-body-text">Message</span>
               <textarea
                 required
+                maxLength={5000}
                 placeholder="Your Message"
                 value={formData.message}
                 onChange={(e) => setFormData({ ...formData, message: e.target.value })}
@@ -126,8 +136,15 @@ export function ContactHero() {
               />
             </label>
             <div className="flex flex-col items-center space-y-1 pt-1">
-              <CtaButton type="submit" variant="accent">
-                Get Started
+              {status === "failed" && (
+                <p role="alert" className="body-small pb-1 text-center font-semibold !text-[#9B1C1C]">
+                  Your message could not be sent. Please call{" "}
+                  <a href="tel:+18884124041" className="underline">+1 (888) 412-4041</a> or email{" "}
+                  <a href="mailto:info@myesatherapist.com" className="underline">info@myesatherapist.com</a>.
+                </p>
+              )}
+              <CtaButton type="submit" variant="accent" disabled={status === "sending"}>
+                {status === "sending" ? "Sending..." : "Get Started"}
               </CtaButton>
               <p className="body-small text-center text-body-text">Your information is 100% secure and private.</p>
             </div>
