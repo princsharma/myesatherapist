@@ -19,7 +19,6 @@ type StateTocData = Pick<
   | "lawsTitle"
   | "scamsTitle"
   | "psdVsEsaTitle"
-  | "citiesTitle"
   | "faqTitle"
   | "ctaTitle"
 >;
@@ -36,7 +35,8 @@ export function StateTableOfContents({ stateName, data }: Props) {
 
   const tocItems = useMemo(() => {
     if (data?.tableOfContents && data.tableOfContents.length > 0) {
-      return data.tableOfContents;
+      // The cities section was removed from state pages; the data still lists it.
+      return data.tableOfContents.filter((item) => item.id !== "available-cities");
     }
     return [
       {
@@ -82,10 +82,6 @@ export function StateTableOfContents({ stateName, data }: Props) {
       {
         id: "pricing",
         label: `Emotional Support Animal Plans & Pricing in ${stateName}`,
-      },
-      {
-        id: "available-cities",
-        label: data?.citiesTitle || `Available Everywhere in ${stateName}`,
       },
       {
         id: "faq",
