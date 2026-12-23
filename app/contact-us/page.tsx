@@ -9,6 +9,8 @@ import { ContactHero } from "@/components/contact/ContactHero";
 import { ContactInfoCards } from "@/components/contact/ContactInfoCards";
 import { ContactMap } from "@/components/contact/ContactMap";
 import { CtaBanner } from "@/components/home/CtaBanner";
+import { FaqSection } from "@/components/home/FaqSection";
+import { CONTACT_FAQS } from "@/data/contactFaqs";
 import { contactUsSchemas } from "@/data/schemas/contactUsSchema";
 
 export const metadata: Metadata = applySheetSeo({
@@ -80,6 +82,7 @@ export default function ContactUsPage() {
         <ContactHero />
         <ContactInfoCards />
         <ContactMap />
+        <FaqSection title="Contact Us FAQs" subtitle="" faqs={CONTACT_FAQS} />
         <CtaBanner
           title="Ready to Start Your ESA Evaluation With a Licensed Professional?"
           description="If you believe an Emotional Support Animal may be appropriate for your situation, you can begin a professional evaluation today."
