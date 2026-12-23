@@ -2,7 +2,7 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { Check, X, Phone, Lock, ShieldCheck } from "lucide-react";
+import { Check, X, Phone, Lock } from "lucide-react";
 import { SurveyCta, SurveyTextLink, StateStart } from "@/components/ad-landing/SurveyCta";
 import { VideoStory } from "@/components/ad-landing/VideoStory";
 import { SituationPicker } from "@/components/ad-landing/SituationPicker";
@@ -188,7 +188,19 @@ export default function EsaLetterAdPage() {
               </div>
             </div>
 
-            <div className="flex flex-col rounded-[28px] bg-white p-5 shadow-[0_30px_60px_-30px_rgba(0,0,0,0.7)] sm:p-7">
+            <div className="overflow-hidden rounded-[28px] bg-white shadow-[0_30px_60px_-30px_rgba(0,0,0,0.7)]">
+              <div className="relative hidden aspect-[16/9] lg:block">
+                <Image
+                  src="/get/esa-owner-with-dog-at-home.webp"
+                  alt="A woman sitting at home with her golden retriever resting on her lap"
+                  fill
+                  priority
+                  quality={80}
+                  sizes="520px"
+                  className="object-cover object-[50%_38%]"
+                />
+              </div>
+            <div className="flex flex-col p-5 sm:p-7">
               <div className="order-2 mt-6 border-t border-line-200 pt-5 lg:order-1 lg:mt-0 lg:border-t-0 lg:pt-0">
                 <div className="flex items-center justify-between gap-4">
                   <div>
@@ -217,6 +229,7 @@ export default function EsaLetterAdPage() {
                   <Reassure center />
                 </div>
               </div>
+            </div>
             </div>
           </div>
         </section>
@@ -350,25 +363,36 @@ export default function EsaLetterAdPage() {
 
         {/* Clinicians */}
         <section className="bg-white py-16 lg:py-24">
-          <div className="mx-auto max-w-[1160px] px-4 sm:px-6 lg:px-8">
-            <div className="mx-auto max-w-[720px] text-center">
-              <h2 className="heading-h2">The clinicians who sign the letters</h2>
-              <div className="body-large mt-4">You are matched with one licensed in your state. Availability varies by state.</div>
+          <div className="mx-auto grid max-w-[1160px] items-center gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8">
+            <div className="relative aspect-[3/2] overflow-hidden rounded-[28px]">
+              <Image
+                src="/get/esa-telehealth-visit-with-cat.webp"
+                alt="A man on a video visit at his kitchen table with his cat on his lap"
+                fill
+                quality={80}
+                sizes="(min-width: 1024px) 540px, 92vw"
+                className="object-cover"
+              />
             </div>
-            <div className="mt-10 grid gap-5 sm:grid-cols-3">
-              {CLINICIANS.map((person) => (
-                <article key={person.name} className="flex items-center gap-4 rounded-[24px] bg-background p-4 ring-1 ring-line-200 sm:flex-col sm:p-6 sm:text-center">
-                  <span className="relative size-20 shrink-0 overflow-hidden rounded-full bg-[#16384A] sm:size-28">
-                    <Image src={person.img} alt={person.name} fill sizes="112px" className="object-cover object-top" />
-                  </span>
-                  <span>
-                    <span className="block font-sans text-[18px] font-bold leading-6 text-[#16384A]">
-                      {person.name}, {person.title}
+            <div>
+              <h2 className="heading-h2">The clinicians who sign the letters</h2>
+              <div className="body-large mt-4">Your visit is by video or phone, from home. You are matched with a clinician licensed in your state.</div>
+              <div className="mt-7 grid gap-3">
+                {CLINICIANS.map((person) => (
+                  <article key={person.name} className="flex items-center gap-4 rounded-[20px] bg-background p-3 ring-1 ring-line-200">
+                    <span className="relative size-16 shrink-0 overflow-hidden rounded-full bg-[#16384A]">
+                      <Image src={person.img} alt={person.name} fill sizes="64px" className="object-cover object-top" />
                     </span>
-                    <span className="mt-1 block font-sans text-[14px] font-semibold text-[#1D6E72]">Licensed in {person.licensed}</span>
-                  </span>
-                </article>
-              ))}
+                    <span>
+                      <span className="block font-sans text-[17px] font-bold leading-6 text-[#16384A]">
+                        {person.name}, {person.title}
+                      </span>
+                      <span className="block font-sans text-[14px] font-semibold text-[#1D6E72]">Licensed in {person.licensed}</span>
+                    </span>
+                  </article>
+                ))}
+              </div>
+              <div className="mt-4 font-sans text-[14px] leading-6 text-[#5F6B6F]">Availability varies by state.</div>
             </div>
           </div>
         </section>
@@ -425,10 +449,17 @@ export default function EsaLetterAdPage() {
         <section className="px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
           <div className="mx-auto grid max-w-[1160px] items-center gap-8 rounded-[32px] bg-[#16384A] px-5 py-10 sm:px-10 lg:grid-cols-2 lg:gap-16 lg:px-16 lg:py-16">
             <div>
-              <span className="flex size-14 items-center justify-center rounded-full bg-white/12 text-accent ring-1 ring-white/25">
-                <ShieldCheck aria-hidden className="size-7" />
-              </span>
-              <h2 className="heading-h2 mt-5 !text-white">No letter, no charge</h2>
+              <div className="relative aspect-[3/2] overflow-hidden rounded-[24px]">
+                <Image
+                  src="/get/esa-owner-on-sofa-with-dog.webp"
+                  alt="A woman on her sofa with her dog asleep beside her"
+                  fill
+                  quality={80}
+                  sizes="(min-width: 1024px) 480px, 88vw"
+                  className="object-cover"
+                />
+              </div>
+              <h2 className="heading-h2 mt-7 !text-white">No letter, no charge</h2>
               <div className="mt-3 max-w-[460px] font-sans text-[18px] leading-8 text-white/85">
                 Find out if you qualify today. It is free to start, and you are charged only if a clinician approves you.
               </div>
