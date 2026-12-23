@@ -36,6 +36,12 @@ export function ContactHero() {
     },
   });
 
+  const clearForm = () => {
+    setStatus("idle");
+    setFormData({ firstName: "", lastName: "", email: "", message: "" });
+    setSettledFields({});
+  };
+
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     if (status === "sending") return;
@@ -55,8 +61,6 @@ export function ContactHero() {
     // Keep what was typed when delivery fails, so nothing is lost.
     if (!res?.ok) return setStatus("failed");
     setStatus("idle");
-    setFormData({ firstName: "", lastName: "", email: "", message: "" });
-    setSettledFields({});
     successRef.current?.showModal();
   };
 
@@ -152,6 +156,7 @@ export function ContactHero() {
         {/* Opened only once the message has been delivered. */}
         <dialog
           ref={successRef}
+          onClose={clearForm}
           aria-labelledby="contact-success-title"
           onClick={(e) => e.target === e.currentTarget && e.currentTarget.close()}
           className="m-auto w-[calc(100%-32px)] max-w-[440px] rounded-[26px] bg-white p-0 shadow-[0_40px_90px_-30px_rgba(26,61,79,0.75)] backdrop:bg-[#1A3D4F]/65"
