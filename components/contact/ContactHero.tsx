@@ -39,6 +39,11 @@ export function ContactHero() {
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     if (status === "sending") return;
+    // TEMPORARY, for testing: /contact-us/#popup-test shows the popup without sending.
+    if (window.location.hash === "#popup-test") {
+      successRef.current?.showModal();
+      return;
+    }
     const hp = String(new FormData(e.currentTarget).get("website") ?? "");
     setStatus("sending");
     const res = await fetch("/api/contact/", {
