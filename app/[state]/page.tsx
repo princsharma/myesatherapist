@@ -20,7 +20,6 @@ import { StateHousingRequestsSection } from "@/components/state/StateHousingRequ
 import { StateScamsSection } from "@/components/state/StateScamsSection";
 import { StatePsdVsEsaSection } from "@/components/state/StatePsdVsEsaSection";
 import { PricingSection } from "@/components/home/PricingSection";
-import { StateAvailableCitiesSection } from "@/components/state/StateAvailableCitiesSection";
 import { StateNextSteps } from "@/components/state/StateNextSteps";
 import { StateTableOfContents } from "@/components/state/StateTableOfContents";
 import { AsSeenOnSection } from "@/components/home/AsSeenOnSection";
@@ -126,7 +125,6 @@ export default async function DynamicStatePage({ params }: Props) {
           lawsTitle: data.lawsTitle,
           scamsTitle: data.scamsTitle,
           psdVsEsaTitle: data.psdVsEsaTitle,
-          citiesTitle: data.citiesTitle,
           faqTitle: data.faqTitle,
           ctaTitle: data.ctaTitle,
         }}
@@ -185,23 +183,16 @@ export default async function DynamicStatePage({ params }: Props) {
           headingClassName="heading-h2"
           descriptionOverride={`Choose the option that best matches your needs in ${data.name}: an ESA letter evaluation, a combined ESA and PSD evaluation, or a professional assessment if you're unsure which type of support may be appropriate. Recommendations and documentation depend on a licensed clinician's assessment.`}
         />}
-        {isSectionPilot(data.slug) ? (
-          <div id="available-cities"><StateNextSteps data={data} tone={hasPricing ? "cream" : "white"} withCities /></div>
-        ) : (
-          <>
-            <div id="available-cities"><StateAvailableCitiesSection data={data} tone={hasPricing ? "cream" : "white"} /></div>
-            <StateNextSteps data={data} tone={hasPricing ? "white" : "cream"} />
-          </>
-        )}
         <div id="faq">
           <FaqSection
             title={data.faqTitle}
             subtitle={data.faqSubtitle}
             faqs={data.faqs}
-            bg={isSectionPilot(data.slug) ? (hasPricing ? "bg-white" : "bg-background") : hasPricing ? "bg-background" : "bg-white"}
+            bg={hasPricing ? "bg-background" : "bg-white"}
             variant={isSectionPilot(data.slug) ? "light" : "classic"}
           />
         </div>
+        <StateNextSteps data={data} tone={hasPricing ? "white" : "cream"} />
         {data.ctaTitle && (
           <div id="cta">
             <CtaBanner
