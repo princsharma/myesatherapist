@@ -27,7 +27,7 @@ export function publicAndTherapistPosts({
       schema: esaPublicAccessSchema,
       title: "Can ESAs Go Everywhere? Stores, Restaurants, and Public Access",
       cardTitle: "Can ESAs Go Everywhere? Stores, Restaurants, and Public Access",
-      metaTitle: "Can ESAs Go Everywhere? Stores, Restaurants & Public Access - My ESA Therapist",
+      metaTitle: "Where Can ESAs Go? Public Access Guide | My ESA Therapist",
       metaDescription:
         "Taking your ESA out? See what the law says about ESAs in stores, restaurants, and public places, and why an ESA letter doesn't guarantee entry.",
       ogTitle: "Can ESAs Go Everywhere? What the Law Says About Public Access",

@@ -27,7 +27,7 @@ export function catAndWorthPosts({
       schema: emotionalSupportCatTrainingSchema,
       title: "Training an Emotional Support Cat: Litter, Scratching, and Handling",
       cardTitle: "Training an Emotional Support Cat: Litter, Scratching, and Handling",
-      metaTitle: "Emotional Support Cat Training: Litter, Scratching & Handling - My ESA Therapist",
+      metaTitle: "ESA Cat Training: Litter & Scratching | My ESA Therapist",
       metaDescription:
         "Learn how to train an emotional support cat: litter habits, stopping furniture scratching, and gentle handling. Easy positive-reinforcement tips.",
       ogTitle: "How to Train an Emotional Support Cat: Litter, Scratching & Handling - My ESA Therapist",

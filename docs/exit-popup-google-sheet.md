@@ -36,6 +36,27 @@ function doPost(e) {
     return out({ ok: true });
   }
 
+  // Contact page messages (from /api/contact): saves a row in a "Contact messages"
+  // tab (created on first use) and emails the team. Replying goes to the visitor.
+  if (data.source === "contact-form") {
+    const text = (v) => (/^[=+\-@]/.test(String(v)) ? "'" + v : String(v)); // never run as a formula
+    const book = SpreadsheetApp.getActive();
+    let tab = book.getSheetByName("Contact messages");
+    if (!tab) {
+      tab = book.insertSheet("Contact messages");
+      tab.appendRow(["Date", "First name", "Last name", "Email", "Message"]);
+    }
+    tab.appendRow([new Date(), text(data.firstName), text(data.lastName), text(data.from), text(data.message)]);
+    MailApp.sendEmail({
+      to: REPLY_TO,
+      name: "My ESA Therapist website",
+      replyTo: data.from,
+      subject: "Contact form: " + data.firstName + " " + data.lastName,
+      body: "Name: " + data.firstName + " " + data.lastName + "\nEmail: " + data.from + "\n\n" + data.message,
+    });
+    return out({ ok: true });
+  }
+
   const email = String(data.email || "").trim();
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return out({ ok: false, error: "email" });
 
@@ -94,6 +115,14 @@ Vercel → project **myesatherapist** → Settings → Environment Variables (Pr
 
 Redeploy. Then test with `https://myesatherapist.com/#exit-preview`: submit your
 own email, and check that a row appears and the email arrives.
+
+## Contact page form
+
+The contact form uses the same web app and the same two variables. If the script
+was set up before the `contact-form` branch was added, paste the script again (keep
+your own `SECRET`), then **Deploy → Manage deployments → Edit → New version →
+Deploy**, which keeps the same URL. Until then the form tells visitors the message
+could not be sent and shows the phone number and email address.
 
 ## Tracking (GTM)
 

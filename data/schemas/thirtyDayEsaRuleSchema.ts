@@ -57,7 +57,7 @@ export const thirtyDayEsaRuleSchema = {
       "@type": "WebPage",
       "@id": "https://myesatherapist.com/blog/esa-guide/30-day-esa-letter-rule/#webpage",
       "url": "https://myesatherapist.com/blog/esa-guide/30-day-esa-letter-rule/",
-      "name": "30-Day ESA Letter Rule: Which States Require It? (2026 Guide) - My ESA Therapist",
+      "name": "30-Day ESA Letter Rule by State | My ESA Therapist",
       "isPartOf": { "@id": "https://myesatherapist.com/#website" },
       "primaryImageOfPage": {
         "@id": "https://myesatherapist.com/blog/esa-guide/30-day-esa-letter-rule/#primaryimage",

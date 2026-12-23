@@ -27,6 +27,7 @@ export function instantVeteransAutismPosts({
       url: "/blog/esa-guide/instant-esa-letter/",
       canonicalUrl: "https://myesatherapist.com/blog/esa-guide/instant-esa-letter/",
       schema: instantEsaLetterSchema,
+      disclaimerPosition: "after-quick-answer",
       title: "Instant ESA Letters: Why Same-Day Approval Is a Red Flag",
       cardTitle: "Instant ESA Letters: Why Same-Day Approval Is a Red Flag",
       metaTitle: "Instant ESA Letter: Is Same-Day Approval Legit? - My ESA Therapist",

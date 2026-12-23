@@ -58,7 +58,7 @@ export const trainEsaAroundGuestsSchema = {
       "@type": "WebPage",
       "@id": "https://myesatherapist.com/blog/esa-training/train-esa-around-guests-and-strangers/#webpage",
       "url": "https://myesatherapist.com/blog/esa-training/train-esa-around-guests-and-strangers/",
-      "name": "How to Train Your ESA to Behave Around Guests & Strangers - My ESA Therapist",
+      "name": "How to Train Your ESA Around Guests | My ESA Therapist",
       "isPartOf": { "@id": "https://myesatherapist.com/#website" },
       "primaryImageOfPage": {
         "@id": "https://myesatherapist.com/blog/esa-training/train-esa-around-guests-and-strangers/#primaryimage",
