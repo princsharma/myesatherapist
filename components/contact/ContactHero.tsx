@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useRef, useState } from "react";
 import { CtaButton } from "@/components/common/CtaButton";
 import { ResponsiveHero, standardHeroBackgrounds } from "@/components/common/ResponsiveHero";
 
@@ -27,7 +27,8 @@ export function ContactHero() {
     message: "",
   });
   const [settledFields, setSettledFields] = useState<Record<string, boolean>>({});
-  const [status, setStatus] = useState<"idle" | "sending" | "sent" | "failed">("idle");
+  const [status, setStatus] = useState<"idle" | "sending" | "failed">("idle");
+  const successRef = useRef<HTMLDialogElement>(null);
   const fieldEvents = (key: string) => ({
     onBlur: (event: React.FocusEvent<HTMLInputElement | HTMLTextAreaElement>) => {
       const hasValue = event.currentTarget.value.trim().length > 0;
@@ -35,9 +36,21 @@ export function ContactHero() {
     },
   });
 
+  const clearForm = () => {
+    setStatus("idle");
+    setFormData({ firstName: "", lastName: "", email: "", message: "" });
+    setSettledFields({});
+  };
+
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     if (status === "sending") return;
+    // TEMPORARY, for testing: localhost and Vercel previews show the popup without
+    // sending. The live site always sends for real.
+    if (/^localhost$|\.vercel\.app$/.test(window.location.hostname)) {
+      successRef.current?.showModal();
+      return;
+    }
     const hp = String(new FormData(e.currentTarget).get("website") ?? "");
     setStatus("sending");
     const res = await fetch("/api/contact/", {
@@ -47,9 +60,8 @@ export function ContactHero() {
     }).catch(() => null);
     // Keep what was typed when delivery fails, so nothing is lost.
     if (!res?.ok) return setStatus("failed");
-    setStatus("sent");
-    setFormData({ firstName: "", lastName: "", email: "", message: "" });
-    setSettledFields({});
+    setStatus("idle");
+    successRef.current?.showModal();
   };
 
   return (
@@ -74,82 +86,92 @@ export function ContactHero() {
           </p>
         </div>
 
-        {status === "sent" ? (
-          <div role="status" className="color-gradient space-y-2 rounded-2xl p-6 text-center text-white shadow-xl">
-            <div className="mx-auto flex h-10 w-10 items-center justify-center rounded-full bg-accent text-xl font-bold text-[#04161C]">
+        <form onSubmit={handleSubmit} className="space-y-3 text-left">
+          <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+            <label className="block space-y-1">
+              <span className="body-text block text-left text-body-text">First Name</span>
+              <input
+                type="text"
+                required
+                placeholder="First Name"
+                value={formData.firstName}
+                onChange={(e) => setFormData({ ...formData, firstName: e.target.value })}
+                {...fieldEvents("firstName")}
+                className={filledFieldClass(formData.firstName, !!settledFields.firstName)}
+              />
+            </label>
+            <label className="block space-y-1">
+              <span className="body-text block text-left text-body-text">Last Name</span>
+              <input
+                type="text"
+                required
+                placeholder="Last Name"
+                value={formData.lastName}
+                onChange={(e) => setFormData({ ...formData, lastName: e.target.value })}
+                {...fieldEvents("lastName")}
+                className={filledFieldClass(formData.lastName, !!settledFields.lastName)}
+              />
+            </label>
+          </div>
+          <label className="block space-y-1">
+            <span className="body-text block text-left text-body-text">Email Address</span>
+            <input
+              type="email"
+              required
+              placeholder="your@email.com"
+              value={formData.email}
+              onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+              {...fieldEvents("email")}
+              className={filledFieldClass(formData.email, !!settledFields.email)}
+            />
+          </label>
+          <label className="block space-y-1">
+            <span className="body-text block text-left text-body-text">Message</span>
+            <textarea
+              required
+              maxLength={5000}
+              placeholder="Your Message"
+              value={formData.message}
+              onChange={(e) => setFormData({ ...formData, message: e.target.value })}
+              {...fieldEvents("message")}
+              className={filledFieldClass(formData.message, !!settledFields.message, "h-[72px] py-2")}
+            />
+          </label>
+          <div className="flex flex-col items-center space-y-1 pt-1">
+            {status === "failed" && (
+              <p role="alert" className="body-small pb-1 text-center font-semibold !text-[#9B1C1C]">
+                Your message could not be sent. Please call{" "}
+                <a href="tel:+18884124041" className="underline">+1 (888) 412-4041</a> or email{" "}
+                <a href="mailto:info@myesatherapist.com" className="underline">info@myesatherapist.com</a>.
+              </p>
+            )}
+            <CtaButton type="submit" variant="accent" disabled={status === "sending"}>
+              {status === "sending" ? "Sending..." : "Contact Us"}
+            </CtaButton>
+            <p className="body-small text-center text-body-text">Your information is 100% secure and private.</p>
+          </div>
+        </form>
+
+        {/* Opened only once the message has been delivered. */}
+        <dialog
+          ref={successRef}
+          onClose={clearForm}
+          aria-labelledby="contact-success-title"
+          onClick={(e) => e.target === e.currentTarget && e.currentTarget.close()}
+          className="m-auto w-[calc(100%-32px)] max-w-[440px] rounded-[26px] bg-white p-0 shadow-[0_40px_90px_-30px_rgba(26,61,79,0.75)] backdrop:bg-[#1A3D4F]/65"
+        >
+          <div className="space-y-3 p-8 text-center">
+            <div aria-hidden className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-accent text-2xl font-bold text-[#04161C]">
               ✓
             </div>
-            <h2 className="heading-h2 text-white">Thank You!</h2>
-            <p className="body-text text-white">Your message has been sent successfully.</p>
+            <h2 id="contact-success-title" className="heading-h2 text-primary">Thank You!</h2>
+            <p className="body-text text-body-text">Your message has been sent successfully.</p>
+            <CtaButton showIcon={false} className="mt-2" onClick={() => successRef.current?.close()}>
+              Close
+            </CtaButton>
           </div>
-        ) : (
-          <form onSubmit={handleSubmit} className="space-y-3 text-left">
-            <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
-            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-              <label className="block space-y-1">
-                <span className="body-text block text-left text-body-text">First Name</span>
-                <input
-                  type="text"
-                  required
-                  placeholder="First Name"
-                  value={formData.firstName}
-                  onChange={(e) => setFormData({ ...formData, firstName: e.target.value })}
-                  {...fieldEvents("firstName")}
-                  className={filledFieldClass(formData.firstName, !!settledFields.firstName)}
-                />
-              </label>
-              <label className="block space-y-1">
-                <span className="body-text block text-left text-body-text">Last Name</span>
-                <input
-                  type="text"
-                  required
-                  placeholder="Last Name"
-                  value={formData.lastName}
-                  onChange={(e) => setFormData({ ...formData, lastName: e.target.value })}
-                  {...fieldEvents("lastName")}
-                  className={filledFieldClass(formData.lastName, !!settledFields.lastName)}
-                />
-              </label>
-            </div>
-            <label className="block space-y-1">
-              <span className="body-text block text-left text-body-text">Email Address</span>
-              <input
-                type="email"
-                required
-                placeholder="your@email.com"
-                value={formData.email}
-                onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                {...fieldEvents("email")}
-                className={filledFieldClass(formData.email, !!settledFields.email)}
-              />
-            </label>
-            <label className="block space-y-1">
-              <span className="body-text block text-left text-body-text">Message</span>
-              <textarea
-                required
-                maxLength={5000}
-                placeholder="Your Message"
-                value={formData.message}
-                onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                {...fieldEvents("message")}
-                className={filledFieldClass(formData.message, !!settledFields.message, "h-[72px] py-2")}
-              />
-            </label>
-            <div className="flex flex-col items-center space-y-1 pt-1">
-              {status === "failed" && (
-                <p role="alert" className="body-small pb-1 text-center font-semibold !text-[#9B1C1C]">
-                  Your message could not be sent. Please call{" "}
-                  <a href="tel:+18884124041" className="underline">+1 (888) 412-4041</a> or email{" "}
-                  <a href="mailto:info@myesatherapist.com" className="underline">info@myesatherapist.com</a>.
-                </p>
-              )}
-              <CtaButton type="submit" variant="accent" disabled={status === "sending"}>
-                {status === "sending" ? "Sending..." : "Get Started"}
-              </CtaButton>
-              <p className="body-small text-center text-body-text">Your information is 100% secure and private.</p>
-            </div>
-          </form>
-        )}
+        </dialog>
       </div>
     </ResponsiveHero>
   );
