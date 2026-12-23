@@ -7,6 +7,7 @@ type NextLink = { href: string; label: string };
 const ONLINE: NextLink = { href: "/esa-letter-online/", label: "Start with an online ESA letter evaluation" };
 const HOUSING: NextLink = { href: "/esa-letter-for-housing/", label: "Get an ESA letter for housing" };
 const STATES: NextLink = { href: "/state/", label: "Check the ESA rules in your state" };
+const DOG: NextLink = { href: "/esa-letter-for-dog/", label: "How to Get an ESA Letter for Your Dog" };
 const PSD: NextLink = { href: "/psd-letter/", label: "Explore a psychiatric service dog (PSD) letter" };
 const LAWS: NextLink = { href: "/esa-laws/", label: "Read ESA laws by state" };
 const PRICING: NextLink = { href: "/pricing/", label: "See what an ESA letter costs" };
@@ -18,12 +19,13 @@ const BY_SLUG: Record<string, NextLink[]> = {
   "is-esa-registration-legit": [ONLINE, HOUSING, PRICING],
   "esa-letter-sample": [ONLINE, HOUSING, PRICING],
   "who-can-write-an-esa-letter": [ONLINE, STATES, PRICING],
-  "emotional-support-animal": [ONLINE, PSD, STATES],
+  "emotional-support-animal": [ONLINE, DOG, STATES],
   "what-is-an-esa-letter": [
     { href: "/blog/esa-guide/how-to-get-an-esa-letter-online/", label: "How to Get an ESA Letter Online" },
-    { href: "/blog/esa-guide/how-to-verify-an-esa-letter/", label: "How to Verify an ESA Letter" },
+    DOG,
     { href: "/state/", label: "How to Get an ESA Letter in Your State" },
   ],
+  "esa-vs-service-animal": [ONLINE, DOG, STATES],
   "esa-for-children": [ONLINE, HOUSING, STATES],
   "prepare-esa-for-rental-housing": [HOUSING, LAWS, STATES],
   "8-basic-obedience-commands-every-esa-should-know": [HOUSING, PSD, ONLINE],

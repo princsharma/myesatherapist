@@ -1584,7 +1584,7 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
         id: "practicaltips",
         title: "Practical Tips Before Requesting Two or More Emotional Support Animals",
         paragraphs: [
-          "Planning can make a request for two or more emotional support animals smoother for you and your landlord.",
+          "Planning can make a request for two or more emotional support animals smoother for you and your landlord. This can make getting an [ESA letter for dog](/esa-letter-for-dog/) and cat easier.",
         ],
         listItems: [
           "Submit your request in writing. Include your letter and a brief note listing each animal. Keep copies of the letter as well as communications with your housing provider.",
