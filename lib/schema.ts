@@ -62,6 +62,21 @@ function isDroppedRef(value: unknown): boolean {
   return Object.keys(v).length === 1 && (/#medicalprovider$/.test(id) || /#howto$/.test(id) || /#faq$/.test(id));
 }
 
+// Schema.org defines these on WebPage only, so validators reject them on an article or blog.
+const PAGE_PROPS = ["lastReviewed", "breadcrumb"];
+const CREATIVE_TYPES = new Set(["Article", "BlogPosting", "NewsArticle", "Blog"]);
+
+/** Moves page-only properties to the node's own WebPage (mainEntityOfPage), or drops them if it has none. */
+function movePageProps(node: Record<string, unknown>) {
+  const page = node.mainEntityOfPage as Record<string, unknown> | undefined;
+  const isPage = !!page && typeof page === "object" && types(page).some((t) => t.endsWith("Page"));
+  for (const key of PAGE_PROPS) {
+    if (!(key in node)) continue;
+    if (isPage && !(key in page)) page[key] = node[key];
+    delete node[key];
+  }
+}
+
 function walk(value: unknown, opts: Opts): unknown {
   if (Array.isArray(value)) {
     return value.filter((v) => !shouldDrop(v, opts) && !isDroppedRef(v)).map((v) => walk(v, opts));
@@ -80,8 +95,9 @@ function walk(value: unknown, opts: Opts): unknown {
       if (shouldDrop(v, opts) || isDroppedRef(v)) continue;
       out[k] = walk(v, opts);
     }
-    // One Organization entity: give the brand node the shared @id.
     const ts = types(out);
+    if (ts.some((t) => CREATIVE_TYPES.has(t))) movePageProps(out);
+    // One Organization entity: give the brand node the shared @id.
     if (ts.includes("Organization") && !out["@id"] && out.name === "My ESA Therapist") out["@id"] = ORG_ID;
     return out;
   }

@@ -14,7 +14,7 @@ export const gauravPatelSchemas = [
       "url": "https://myesatherapist.com/images/doctors/gaurav-patel.webp"
     },
     "mainEntity": {
-      "@type": "Physician",
+      "@type": "Person",
       "@id": "https://myesatherapist.com/esa-doctors/dr-gaurav-patel/#person",
       "name": "Gaurav Patel",
       "honorificSuffix": "MD",
@@ -25,7 +25,6 @@ export const gauravPatelSchemas = [
         "https://www.linkedin.com/in/gaurav-patel-m-d-b5565916"
       ],
       "description": "Board-certified family medicine physician with 15+ years of experience providing evidence-based, patient-focused care across inpatient, urgent care, outpatient, and telemedicine settings, serving both rural and suburban communities across the United States.",
-      "medicalSpecialty": "Family Medicine",
       "worksFor": {
         "@id": "https://myesatherapist.com/#organization"
       },
@@ -44,17 +43,14 @@ export const gauravPatelSchemas = [
         "value": "1376922476"
       },
       "knowsAbout": [
+        "Family Medicine",
         "Depressive Disorders",
         "Anxiety-Related Conditions",
         "Chronic Health Conditions",
         "Stress-Related Symptoms",
         "Sleep-Related Concerns",
         "Emotional Support Animal Evaluations"
-      ],
-      "availableService": {
-        "@type": "MedicalTherapy",
-        "name": "Emotional Support Animal (ESA) Evaluation"
-      }
+      ]
     }
   },
   {
