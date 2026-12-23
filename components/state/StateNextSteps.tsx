@@ -91,8 +91,14 @@ export function StateNextSteps({ data, tone = "white" }: { data: StateData; tone
   ];
 
   return (
-    <section aria-label={`More ESA resources for ${name}`} className={`w-full ${tone === "white" ? "bg-white" : "bg-background"} py-12 sm:py-16`}>
+    <section aria-labelledby="esa-resources-heading" className={`w-full ${tone === "white" ? "bg-white" : "bg-background"} py-14 sm:py-16 lg:py-20`}>
       <div className="max-w-[1278px] mx-auto px-4 sm:px-6 lg:px-6 xl:px-0">
+        <div className="mx-auto mb-10 max-w-[880px] text-center lg:mb-12">
+          <h2 id="esa-resources-heading" className="heading-h2 text-primary">ESA Guides &amp; Helpful Resources</h2>
+          <p className="body-large mx-auto mt-3 max-w-[760px] text-body-text">
+            Explore our collection of ESA guides and resources designed to answer common questions and help you make informed decisions.
+          </p>
+        </div>
         <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
           <LinkGroup title="Our services" links={services} cardBg={cardBg} />
           <LinkGroup title={`Guides for ${name} renters`} links={guides} cardBg={cardBg} />
