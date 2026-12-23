@@ -39,8 +39,9 @@ export function ContactHero() {
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     if (status === "sending") return;
-    // TEMPORARY, for testing: /contact-us/#popup-test shows the popup without sending.
-    if (window.location.hash === "#popup-test") {
+    // TEMPORARY, for testing: localhost and Vercel previews show the popup without
+    // sending. The live site always sends for real.
+    if (/^localhost$|\.vercel\.app$/.test(window.location.hostname)) {
       successRef.current?.showModal();
       return;
     }
