@@ -8,6 +8,8 @@ import { SITE_URL } from "@/lib/site";
 import { socialImage } from "@/data/socialImages";
 import { SiteAnalytics } from "@/components/analytics/SiteAnalytics";
 import { GlobalModals } from "@/components/common/GlobalModals";
+import { PromoBanner } from "@/components/layout/PromoBanner";
+import { promoBannerScript } from "@/components/layout/promoConfig";
 import { DeferredChrome } from "@/components/common/DeferredChrome";
 
 export const viewport: Viewport = {
@@ -119,6 +121,7 @@ export default function RootLayout({
             __html: `(function(){try{var w=window.innerWidth;if(w<1024||w>=1440)return;var s=document.createElement('style');s.id='desktop-scaler-css';var r=(document.documentElement.clientWidth||w)/1440;s.textContent='html{overflow-y:scroll;overflow-x:hidden}body{zoom:'+r+';width:1440px!important;min-width:1440px;overflow-x:hidden}';document.head.appendChild(s);}catch(e){}})();`,
           }}
         />
+        <script id="promo-banner-state" dangerouslySetInnerHTML={{ __html: promoBannerScript }} />
       </head>
       <body
         suppressHydrationWarning
@@ -257,6 +260,7 @@ d.addEventListener('click', function(event){
           />
         </noscript>
         <DeferredChrome />
+        <PromoBanner />
         {children}
         <GlobalModals />
         <LiveChat />
