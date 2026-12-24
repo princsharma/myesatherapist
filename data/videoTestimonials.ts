@@ -13,7 +13,7 @@ export type VideoTestimonial = {
   youtubeSummary: string;
 };
 
-export const VIDEO_TESTIMONIALS: VideoTestimonial[] = [
+const STORIES: VideoTestimonial[] = [
   {
     "id": 1,
     "slug": "sherry-h",
@@ -378,6 +378,11 @@ export const VIDEO_TESTIMONIALS: VideoTestimonial[] = [
     "youtubeSummary": "Brandon H from Wichita, Kansas shares how his dog got him through a rough time and how simple his online evaluation with My ESA Therapist felt."
   }
 ];
+
+/** Newest first; stories sharing a date show the most recently added one first. */
+export const VIDEO_TESTIMONIALS = [...STORIES].sort(
+  (a, b) => b.isoDate.localeCompare(a.isoDate) || b.id - a.id,
+);
 
 export function getVideoTestimonialBySlug(slug: string) {
   return VIDEO_TESTIMONIALS.find((item) => item.slug === slug);
