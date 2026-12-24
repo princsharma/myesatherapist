@@ -87,8 +87,8 @@ export function StateNextSteps({ data, tone = "white" }: { data: StateData; tone
     { href: "/blog/esa-guide/esa-letter-for-multiple-pets/", label: `Can you have more than one ESA in ${place}?` },
     { href: "/blog/esa-guide/hud-guidance-for-emotional-support-animals/", label: `What changed in HUD's 2026 ESA guidance for ${place}` },
     { href: "/blog/esa-guide/who-can-write-an-esa-letter/", label: `Who can write an ESA letter in ${place}?` },
-    { href: "/blog/esa-guide/esa-pet-rent-and-deposits/", label: `ESA pet rent and deposits for ${place}` },
-    { href: "/blog/esa-guide/esa-letter-sample/", label: `ESA letter sample for ${place}` },
+    { href: "/blog/esa-guide/esa-pet-rent-and-deposits/", label: `Can landlords charge pet rent for an ESA in ${place}?` },
+    { href: "/blog/esa-guide/esa-letter-sample/", label: `What does a valid ESA letter look like in ${place}?` },
   ];
 
   return (
@@ -101,7 +101,7 @@ export function StateNextSteps({ data, tone = "white" }: { data: StateData; tone
           </p>
         </div>
         <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
-          <LinkGroup title="Our services" links={services} cardBg={cardBg} />
+          <LinkGroup title="How We Can Help" links={services} cardBg={cardBg} />
           <LinkGroup title={`Guides for ${name} renters`} links={guides} cardBg={cardBg} />
           {neighbors.length > 0 && (
             <LinkGroup
