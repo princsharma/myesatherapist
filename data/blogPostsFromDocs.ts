@@ -43,7 +43,6 @@ const bottomCta = {
     "Connect with licensed mental health professionals who can evaluate your needs and provide a legitimate ESA letter if you qualify.",
   buttonText: "Start Your ESA Evaluation Now",
   buttonHref: EVALUATION_HREF,
-  note: "100% HIPAA compliant",
 };
 
 const published = "November 27, 2026";

@@ -148,7 +148,6 @@ export default async function QualifyingConditionsBlogPage({ params }: PageProps
           }
           buttonText={article.bottomCta?.buttonText || "Start Your Evaluation"}
           buttonHref={article.bottomCta?.buttonHref || "#faq"}
-          note={article.bottomCta?.note}
           bgColor="bg-white"
         />
       </main>
