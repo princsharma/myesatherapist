@@ -83,7 +83,7 @@ export function StateNextSteps({ data, tone = "white" }: { data: StateData; tone
   const guides = [
     { href: lawsHref, label: lawsLabel },
     { href: "/blog/esa-guide/can-landlords-deny-emotional-support-animals/", label: `Can a landlord in ${name} deny an ESA?` },
-    { href: "/blog/esa-guide/how-to-verify-an-esa-letter/", label: "How landlords verify an ESA letter" },
+    { href: "/blog/esa-guide/esa-letter-for-multiple-pets/", label: "Can you have more than one ESA?" },
     { href: "/blog/esa-guide/hud-guidance-for-emotional-support-animals/", label: "What changed in HUD's 2026 ESA guidance" },
     { href: "/blog/esa-guide/who-can-write-an-esa-letter/", label: "Who can write an ESA letter?" },
     { href: "/blog/esa-guide/esa-pet-rent-and-deposits/", label: "ESA pet rent and deposits" },
