@@ -29,7 +29,7 @@ export function VideoTestimonialsGridSection() {
               key={review.id}
               href={`/video-testimonials/${review.slug}/`}
               onClick={() => track("video_play", { video_title: review.name, location: "video_testimonials" })}
-              className="hover-card hover-surface bg-white shadow-[0px_1px_4px_rgba(0,0,0,0.15)] rounded-[20px] overflow-hidden flex flex-col sm:flex-row items-stretch lg:last:col-span-2 lg:last:max-w-[616px] lg:last:w-full lg:last:mx-auto"
+              className="hover-card hover-surface bg-white shadow-[0px_1px_4px_rgba(0,0,0,0.15)] rounded-[20px] overflow-hidden flex flex-col sm:flex-row items-stretch lg:last:odd:col-span-2 lg:last:odd:max-w-[616px] lg:last:odd:w-full lg:last:odd:mx-auto"
             >
               <div className="relative h-[340px] w-full shrink-0 overflow-hidden bg-slate-900 group sm:h-auto sm:min-h-[370px] sm:w-[276px]">
                 <Image
@@ -63,7 +63,7 @@ export function VideoTestimonialsGridSection() {
                 </div>
 
                 <p className="font-sans font-semibold text-base sm:text-[16px] leading-[25px] sm:leading-[26px] text-body-text my-4 whitespace-pre-line">
-                  {review.quote}
+                  {review.quote ?? review.youtubeSummary}
                 </p>
 
                 <div className="flex flex-nowrap items-center justify-between gap-3 border-t border-slate-100 pt-2 sm:border-0">

@@ -110,14 +110,16 @@ export function VideoTestimonialStory({ story }: { story: VideoTestimonial }) {
 
       <section className="bg-white py-12 sm:py-16 lg:py-20">
         <div className="mx-auto max-w-[1100px] px-4 sm:px-6 lg:px-8">
-          <div className="rounded-[28px] bg-background p-6 sm:p-8 lg:p-10">
-            <h2 className="heading-h3 text-primary">{first}&rsquo;s Reason for Recommending My ESA Therapist</h2>
-            <blockquote className="mt-5 whitespace-pre-line border-l-4 border-accent pl-5 font-sans text-lg font-semibold leading-8 text-body-text">
-              {story.quote}
-            </blockquote>
-          </div>
+          {story.quote && (
+            <div className="rounded-[28px] bg-background p-6 sm:p-8 lg:p-10">
+              <h2 className="heading-h3 text-primary">{first}&rsquo;s Reason for Recommending My ESA Therapist</h2>
+              <blockquote className="mt-5 whitespace-pre-line border-l-4 border-accent pl-5 font-sans text-lg font-semibold leading-8 text-body-text">
+                {story.quote}
+              </blockquote>
+            </div>
+          )}
 
-          <ul className="mt-5 grid grid-cols-1 gap-4 md:grid-cols-3">
+          <ul className={`${story.quote ? "mt-5 " : ""}grid grid-cols-1 gap-4 md:grid-cols-3`}>
             {TRUST_POINTS.map((point) => (
               <li key={point.title} className="rounded-[24px] bg-background p-5 sm:p-6">
                 <h3 className="font-sans text-lg font-bold text-primary">{point.title}</h3>
