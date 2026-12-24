@@ -67,11 +67,12 @@ const STATE_LAW_GUIDES = new Set(["alabama"]);
 export function StateNextSteps({ data, tone = "white" }: { data: StateData; tone?: "cream" | "white" }) {
   const cardBg = tone === "white" ? "bg-background" : "bg-white";
   const name = data.name;
+  const place = data.slug === "virgin-islands" ? `the ${name}` : name;
   const neighbors = (NEIGHBORS[data.slug] || [])
     .map((slug) => STATE_INDEX_BY_SLUG[slug])
     .filter(Boolean);
   const lawsHref = STATE_LAW_GUIDES.has(data.slug) ? `/esa-laws/${data.slug}/` : "/esa-laws/";
-  const lawsLabel = STATE_LAW_GUIDES.has(data.slug) ? `${name} ESA laws explained` : `ESA laws by state, including ${name}`;
+  const lawsLabel = STATE_LAW_GUIDES.has(data.slug) ? `${name} ESA laws explained` : `ESA laws by state, including ${place}`;
 
   const services = [
     { href: "/esa-letter-online/", label: "How online ESA letter evaluations work" },
@@ -82,12 +83,12 @@ export function StateNextSteps({ data, tone = "white" }: { data: StateData; tone
   ];
   const guides = [
     { href: lawsHref, label: lawsLabel },
-    { href: "/blog/esa-guide/can-landlords-deny-emotional-support-animals/", label: `Can a landlord in ${name} deny an ESA?` },
-    { href: "/blog/esa-guide/esa-letter-for-multiple-pets/", label: "Can you have more than one ESA?" },
-    { href: "/blog/esa-guide/hud-guidance-for-emotional-support-animals/", label: "What changed in HUD's 2026 ESA guidance" },
-    { href: "/blog/esa-guide/who-can-write-an-esa-letter/", label: "Who can write an ESA letter?" },
-    { href: "/blog/esa-guide/esa-pet-rent-and-deposits/", label: "ESA pet rent and deposits" },
-    { href: "/blog/esa-guide/esa-letter-sample/", label: "ESA letter sample" },
+    { href: "/blog/esa-guide/can-landlords-deny-emotional-support-animals/", label: `Can a landlord in ${place} deny an ESA?` },
+    { href: "/blog/esa-guide/esa-letter-for-multiple-pets/", label: `Can you have more than one ESA in ${place}?` },
+    { href: "/blog/esa-guide/hud-guidance-for-emotional-support-animals/", label: `What changed in HUD's 2026 ESA guidance for ${place}` },
+    { href: "/blog/esa-guide/who-can-write-an-esa-letter/", label: `Who can write an ESA letter in ${place}?` },
+    { href: "/blog/esa-guide/esa-pet-rent-and-deposits/", label: `ESA pet rent and deposits for ${place}` },
+    { href: "/blog/esa-guide/esa-letter-sample/", label: `ESA letter sample for ${place}` },
   ];
 
   return (
