@@ -16,7 +16,7 @@ export const videoTestimonialsSchemas = [
     "mainEntity": {
       "@type": "ItemList",
       "name": "Client Video Testimonials",
-      "numberOfItems": 27,
+      "numberOfItems": 28,
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "Sherry H — ESA Letter Review" },
         { "@type": "ListItem", "position": 2, "name": "Marianne C — ESA Letter Review" },
@@ -44,7 +44,8 @@ export const videoTestimonialsSchemas = [
         { "@type": "ListItem", "position": 24, "name": "Nikki Spark — ESA Letter Review" },
         { "@type": "ListItem", "position": 25, "name": "Summer W. — ESA Letter Review" },
         { "@type": "ListItem", "position": 26, "name": "Lisa Bowers — ESA Letter Review" },
-        { "@type": "ListItem", "position": 27, "name": "Aspen — ESA Letter Review" }
+        { "@type": "ListItem", "position": 27, "name": "Aspen — ESA Letter Review" },
+        { "@type": "ListItem", "position": 28, "name": "Brandon H — ESA Letter Review" }
       ]
     }
   },
@@ -93,7 +94,8 @@ export const videoTestimonialsSchemas = [
     { "@context": "https://schema.org", "@type": "VideoObject", "name": "Nikki Spark — ESA Letter Review", "description": "Hey, I'm Nikki Spark, and here's something I wish more people knew about ESA letters. Not every website that promises you a letter approaches the process the right way.", "thumbnailUrl": "https://i.ytimg.com/vi/khGjdFzDIXM/hqdefault.jpg", "embedUrl": "https://www.youtube.com/embed/khGjdFzDIXM", "uploadDate": "2026-11-26T00:00:00-05:00", "review": { "@type": "Review", "author": { "@type": "Person", "name": "Nikki Spark" }, "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }, "publisher": { "@id": "https://myesatherapist.com/#organization" } } },
     { "@context": "https://schema.org", "@type": "VideoObject", "name": "Summer W. — ESA Letter Review", "description": "Hey, I'm Summer and I recently came across My ESA Therapist, and what I liked was that the process involved an actual evaluation with a licensed mental health professional.", "thumbnailUrl": "https://i.ytimg.com/vi/kBGn5bHPSjs/hqdefault.jpg", "embedUrl": "https://www.youtube.com/embed/kBGn5bHPSjs", "uploadDate": "2026-11-26T00:00:00-05:00", "review": { "@type": "Review", "author": { "@type": "Person", "name": "Summer W." }, "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }, "publisher": { "@id": "https://myesatherapist.com/#organization" } } },
     { "@context": "https://schema.org", "@type": "VideoObject", "name": "Lisa Bowers — ESA Letter Review", "description": "Hi, I'm Lisa from Belleville, WI. I'd been thinking about getting an ESA letter, but kept putting it off because I didn't know where to start.", "thumbnailUrl": "https://i.ytimg.com/vi/k3Vw_c87YUM/hqdefault.jpg", "embedUrl": "https://www.youtube.com/embed/k3Vw_c87YUM", "uploadDate": "2026-11-26T00:00:00-05:00", "review": { "@type": "Review", "author": { "@type": "Person", "name": "Lisa Bowers" }, "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }, "publisher": { "@id": "https://myesatherapist.com/#organization" } } },
-    { "@context": "https://schema.org", "@type": "VideoObject", "name": "Aspen — ESA Letter Review", "description": "Hey, I'm Aspen from Seattle. I'd been looking into getting an ESA letter, but honestly, I had no idea where to start.", "thumbnailUrl": "https://i.ytimg.com/vi/vKHKf2Kxanc/hqdefault.jpg", "embedUrl": "https://www.youtube.com/embed/vKHKf2Kxanc", "uploadDate": "2026-11-26T00:00:00-05:00", "review": { "@type": "Review", "author": { "@type": "Person", "name": "Aspen" }, "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }, "publisher": { "@id": "https://myesatherapist.com/#organization" } } }
+    { "@context": "https://schema.org", "@type": "VideoObject", "name": "Aspen — ESA Letter Review", "description": "Hey, I'm Aspen from Seattle. I'd been looking into getting an ESA letter, but honestly, I had no idea where to start.", "thumbnailUrl": "https://i.ytimg.com/vi/vKHKf2Kxanc/hqdefault.jpg", "embedUrl": "https://www.youtube.com/embed/vKHKf2Kxanc", "uploadDate": "2026-11-26T00:00:00-05:00", "review": { "@type": "Review", "author": { "@type": "Person", "name": "Aspen" }, "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }, "publisher": { "@id": "https://myesatherapist.com/#organization" } } },
+    { "@context": "https://schema.org", "@type": "VideoObject", "name": "Brandon H — ESA Letter Review", "description": "Brandon H from Wichita, Kansas shares how his dog got him through a rough time and how simple his online evaluation with My ESA Therapist felt.", "thumbnailUrl": "https://i.ytimg.com/vi/EWnvudiJoBw/oardefault.jpg", "embedUrl": "https://www.youtube.com/embed/EWnvudiJoBw", "uploadDate": "2026-12-22T00:00:00-05:00", "review": { "@type": "Review", "author": { "@type": "Person", "name": "Brandon H" }, "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" }, "publisher": { "@id": "https://myesatherapist.com/#organization" } } }
   ],
   {
     "@context": "https://schema.org",
@@ -153,7 +155,7 @@ export function videoTestimonialPageSchema(story: VideoTestimonial) {
         publisher: { "@id": "https://myesatherapist.com/#organization" },
         review: {
           "@type": "Review",
-          reviewBody: story.quote,
+          ...(story.quote ? { reviewBody: story.quote } : {}),
           author: { "@type": "Person", name: story.name },
           reviewRating: { "@type": "Rating", ratingValue: String(story.rating), bestRating: "5" },
           publisher: { "@id": "https://myesatherapist.com/#organization" },

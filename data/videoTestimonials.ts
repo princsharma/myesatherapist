@@ -3,7 +3,8 @@ export type VideoTestimonial = {
   slug: string;
   name: string;
   rating: number;
-  quote: string;
+  /** The client's own words. Leave out when there is no transcript; the summary is shown instead. */
+  quote?: string;
   date: string;
   isoDate: string;
   videoId: string;
@@ -363,6 +364,18 @@ export const VIDEO_TESTIMONIALS: VideoTestimonial[] = [
     "thumbnail": "https://img.youtube.com/vi/vKHKf2Kxanc/hqdefault.jpg",
     "youtubeTitle": "It Changed Everything | Aspen Shares Her ESA Experience",
     "youtubeSummary": "What is the ESA process actually like? Aspen shares her personal experience with My ESA Therapist from getting evaluated to what the experience meant to her. In this personal testimonial, Aspen talks about her experience seeking emotional support animal documentation and what she would tell someone considering an ESA."
+  },
+  {
+    "id": 28,
+    "slug": "brandon-h",
+    "name": "Brandon H",
+    "rating": 5,
+    "date": "December 22, 2026",
+    "isoDate": "2026-12-22",
+    "videoId": "EWnvudiJoBw",
+    "thumbnail": "https://img.youtube.com/vi/EWnvudiJoBw/oardefault.jpg",
+    "youtubeTitle": "Brandon H’s Dog Got Him Through a Rough Time | My ESA Therapist Review | Wichita, KS",
+    "youtubeSummary": "Brandon H from Wichita, Kansas shares how his dog got him through a rough time and how simple his online evaluation with My ESA Therapist felt."
   }
 ];
 
