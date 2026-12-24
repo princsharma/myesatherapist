@@ -222,7 +222,6 @@ export interface BlogArticle {
     description: string;
     buttonText: string;
     buttonHref: string;
-    note?: string;
   };
   finalThoughts?: {
     id?: string;
@@ -1980,7 +1979,6 @@ export const BLOG_POSTS: BlogArticle[] = [
         "Connect with licensed mental health professionals who can evaluate your needs and provide a legitimate ESA letter if you qualify.",
       buttonText: "Start Your ESA Evaluation Now",
       buttonHref: "https://myesatherapist.videovisitmd.com/f/vshop-signIN?straitTo=schedule",
-      note: "100% HIPAA compliant",
     },
   },
 

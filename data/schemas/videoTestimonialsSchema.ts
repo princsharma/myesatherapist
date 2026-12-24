@@ -110,12 +110,17 @@ export const videoTestimonialsSchemas = [
 export const videoTestimonialsSchema = videoTestimonialsSchemas;
 
 const collection = videoTestimonialsSchemas[0] as {
-  mainEntity: { itemListElement: { name: string; item?: string }[] };
+  mainEntity: { itemListElement: { name: string; position: number; item?: string }[] };
 };
 for (const item of collection.mainEntity.itemListElement) {
   const story = VIDEO_TESTIMONIALS.find((entry) => item.name.startsWith(`${entry.name} `) || item.name.startsWith(`${entry.name}—`));
-  if (story) item.item = `https://myesatherapist.com/video-testimonials/${story.slug}/`;
+  if (story) {
+    item.item = `https://myesatherapist.com/video-testimonials/${story.slug}/`;
+    // Match the order shown on the page.
+    item.position = VIDEO_TESTIMONIALS.indexOf(story) + 1;
+  }
 }
+collection.mainEntity.itemListElement.sort((a, b) => a.position - b.position);
 
 export function videoTestimonialPageSchema(story: VideoTestimonial) {
   const pageUrl = `https://myesatherapist.com/video-testimonials/${story.slug}/`;
