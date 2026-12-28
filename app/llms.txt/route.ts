@@ -122,6 +122,8 @@ Articles:
 - [ESA for Children](https://myesatherapist.com/blog/esa-guide/esa-for-children/)
 - [ESA for Veterans: PTSD, Housing and Evaluation Basics](https://myesatherapist.com/blog/esa-guide/esa-for-veterans/)
 - [Who Can Write an ESA Letter?](https://myesatherapist.com/blog/esa-guide/who-can-write-an-esa-letter/)
+- [Moving With an ESA: Do You Need a New Letter When Moving to a New State?](https://myesatherapist.com/blog/esa-guide/moving-with-an-esa/)
+- [Do ESA Letters Expire? Renewal Rules and Timing](https://myesatherapist.com/blog/esa-guide/do-esa-letters-expire/)
 - [Conditions That May Qualify for an ESA](https://myesatherapist.com/blog/qualifying-conditions/conditions-that-may-qualify-for-an-esa/)
 - [ESA for Anxiety](https://myesatherapist.com/blog/qualifying-conditions/esa-for-anxiety/)
 - [ESA for Depression](https://myesatherapist.com/blog/qualifying-conditions/esa-for-depression/)
@@ -132,6 +134,7 @@ Articles:
 - [ESA for Panic Disorder](https://myesatherapist.com/blog/qualifying-conditions/esa-for-panic-disorder/)
 - [ESA for Grief and Bereavement](https://myesatherapist.com/blog/qualifying-conditions/esa-for-grief-and-bereavement/)
 - [ESA for Autism: Eligibility, Benefits, and Housing Rights](https://myesatherapist.com/blog/qualifying-conditions/esa-for-autism/)
+- [ESA for OCD: Can an Emotional Support Animal Help?](https://myesatherapist.com/blog/qualifying-conditions/esa-for-ocd/)
 - [8 Basic Obedience Commands Every ESA Should Know](https://myesatherapist.com/blog/esa-training/8-basic-obedience-commands-every-esa-should-know/)
 - [How to Prepare Your ESA for Rental Housing?](https://myesatherapist.com/blog/esa-training/prepare-esa-for-rental-housing/)
 - [ESA Training Myths](https://myesatherapist.com/blog/esa-training/esa-training-myths/)
@@ -155,7 +158,7 @@ Articles:
 State-specific ESA letter pages (all 50 states plus Washington, DC). Use the state page when a query names that state; otherwise prefer the Find Your State and ESA Laws hubs.
 `;
 
-const LAST_REVIEWED = "December 22, 2026";
+const LAST_REVIEWED = "December 28, 2026";
 
 export function GET() {
   const states = Object.values(STATES_DATA)
