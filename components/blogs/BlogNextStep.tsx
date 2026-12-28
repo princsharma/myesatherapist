@@ -1,45 +1,249 @@
 import React from "react";
 import Link from "next/link";
+import { BLOG_POSTS } from "@/data/blogsData";
 
-// Ties each supporting article (TOFU/MOFU) to the money page it supports (BOFU).
 type NextLink = { href: string; label: string };
 
-const ONLINE: NextLink = { href: "/esa-letter-online/", label: "Start with an online ESA letter evaluation" };
-const HOUSING: NextLink = { href: "/esa-letter-for-housing/", label: "Get an ESA letter for housing" };
-const STATES: NextLink = { href: "/state/", label: "Check the ESA rules in your state" };
-const DOG: NextLink = { href: "/esa-letter-for-dog/", label: "How to Get an ESA Letter for Your Dog" };
-const PSD: NextLink = { href: "/psd-letter/", label: "Explore a psychiatric service dog (PSD) letter" };
-const LAWS: NextLink = { href: "/esa-laws/", label: "Read ESA laws by state" };
-const PRICING: NextLink = { href: "/pricing/", label: "See what an ESA letter costs" };
-
-const BY_SLUG: Record<string, NextLink[]> = {
-  "can-landlords-deny-emotional-support-animals": [HOUSING, LAWS, STATES],
-  "hud-guidance-for-emotional-support-animals": [HOUSING, LAWS, STATES],
-  "how-to-verify-an-esa-letter": [HOUSING, ONLINE, STATES],
-  "is-esa-registration-legit": [ONLINE, HOUSING, PRICING],
-  "esa-letter-sample": [ONLINE, HOUSING, PRICING],
-  "who-can-write-an-esa-letter": [ONLINE, STATES, PRICING],
-  "emotional-support-animal": [ONLINE, DOG, STATES],
+/** "Your Next Step" cards that come from the article's own source document. */
+const FIXED: Record<string, NextLink[]> = {
   "what-is-an-esa-letter": [
     { href: "/blog/esa-guide/how-to-get-an-esa-letter-online/", label: "How to Get an ESA Letter Online" },
-    DOG,
+    { href: "/esa-letter-for-dog/", label: "How to Get an ESA Letter for Your Dog" },
     { href: "/state/", label: "How to Get an ESA Letter in Your State" },
   ],
-  "esa-vs-service-animal": [ONLINE, DOG, STATES],
-  "esa-for-children": [ONLINE, HOUSING, STATES],
-  "prepare-esa-for-rental-housing": [HOUSING, LAWS, STATES],
-  "8-basic-obedience-commands-every-esa-should-know": [HOUSING, PSD, ONLINE],
-  "esa-training-myths": [HOUSING, PSD, LAWS],
 };
 
-const BY_CATEGORY: Record<string, NextLink[]> = {
-  "qualifying-conditions": [ONLINE, PSD, STATES],
-  "esa-guide": [ONLINE, HOUSING, STATES],
-  "esa-training": [HOUSING, PSD, ONLINE],
+/** The three most closely related posts for each article. */
+const RELATED: Record<string, string[]> = {
+  "how-to-verify-an-esa-letter": [
+    "can-landlord-contact-therapist-verify-esa-letter",
+    "esa-letter-sample",
+    "who-can-write-an-esa-letter",
+  ],
+  "is-esa-registration-legit": [
+    "esa-letter-scams",
+    "how-to-verify-an-esa-letter",
+    "what-is-an-esa-letter",
+  ],
+  "esa-for-children": [
+    "esa-for-autism",
+    "esa-for-anxiety",
+    "who-can-write-an-esa-letter",
+  ],
+  "esa-letter-sample": [
+    "what-is-an-esa-letter",
+    "how-to-verify-an-esa-letter",
+    "who-can-write-an-esa-letter",
+  ],
+  "hud-guidance-for-emotional-support-animals": [
+    "can-landlords-deny-emotional-support-animals",
+    "esa-pet-rent-and-deposits",
+    "esa-letter-for-college-dorms",
+  ],
+  "can-landlords-deny-emotional-support-animals": [
+    "hud-guidance-for-emotional-support-animals",
+    "can-landlord-contact-therapist-verify-esa-letter",
+    "esa-pet-rent-and-deposits",
+  ],
+  "emotional-support-animal": [
+    "esa-vs-service-animal",
+    "what-is-an-esa-letter",
+    "conditions-that-may-qualify-for-an-esa",
+  ],
+  "esa-vs-service-animal": [
+    "esa-public-access-rights",
+    "emotional-support-animal",
+    "esa-training-myths",
+  ],
+  "esa-pet-rent-and-deposits": [
+    "is-esa-letter-worth-it",
+    "can-landlords-deny-emotional-support-animals",
+    "esa-letter-for-multiple-pets",
+  ],
+  "esa-letter-for-college-dorms": [
+    "hud-guidance-for-emotional-support-animals",
+    "moving-with-an-esa",
+    "prepare-esa-for-rental-housing",
+  ],
+  "who-can-write-an-esa-letter": [
+    "esa-letter-from-your-therapist",
+    "30-day-esa-letter-rule",
+    "esa-evaluation-questions",
+  ],
+  "are-online-esa-letters-legit": [
+    "esa-letter-scams",
+    "instant-esa-letter",
+    "how-to-get-an-esa-letter-online",
+  ],
+  "how-to-get-an-esa-letter-online": [
+    "esa-evaluation-questions",
+    "who-can-write-an-esa-letter",
+    "are-online-esa-letters-legit",
+  ],
+  "can-landlord-contact-therapist-verify-esa-letter": [
+    "is-esa-evaluation-private",
+    "how-to-verify-an-esa-letter",
+    "can-landlords-deny-emotional-support-animals",
+  ],
+  "30-day-esa-letter-rule": [
+    "instant-esa-letter",
+    "esa-letter-from-your-therapist",
+    "do-esa-letters-expire",
+  ],
+  "esa-letter-scams": [
+    "is-esa-registration-legit",
+    "instant-esa-letter",
+    "are-online-esa-letters-legit",
+  ],
+  "esa-letter-for-multiple-pets": [
+    "esa-pet-rent-and-deposits",
+    "esa-evaluation-questions",
+    "esa-letter-sample",
+  ],
+  "esa-public-access-rights": [
+    "esa-vs-service-animal",
+    "train-esa-around-guests-and-strangers",
+    "emotional-support-animal",
+  ],
+  "esa-letter-from-your-therapist": [
+    "who-can-write-an-esa-letter",
+    "is-esa-evaluation-private",
+    "30-day-esa-letter-rule",
+  ],
+  "is-esa-letter-worth-it": [
+    "esa-pet-rent-and-deposits",
+    "how-to-get-an-esa-letter-online",
+    "do-esa-letters-expire",
+  ],
+  "is-esa-evaluation-private": [
+    "can-landlord-contact-therapist-verify-esa-letter",
+    "esa-evaluation-questions",
+    "esa-letter-from-your-therapist",
+  ],
+  "esa-evaluation-questions": [
+    "is-esa-evaluation-private",
+    "how-to-get-an-esa-letter-online",
+    "conditions-that-may-qualify-for-an-esa",
+  ],
+  "instant-esa-letter": [
+    "30-day-esa-letter-rule",
+    "esa-letter-scams",
+    "are-online-esa-letters-legit",
+  ],
+  "esa-for-veterans": [
+    "esa-for-ptsd",
+    "esa-vs-service-animal",
+    "hud-guidance-for-emotional-support-animals",
+  ],
+  "moving-with-an-esa": [
+    "do-esa-letters-expire",
+    "30-day-esa-letter-rule",
+    "can-landlords-deny-emotional-support-animals",
+  ],
+  "do-esa-letters-expire": [
+    "moving-with-an-esa",
+    "esa-letter-sample",
+    "hud-guidance-for-emotional-support-animals",
+  ],
+  "conditions-that-may-qualify-for-an-esa": [
+    "who-can-write-an-esa-letter",
+    "esa-evaluation-questions",
+    "esa-for-anxiety",
+  ],
+  "esa-for-anxiety": [
+    "esa-for-social-anxiety",
+    "esa-for-panic-disorder",
+    "esa-for-ocd",
+  ],
+  "esa-for-depression": [
+    "esa-for-anxiety",
+    "esa-for-bipolar-disorder",
+    "esa-for-grief-and-bereavement",
+  ],
+  "esa-for-ptsd": [
+    "esa-for-veterans",
+    "esa-for-panic-disorder",
+    "esa-vs-service-animal",
+  ],
+  "esa-for-bipolar-disorder": [
+    "esa-for-depression",
+    "esa-for-adhd",
+    "conditions-that-may-qualify-for-an-esa",
+  ],
+  "esa-for-adhd": [
+    "esa-for-anxiety",
+    "esa-for-autism",
+    "esa-evaluation-questions",
+  ],
+  "esa-for-autism": [
+    "esa-for-children",
+    "esa-for-adhd",
+    "esa-for-social-anxiety",
+  ],
+  "esa-for-ocd": [
+    "esa-for-anxiety",
+    "esa-for-panic-disorder",
+    "who-can-write-an-esa-letter",
+  ],
+  "esa-for-social-anxiety": [
+    "esa-for-anxiety",
+    "esa-for-panic-disorder",
+    "esa-public-access-rights",
+  ],
+  "esa-for-panic-disorder": [
+    "esa-for-anxiety",
+    "esa-for-ptsd",
+    "esa-for-social-anxiety",
+  ],
+  "esa-for-grief-and-bereavement": [
+    "esa-for-depression",
+    "esa-for-ptsd",
+    "esa-letter-from-your-therapist",
+  ],
+  "8-basic-obedience-commands-every-esa-should-know": [
+    "esa-training-myths",
+    "how-to-socialize-your-esa",
+    "train-esa-around-guests-and-strangers",
+  ],
+  "prepare-esa-for-rental-housing": [
+    "can-landlords-deny-emotional-support-animals",
+    "train-esa-around-guests-and-strangers",
+    "esa-pet-rent-and-deposits",
+  ],
+  "esa-training-myths": [
+    "8-basic-obedience-commands-every-esa-should-know",
+    "esa-vs-service-animal",
+    "is-esa-registration-legit",
+  ],
+  "train-esa-around-guests-and-strangers": [
+    "how-to-socialize-your-esa",
+    "esa-public-access-rights",
+    "prepare-esa-for-rental-housing",
+  ],
+  "how-to-socialize-your-esa": [
+    "train-esa-around-guests-and-strangers",
+    "emotional-support-cat-training",
+    "8-basic-obedience-commands-every-esa-should-know",
+  ],
+  "emotional-support-cat-training": [
+    "how-to-socialize-your-esa",
+    "emotional-support-animal",
+    "prepare-esa-for-rental-housing",
+  ],
 };
 
 export function nextStepLinks(slug: string, categorySlug: string): NextLink[] {
-  return BY_SLUG[slug] || BY_CATEGORY[categorySlug] || [ONLINE, HOUSING, STATES];
+  if (FIXED[slug]) return FIXED[slug];
+
+  const picked = (RELATED[slug] ?? []).flatMap((s) => BLOG_POSTS.find((p) => p.slug === s) ?? []);
+  // Posts not listed above get the ones that follow them in their category, so cards still vary.
+  const silo = BLOG_POSTS.filter((p) => p.categorySlug === categorySlug);
+  const at = silo.findIndex((p) => p.slug === slug);
+  const following = [...silo.slice(at + 1), ...silo.slice(0, Math.max(at, 0))];
+
+  return [...picked, ...following.filter((p) => !picked.includes(p))]
+    .slice(0, 3)
+    .map((p) => ({ href: p.url, label: p.cardTitle || p.title }));
 }
 
 export function BlogNextStep({ slug, categorySlug }: { slug: string; categorySlug: string }) {

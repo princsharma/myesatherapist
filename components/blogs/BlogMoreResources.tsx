@@ -1,6 +1,7 @@
 import React from "react";
 import { BLOG_POSTS } from "@/data/blogsData";
 import { BlogCard } from "@/components/blogs/BlogCard";
+import { nextStepLinks } from "@/components/blogs/BlogNextStep";
 
 interface BlogMoreResourcesProps {
   bg?: string;
@@ -9,8 +10,10 @@ interface BlogMoreResourcesProps {
 }
 
 export function BlogMoreResources({ currentSlug, categorySlug, bg = "bg-white" }: BlogMoreResourcesProps = {}) {
+  // Skip the posts already shown in the "Your Next Step" cards just above.
+  const shown = new Set(currentSlug && categorySlug ? nextStepLinks(currentSlug, categorySlug).map((l) => l.href) : []);
   // Same-category posts first keeps each topic silo tightly linked.
-  const otherPosts = BLOG_POSTS.filter((p) => p.slug !== currentSlug).sort(
+  const otherPosts = BLOG_POSTS.filter((p) => p.slug !== currentSlug && !shown.has(p.url)).sort(
     (a, b) => Number(b.categorySlug === categorySlug) - Number(a.categorySlug === categorySlug),
   );
   const displayPosts = otherPosts.length > 0 ? otherPosts : BLOG_POSTS;
