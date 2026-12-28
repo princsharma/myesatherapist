@@ -14,6 +14,7 @@ import {
   stateModalDestination,
   type ModalLetter,
 } from "@/components/common/stateModalDestination";
+import { lockScroll } from "@/lib/scrollLock";
 
 export function StateSelectModal({
   defaultOpen = false,
@@ -54,11 +55,10 @@ export function StateSelectModal({
     const onKey = (event: KeyboardEvent) => {
       if (event.key === "Escape") setOpen(false);
     };
-    const previousOverflow = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
+    const unlock = lockScroll();
     document.addEventListener("keydown", onKey);
     return () => {
-      document.body.style.overflow = previousOverflow;
+      unlock();
       document.removeEventListener("keydown", onKey);
     };
   }, [open]);

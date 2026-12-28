@@ -4,6 +4,7 @@ import React, { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import Image from "next/image";
 import { X, ChevronRight } from "lucide-react";
+import { lockScroll } from "@/lib/scrollLock";
 
 const tocItems = [
   { id: "what-makes-an-esa-letter-legit", label: "What Makes an ESA Letter Legit?" },
@@ -33,12 +34,7 @@ export function BlogTableOfContents({ items }: BlogTableOfContentsProps = {}) {
 
   useEffect(() => {
     if (!isOpen) return;
-    const html = document.documentElement;
-    const prev = html.style.overflow;
-    html.style.overflow = "hidden";
-    return () => {
-      html.style.overflow = prev;
-    };
+    return lockScroll();
   }, [isOpen]);
 
   useEffect(() => {
