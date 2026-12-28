@@ -398,7 +398,6 @@ export function movingExpireOcdPosts({
           paragraphs: [
             "ESA letters do not have a universal expiration date under the Fair Housing Act. There is no federal requirement to renew them every year. However, an updated evaluation may be useful when your circumstances change, including when your existing documentation no longer reflects your needs or when additional reliable information is reasonably requested.",
             "If you are unsure whether your current letter is still appropriate, review your documentation and speak with a licensed mental health professional for guidance. The goal is to ensure that your ESA documentation accurately reflects your current disability-related needs.",
-            "**Disclaimer:** The article is general information and not legal or medical advice. It does not replace professional therapy or medication.",
           ],
         },
       ],
