@@ -5,6 +5,7 @@ import Image from "next/image";
 import { createPortal } from "react-dom";
 import { X, ChevronRight } from "lucide-react";
 import { SidebarDivider } from "./ReviewerUI";
+import { lockScroll } from "@/lib/scrollLock";
 
 export interface ProfileShellProps {
   name: string;
@@ -152,13 +153,13 @@ export function ProfileShell(props: ProfileShellProps) {
 
   React.useEffect(() => {
     if (!isOpen) return;
-    document.body.style.overflow = "hidden";
+    const unlock = lockScroll();
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") setIsOpen(false);
     };
     window.addEventListener("keydown", onKeyDown);
     return () => {
-      document.body.style.overflow = "";
+      unlock();
       window.removeEventListener("keydown", onKeyDown);
     };
   }, [isOpen]);

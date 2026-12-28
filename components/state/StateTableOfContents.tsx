@@ -6,6 +6,7 @@ import Image from "next/image";
 import { X, ChevronRight } from "lucide-react";
 
 import { StateData } from "@/data/statesData";
+import { lockScroll } from "@/lib/scrollLock";
 
 type StateTocData = Pick<
   StateData,
@@ -100,12 +101,7 @@ export function StateTableOfContents({ stateName, data }: Props) {
 
   useEffect(() => {
     if (!isOpen) return;
-    const html = document.documentElement;
-    const prev = html.style.overflow;
-    html.style.overflow = "hidden";
-    return () => {
-      html.style.overflow = prev;
-    };
+    return lockScroll();
   }, [isOpen]);
 
   useEffect(() => {

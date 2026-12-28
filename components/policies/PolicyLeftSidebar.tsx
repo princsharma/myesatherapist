@@ -6,6 +6,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { ChevronRight, X } from "lucide-react";
 import { ALL_POLICIES_LIST, PolicyDocument } from "@/data/policiesData";
+import { lockScroll } from "@/lib/scrollLock";
 
 interface PolicyLeftSidebarProps {
   currentSlug: string;
@@ -22,14 +23,8 @@ export function PolicyLeftSidebar({ currentSlug, policy }: PolicyLeftSidebarProp
   }, []);
 
   useEffect(() => {
-    if (isOpen) {
-      document.body.style.overflow = "hidden";
-    } else {
-      document.body.style.overflow = "";
-    }
-    return () => {
-      document.body.style.overflow = "";
-    };
+    if (!isOpen) return;
+    return lockScroll();
   }, [isOpen]);
 
   useEffect(() => {

@@ -8,6 +8,7 @@ import {
   OPEN_ESA_CHECKER_EVENT,
   openStateSelectModal,
 } from "@/components/common/evaluationCta";
+import { lockScroll } from "@/lib/scrollLock";
 
 const YES_THRESHOLD = 4;
 
@@ -63,12 +64,11 @@ export function EsaEligibilityModal({ defaultOpen = false }: { defaultOpen?: boo
     const onKey = (event: KeyboardEvent) => {
       if (event.key === "Escape") setOpen(false);
     };
-    const previousOverflow = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
+    const unlock = lockScroll();
     document.addEventListener("keydown", onKey);
     dialogRef.current?.focus();
     return () => {
-      document.body.style.overflow = previousOverflow;
+      unlock();
       document.removeEventListener("keydown", onKey);
       if (!pendingEvaluation.current) lastFocus.current?.focus();
     };

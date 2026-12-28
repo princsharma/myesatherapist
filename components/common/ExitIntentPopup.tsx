@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ArrowRight, Check, Download, X } from "lucide-react";
 import { openEsaEligibilityChecker } from "@/components/common/evaluationCta";
+import { lockScroll } from "@/lib/scrollLock";
 
 /**
  * Exit-intent popup: offers The Renter's ESA Kit (free PDF) for an email,
@@ -117,9 +118,7 @@ function ExitDialog({ path, onClose }: { path: string; onClose: () => void }) {
 
   useEffect(() => {
     const prev = document.activeElement as HTMLElement | null;
-    const html = document.documentElement;
-    const before = html.style.overflow;
-    html.style.overflow = "hidden";
+    const unlock = lockScroll();
     ref.current?.querySelector<HTMLElement>("#exit-email")?.focus({ preventScroll: true });
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") onClose();
@@ -138,7 +137,7 @@ function ExitDialog({ path, onClose }: { path: string; onClose: () => void }) {
     };
     document.addEventListener("keydown", onKey);
     return () => {
-      html.style.overflow = before;
+      unlock();
       document.removeEventListener("keydown", onKey);
       prev?.focus?.();
     };

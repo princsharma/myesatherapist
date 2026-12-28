@@ -19,6 +19,7 @@ import {
   useStateFilter,
   type MenuKey,
 } from "./MegaMenu";
+import { lockScroll } from "@/lib/scrollLock";
 
 /* ───────────── mobile sheet ───────────── */
 
@@ -274,14 +275,12 @@ export function Header() {
     return () => document.removeEventListener("keydown", onKey);
   }, [menu, sheet, close]);
 
-  // Phones: lock background scroll without mutating body.position or forcing reflow.
+  // Phones: lock background scroll.
   useEffect(() => {
     if (!sheet) return;
-    const html = document.documentElement;
-    const prevOverflow = html.style.overflow;
-    html.style.overflow = "hidden";
+    const unlock = lockScroll();
     return () => {
-      html.style.overflow = prevOverflow;
+      unlock();
       if (pendingFormScroll.current) {
         pendingFormScroll.current = false;
         requestAnimationFrame(() => scrollToStateHeroForm());
