@@ -1962,12 +1962,12 @@ export const STATES_DATA: Record<string, StateData> = {
     financialBenefits: [
       {
         title: "Helps Prevent Pet-Related Housing Denials",
-        description: "A valid ESA letter can be used to request reasonable housing accommodations under applicable housing laws, even in properties with standard pet restrictions. Approval depends on meeting housing standards, legitimate documentation supporting your ESA, and an ESA that is safe around other people, property, and animals.",
+        description: "A valid ESA letter can support reasonable housing accommodation requests under applicable laws. California FEHA protections extend to qualifying untrained ESAs, subject to individual circumstances and applicable housing requirements.",
         icon: "/states/whomayqualifies-california-chronicworry.svg",
       },
       {
         title: "Expanded Housing Options",
-        description: "An approved ESA accommodation may allow an assistance animal to be exempt from certain pet-related breed, weight, or size restrictions, subject to applicable housing laws and the specific animal.",
+        description: "An approved ESA accommodation may allow an assistance animal to be exempt from certain pet-related breed, weight, or size restrictions under California housing laws.",
         icon: "/esa-icons/icon-20.svg",
       },
       {
@@ -1995,20 +1995,20 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     lawsTitle: "Understanding ESA Housing Laws in California: What Tenants Should Know",
-    lawsSubtitle: "Explore how California and federal housing regulations apply to Emotional Support Animals (ESAs) and what protections may be available when an ESA is recommended as part of a documented, disability-related need.",
+    lawsSubtitle: "California continues to protect the housing rights of individuals with disabilities who need emotional support animals. Although HUD’s May 2026 guidance changed its enforcement approach to certain federal Fair Housing Act complaints involving untrained assistance animals, California law continues to require reasonable accommodations for qualifying ESAs, whether or not they are trained.",
     card1Title: "California Fair Employment and Housing Act (FEHA)",
     card1Items: [
       {
         title: "Housing Accommodations for ESAs",
-        description: "Under FEHA, housing providers in California are required to consider reasonable accommodation requests for emotional support animals when supported by appropriate documentation. Decisions cannot be based solely on an animal’s breed, size, or weight.",
+        description: "Under California’s Fair Employment and Housing Act (FEHA), housing providers must provide reasonable accommodations for individuals with disabilities who need emotional support animals. These protections apply whether or not the animal is individually trained or certified. Reasonable accommodations may include waivers of no-pet policies and breed restrictions when necessary.",
       },
       {
         title: "No Extra Fees for ESAs",
-        description: "When approved as a reasonable accommodation, an ESA is not treated as a pet. Housing providers may not charge pet rent or deposits. Tenants remain responsible for any damage caused by the animal to the property.",
+        description: "When approved as a reasonable accommodation, an ESA is not treated as a pet. California housing providers may need to waive pet rent, pet deposits, and other pet-related fees. Tenants remain responsible for damage caused by their animals.",
       },
       {
         title: "Workplace Accommodations for ESAs",
-        description: "FEHA also allows employees with disabilities to request reasonable workplace accommodations. However, approval depends on the specific job duties and workplace conditions.",
+        description: "FEHA allows employees with disabilities to request reasonable workplace accommodations. However, approval depends on the specific job duties and workplace conditions.",
       },
     ],
     card2Title: "California ESA State Rules and Requirements (AB 468)",
@@ -2060,7 +2060,7 @@ export const STATES_DATA: Record<string, StateData> = {
     esaCardTitle: "Emotional Support Animals",
     esaCardBullets: [
       "Emotional support animals provide comfort and support through companionship that may help reduce the impact of a mental or emotional disability.",
-      "ESAs do not require specialized training and are protected under federal housing law for accommodation purposes.",
+      "ESAs do not require specialized training or certification and continue to receive reasonable accommodation protections under California state housing laws.",
       "They do not have public access rights.",
       "They are considered a housing accommodation under the Fair Housing Act (FHA).",
     ],
