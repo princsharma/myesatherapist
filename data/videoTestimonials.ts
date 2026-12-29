@@ -376,6 +376,18 @@ const STORIES: VideoTestimonial[] = [
     "thumbnail": "https://img.youtube.com/vi/EWnvudiJoBw/oardefault.jpg",
     "youtubeTitle": "Brandon H’s Dog Got Him Through a Rough Time | My ESA Therapist Review | Wichita, KS",
     "youtubeSummary": "Brandon H from Wichita, Kansas shares how his dog got him through a rough time and how simple his online evaluation with My ESA Therapist felt."
+  },
+  {
+    "id": 29,
+    "slug": "samantha-briese",
+    "name": "Samantha Briese",
+    "rating": 5,
+    "date": "December 28, 2026",
+    "isoDate": "2026-12-28",
+    "videoId": "F3rk1Ymy7tM",
+    "thumbnail": "https://img.youtube.com/vi/F3rk1Ymy7tM/oardefault.jpg",
+    "youtubeTitle": "Samantha Briese Shares Her Experience with My ESA Therapist | Customer Review",
+    "youtubeSummary": "Samantha Briese from Illinois shares how My ESA Therapist answered her questions about ESA requirements and made the evaluation process clear and easy to follow."
   }
 ];
 
