@@ -66,6 +66,8 @@ export function WhyChooseUs({
 
   // Bento layout for the standard six points; any other count falls back to an even grid.
   const bento = items.length === 6;
+  // Four points sit two-by-two beside the header.
+  const evenSpan = items.length === 4 ? "lg:col-span-3" : "lg:col-span-4";
   // 12-col grid on desktop: header 6x2, two 3-col tiles, one wide tile, then three equal tiles.
   const span = ["lg:col-span-3", "lg:col-span-3", "sm:col-span-2 lg:col-span-6", "lg:col-span-4", "lg:col-span-4", "sm:col-span-2 lg:col-span-4"];
   // Horizontal (icon beside text) only where a tile is wide at that breakpoint.
@@ -108,7 +110,7 @@ export function WhyChooseUs({
             return (
               <div
                 key={itemTitle}
-                className={`group relative overflow-hidden rounded-[24px] p-6 transition-transform duration-300 hover:-translate-y-1 sm:p-7 ${bento ? `${tone[idx]} ${span[idx]} ${row[idx]}` : "bg-white ring-1 ring-line-200 lg:col-span-4"}`}
+                className={`group relative overflow-hidden rounded-[24px] p-6 transition-transform duration-300 hover:-translate-y-1 sm:p-7 ${bento ? `${tone[idx]} ${span[idx]} ${row[idx]}` : `bg-white ring-1 ring-line-200 ${evenSpan}`}`}
               >
                 <span aria-hidden className="pointer-events-none absolute right-5 top-3 select-none font-heading text-[48px] font-bold leading-none text-primary/[0.07]">
                   {String(idx + 1).padStart(2, "0")}

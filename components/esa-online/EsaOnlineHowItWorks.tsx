@@ -52,6 +52,7 @@ export function EsaOnlineHowItWorks({
   note = "ESA letters are provided solely when deemed clinically appropriate by the evaluating clinician.",
   paymentNote,
   showCta = true,
+  wrapTitles = false,
   className = "bg-background",
 }: {
   title?: string;
@@ -61,6 +62,8 @@ export function EsaOnlineHowItWorks({
   note?: string;
   paymentNote?: string;
   showCta?: boolean;
+  /** Equal-width columns that let long step titles wrap. */
+  wrapTitles?: boolean;
   className?: string;
 } = {}) {
   return (
@@ -77,7 +80,7 @@ export function EsaOnlineHowItWorks({
           {steps.map((step, index) => (
             <React.Fragment key={step.title}>
               {index > 0 && <StepArrow />}
-              <div className="flex w-full max-w-[300px] flex-col items-center lg:w-min lg:min-w-[260px] lg:max-w-none">
+              <div className={`flex w-full max-w-[300px] flex-col items-center ${wrapTitles ? "lg:max-w-[340px] lg:flex-1" : "lg:w-min lg:min-w-[260px] lg:max-w-none"}`}>
                 <div className="flex h-[226px] w-[226px] items-center justify-center rounded-full bg-[#EFFFF1]">
                   <div className="h-[200px] w-[200px] overflow-hidden rounded-full">
                     <Image quality={90} src={step.image} alt={step.title} width={200}
@@ -85,7 +88,7 @@ export function EsaOnlineHowItWorks({
                   </div>
                 </div>
                 <div className="mt-6 flex w-full flex-col items-center gap-2 text-center">
-                  <h3 className="heading-h3 text-primary lg:whitespace-nowrap">{step.title}</h3>
+                  <h3 className={`heading-h3 text-primary ${wrapTitles ? "text-balance" : "lg:whitespace-nowrap"}`}>{step.title}</h3>
                   <p className="body-text text-body-text">{step.description}</p>
                 </div>
               </div>
