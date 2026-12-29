@@ -32,9 +32,9 @@ const CLIENT_VALUES: WhyChooseFeature[] = [
 const PROCESS_STEPS: HowItWorksStep[] = [
   {
     image: "/esa-renewal/esa-renewal-processworks-step1.webp",
-    title: "Tell Us About Your Needs",
+    title: "Tell Us About Your ESA Needs",
     description:
-      "Complete the online application with your basic information and details about your need for an emotional support animal.",
+      "Complete the online application with your basic information and details about your need for an emotional support animal to help us understand your situation better.",
   },
   {
     image: "/esa-renewal/esa-renewal-processworks-step2.webp",
