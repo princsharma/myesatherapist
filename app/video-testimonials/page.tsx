@@ -9,6 +9,11 @@ import { Footer } from "@/components/layout/Footer";
 import { VideoTestimonialsHeroSection } from "@/components/video-testimonials/VideoTestimonialsHeroSection";
 import { VideoTestimonialsGridSection } from "@/components/video-testimonials/VideoTestimonialsGridSection";
 
+import {
+  VideoTestimonialsProcessSection,
+  VideoTestimonialsValuesSection,
+} from "@/components/video-testimonials/VideoTestimonialsJourneySections";
+
 import { CtaBanner } from "@/components/home/CtaBanner";
 import { videoTestimonialsSchemas } from "@/data/schemas/videoTestimonialsSchema";
 import { socialImage, withFeatureImage } from "@/data/socialImages";
@@ -66,6 +71,10 @@ export default function VideoTestimonialsPage() {
         <VideoTestimonialsHeroSection />
 
         <VideoTestimonialsGridSection />
+
+        <VideoTestimonialsValuesSection />
+
+        <VideoTestimonialsProcessSection />
 
         <CtaBanner
           title="Ready to Start Your ESA Evaluation With a Licensed Professional?"
