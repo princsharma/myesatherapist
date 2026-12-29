@@ -2000,7 +2000,7 @@ export const STATES_DATA: Record<string, StateData> = {
     card1Items: [
       {
         title: "Housing Accommodations for ESAs",
-        description: "Under California’s Fair Employment and Housing Act (FEHA), housing providers must provide reasonable accommodations for individuals with disabilities who need emotional support animals. These protections apply whether or not the animal is individually trained or certified. Reasonable accommodations may include waivers of no-pet policies and breed restrictions when necessary.",
+        description: "Under California’s Fair Employment and Housing Act (FEHA), housing providers must provide reasonable accommodations for individuals with disabilities who need ESAs. Reasonable accommodations may include waivers of no-pet policies and breed restrictions when necessary.",
       },
       {
         title: "No Extra Fees for ESAs",
