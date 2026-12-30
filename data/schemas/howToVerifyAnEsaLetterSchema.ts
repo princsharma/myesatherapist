@@ -94,7 +94,7 @@ export const howToVerifyAnEsaLetterSchema = {
       "url": "https://myesatherapist.com/contributors/allyson-valley/",
       "jobTitle": "Mental Health Writer & Research Contributor",
       "description": "Licensed Professional Counselor (LPC-MHSP), Ph.D. in Counselor Education & Supervision, with experience across crisis services, behavioral health programs, and healthcare systems.",
-      "image": "https://myesatherapist.com/images/authors/allyson-valley-image.webp",
+      "image": "https://myesatherapist.com/images/authors/allyson-valley-profile-image.webp",
       "sameAs": [
         "https://www.linkedin.com/in/allyson-valley/"
       ],
@@ -122,7 +122,7 @@ export const howToVerifyAnEsaLetterSchema = {
       "name": "Max Phillips",
       "url": "https://www.linkedin.com/in/max-phillips-883485a5/",
       "jobTitle": "MSW, LCSW",
-      "image": "https://myesatherapist.com/images/reviewers/max-phillips-image.webp",
+      "image": "https://myesatherapist.com/images/authors/max-phillips-image.webp",
       "sameAs": [
         "https://www.linkedin.com/in/max-phillips-883485a5/"
       ],
@@ -187,7 +187,7 @@ export const howToVerifyAnEsaLetterSchema = {
       "url": "https://myesatherapist.com/blog/esa-guide/how-to-verify-an-esa-letter/",
       "headline": "How to Verify If an ESA Letter Is Legitimate: A Landlord & Tenant Checklist.",
       "description": "Not sure if an ESA letter is valid? Use this step-by-step checklist to verify ESA documentation, identify warning signs, and understand housing compliance requirements.",
-      "image": "https://myesatherapist.com/images/blog/happily-living-with-emotional-support-animal-image-400x250.webp",
+      "image": "https://myesatherapist.com/images/blog/og/how-to-verify-an-esa-letter.jpg",
       "articleSection": "ESA Guide",
       "datePublished": "2026-06-19T09:08:36+00:00",
       "dateModified": "2026-08-17T11:50:31+00:00",
@@ -278,7 +278,7 @@ export const howToVerifyAnEsaLetterSchema = {
       "@type": "ItemList",
       "@id": "https://myesatherapist.com/blog/esa-guide/how-to-verify-an-esa-letter/#tenant-checklist",
       "name": "Tenant Checklist: How to Ensure Your ESA Letter Is Legitimate",
-      "image": "https://myesatherapist.com/images/blog/tenant-checklist-to-verify-esa-letter-image.webp",
+      "image": "https://myesatherapist.com/blog-images/how-to-verify-if-an-esa-letter-is-legitimate-a-landlord-and-tenant-checklist-esa-guide/tenant-checklist-legitimate-esa-letter.webp",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -306,7 +306,7 @@ export const howToVerifyAnEsaLetterSchema = {
       "@type": "ItemList",
       "@id": "https://myesatherapist.com/blog/esa-guide/how-to-verify-an-esa-letter/#landlord-checklist",
       "name": "Landlord Checklist: How to Verify an ESA Letter?",
-      "image": "https://myesatherapist.com/images/blog/landlord-checklist-to-verify-esa-letter-image.webp",
+      "image": "https://myesatherapist.com/blog-images/how-to-verify-if-an-esa-letter-is-legitimate-a-landlord-and-tenant-checklist-esa-guide/landlord-checklist-verify-esa-letter.webp",
       "itemListElement": [
         {
           "@type": "ListItem",

@@ -64,6 +64,7 @@ const SIZES: Record<string, [number, number]> = {
   "state-texas": [596, 842],
   "state-utah": [596, 842],
   "state-vermont": [596, 842],
+  "state-virgin-islands": [1024, 576],
   "state-virginia": [596, 842],
   "state-washington-dc": [1536, 1024],
   "state-washington": [596, 842],
@@ -177,6 +178,8 @@ const PATHS: Record<string, string> = {
   "blog-moving-with-an-esa": "/images/blog/og/moving-with-an-esa.webp",
   "blog-do-esa-letters-expire": "/images/blog/og/do-esa-letters-expire.webp",
   "blog-esa-for-ocd": "/images/blog/og/esa-for-ocd.webp",
+  // No state sample letter exists for this one, so it uses the general sample.
+  "state-virgin-islands": "/images/blog/emotional-support-animal-letter-sample-image.webp",
 };
 
 function imagePath(key: string) {

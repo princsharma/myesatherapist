@@ -73,7 +73,6 @@ export const esaLawsSchema = {
       "url": "https://myesatherapist.com/contributors/kiera-conrad/",
       "jobTitle": "Content Lead & Research Contributor",
       "description": "Writer, editor, and educator focused on emotional support animal evaluations, mental health awareness, and accessibility-focused education. Not a licensed mental health, medical, or legal professional.",
-      "image": "https://myesatherapist.com/images/authors/kiera-conrad-image.webp",
       "sameAs": [
         "https://www.linkedin.com/in/kiera-conrad/"
       ],

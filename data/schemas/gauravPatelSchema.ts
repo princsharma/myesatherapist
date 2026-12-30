@@ -11,7 +11,7 @@ export const gauravPatelSchemas = [
     },
     "primaryImageOfPage": {
       "@type": "ImageObject",
-      "url": "https://myesatherapist.com/images/doctors/gaurav-patel.webp"
+      "url": "https://myesatherapist.com/images/doctors/dr-gaurav-patel-image.webp"
     },
     "mainEntity": {
       "@type": "Person",
@@ -20,7 +20,7 @@ export const gauravPatelSchemas = [
       "honorificSuffix": "MD",
       "jobTitle": "Family Medicine Physician",
       "url": "https://myesatherapist.com/esa-doctors/dr-gaurav-patel/",
-      "image": "https://myesatherapist.com/images/doctors/gaurav-patel.webp",
+      "image": "https://myesatherapist.com/images/doctors/dr-gaurav-patel-image.webp",
       "sameAs": [
         "https://www.linkedin.com/in/gaurav-patel-m-d-b5565916"
       ],

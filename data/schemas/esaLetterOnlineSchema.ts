@@ -72,7 +72,7 @@ export const esaLetterOnlineSchema = {
       "name": "Max Phillips",
       "url": "https://www.linkedin.com/in/max-phillips-883485a5/",
       "jobTitle": "MSW, LCSW",
-      "image": "https://myesatherapist.com/images/reviewers/max-phillips-image.webp",
+      "image": "https://myesatherapist.com/images/authors/max-phillips-image.webp",
       "sameAs": [
         "https://www.linkedin.com/in/max-phillips-883485a5/"
       ],

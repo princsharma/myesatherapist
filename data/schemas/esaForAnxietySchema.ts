@@ -94,7 +94,7 @@ export const esaForAnxietySchema = {
       "url": "https://myesatherapist.com/contributors/allyson-valley/",
       "jobTitle": "Mental Health Writer & Research Contributor",
       "description": "Licensed Professional Counselor (LPC-MHSP), Ph.D. in Counselor Education & Supervision, with experience across crisis services, behavioral health programs, and healthcare systems.",
-      "image": "https://myesatherapist.com/images/authors/allyson-valley-image.webp",
+      "image": "https://myesatherapist.com/images/authors/allyson-valley-profile-image.webp",
       "sameAs": [
         "https://www.linkedin.com/in/allyson-valley/"
       ],
@@ -122,7 +122,7 @@ export const esaForAnxietySchema = {
       "name": "Max Phillips",
       "url": "https://www.linkedin.com/in/max-phillips-883485a5/",
       "jobTitle": "MSW, LCSW",
-      "image": "https://myesatherapist.com/images/reviewers/max-phillips-image.webp",
+      "image": "https://myesatherapist.com/images/authors/max-phillips-image.webp",
       "sameAs": [
         "https://www.linkedin.com/in/max-phillips-883485a5/"
       ],

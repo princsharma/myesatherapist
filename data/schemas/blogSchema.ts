@@ -73,7 +73,7 @@ export const blogSchema = {
       "url": "https://myesatherapist.com/contributors/allyson-valley/",
       "jobTitle": "Mental Health Writer & Research Contributor",
       "description": "Licensed Professional Counselor (LPC-MHSP), Ph.D. in Counselor Education & Supervision, with experience across crisis services, behavioral health programs, and healthcare systems.",
-      "image": "https://myesatherapist.com/images/authors/allyson-valley-image.webp",
+      "image": "https://myesatherapist.com/images/authors/allyson-valley-profile-image.webp",
       "sameAs": [
         "https://www.linkedin.com/in/allyson-valley/"
       ],
@@ -87,7 +87,7 @@ export const blogSchema = {
       "name": "Max Phillips",
       "url": "https://www.linkedin.com/in/max-phillips-883485a5/",
       "jobTitle": "MSW, LCSW",
-      "image": "https://myesatherapist.com/images/reviewers/max-phillips-image.webp",
+      "image": "https://myesatherapist.com/images/authors/max-phillips-image.webp",
       "sameAs": [
         "https://www.linkedin.com/in/max-phillips-883485a5/"
       ]
@@ -98,7 +98,7 @@ export const blogSchema = {
       "name": "Awais Arshad",
       "url": "https://www.linkedin.com/in/awais-arshad-a51b31113/",
       "jobTitle": "Attorney at Law",
-      "image": "https://myesatherapist.com/images/reviewers/awais-arshad-image.webp",
+      "image": "https://myesatherapist.com/images/authors/awais-arshad-image.webp",
       "sameAs": [
         "https://www.linkedin.com/in/awais-arshad-a51b31113/"
       ]
@@ -229,7 +229,7 @@ export const blogSchema = {
       },
       "url": "https://myesatherapist.com/blog/esa-guide/how-to-verify-an-esa-letter/",
       "headline": "How to Verify If an ESA Letter Is Legitimate: A Landlord & Tenant Checklist.",
-      "image": "https://myesatherapist.com/images/blog/happily-living-with-emotional-support-animal-image-400x250.webp",
+      "image": "https://myesatherapist.com/images/blog/og/how-to-verify-an-esa-letter.jpg",
       "articleSection": "ESA Guide",
       "datePublished": "2026-06-19T09:08:36+00:00",
       "dateModified": "2026-08-17T11:50:31+00:00",
@@ -337,7 +337,7 @@ export const blogSchema = {
       },
       "url": "https://myesatherapist.com/blog/esa-guide/emotional-support-animal/",
       "headline": "What is an Emotional Support Animal? Everything You Need to Know.",
-      "image": "https://myesatherapist.com/images/blog/emotional-support-animal-image-400x250.webp",
+      "image": "https://myesatherapist.com/images/blog/og/emotional-support-animal.jpg",
       "articleSection": "ESA Guide",
       "datePublished": "2026-05-14T11:00:21+00:00",
       "dateModified": "2026-08-27T07:25:31+00:00",
@@ -391,7 +391,7 @@ export const blogSchema = {
       },
       "url": "https://myesatherapist.com/blog/esa-guide/esa-for-children/",
       "headline": "ESA for Children and Minors: How It Works and Who Signs the Letter?",
-      "image": "https://myesatherapist.com/images/blog/Hero-Section-.webp",
+      "image": "https://myesatherapist.com/images/blog/og/esa-for-children.jpg",
       "articleSection": "ESA Guide",
       "datePublished": "2026-07-27T11:42:05+00:00",
       "dateModified": "2026-08-27T07:17:03+00:00",

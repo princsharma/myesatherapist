@@ -94,7 +94,7 @@ export const canLandlordsDenyEsaSchema = {
       "url": "https://myesatherapist.com/contributors/allyson-valley/",
       "jobTitle": "Mental Health Writer & Research Contributor",
       "description": "Licensed Professional Counselor (LPC-MHSP), Ph.D. in Counselor Education & Supervision, with experience across crisis services, behavioral health programs, and healthcare systems.",
-      "image": "https://myesatherapist.com/images/authors/allyson-valley-image.webp",
+      "image": "https://myesatherapist.com/images/authors/allyson-valley-profile-image.webp",
       "sameAs": [
         "https://www.linkedin.com/in/allyson-valley/"
       ],
@@ -122,7 +122,7 @@ export const canLandlordsDenyEsaSchema = {
       "name": "Awais Arshad",
       "url": "https://www.linkedin.com/in/awais-arshad-a51b31113/",
       "jobTitle": "Attorney at Law",
-      "image": "https://myesatherapist.com/images/reviewers/awais-arshad-image.webp",
+      "image": "https://myesatherapist.com/images/authors/awais-arshad-image.webp",
       "sameAs": [
         "https://www.linkedin.com/in/awais-arshad-a51b31113/"
       ],
