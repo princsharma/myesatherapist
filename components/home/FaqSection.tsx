@@ -41,7 +41,7 @@ const defaultFaqs: FaqItem[] = [
   {
     num: "05.",
     q: "How quickly can I receive my ESA letter?",
-    a: "After completing your telehealth evaluation with our licensed provider, approved ESA letters are delivered via secure digital PDF within 24 to 48 hours. Priority expedited delivery options are also available.",
+    a: "After you complete your telehealth evaluation with a licensed provider, approved ESA letters are usually mailed within 24 to 48 hours. However, some states have additional requirements, such as a 30-day provider-client relationship, which may affect the evaluation timeline.",
   },
   {
     num: "06.",

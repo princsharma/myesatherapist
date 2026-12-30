@@ -1271,8 +1271,8 @@ export const BLOG_POSTS: BlogArticle[] = [
     metaTitle: "ESA Letter Sample: What a Legitimate ESA Letter Looks Like? | My ESA Therapist",
     metaDescription: "Looking for an ESA letter sample? See what a legitimate ESA letter looks like, what it should include, and what landlords can verify.",
     schema: esaLetterSampleSchema,
-    title: "ESA Letter Sample: What a Legitimate ESA Letter Looks Like in 2026",
-    shortDescription: "A legitimate ESA letter in 2026 should come from a licensed mental health professional and include essentials like provider credentials, clinical determination of a need, and a housing accommodation recommendation. This guide provides an ESA letter sample and explains what a valid ESA letter should include, along with the red flags that may indicate fake or invalid documentation.",
+    title: "ESA Letter Sample: What a Legitimate ESA Letter Looks Like in 2027",
+    shortDescription: "A legitimate ESA letter in 2027 should come from a licensed mental health professional and include essentials like provider credentials, clinical determination of a need, and a housing accommodation recommendation. This guide provides an ESA letter sample and explains what a valid ESA letter should include, along with the red flags that may indicate fake or invalid documentation.",
     keyHighlights: [
       "A legitimate ESA letter comes from a licensed mental health professional.",
       "It should include the provider’s credentials, a clinical determination of need, and a housing recommendation.",
@@ -1309,7 +1309,7 @@ export const BLOG_POSTS: BlogArticle[] = [
     },
     introParagraphs: [
       "If you're applying for housing accommodations with an emotional support animal, one of the most common questions is, \"What does a legitimate ESA letter actually look like?\"",
-      "With thousands of websites selling instant approvals and downloadable templates, it has become increasingly difficult for tenants and landlords to differentiate a valid ESA letter from an invalid one. In 2026, a legitimate emotional support animal letter follows specific professional and legal standards, particularly for housing requests under the federal fair housing framework.",
+      "With thousands of websites selling instant approvals and downloadable templates, it has become increasingly difficult for tenants and landlords to differentiate a valid ESA letter from an invalid one. In 2027, a legitimate emotional support animal letter follows specific professional and legal standards, particularly for housing requests under the federal fair housing framework.",
       "This guide explains exactly what information should appear in a valid ESA letter and what should not be included, and provides a realistic ESA letter sample for educational purposes.",
     ],
     tocItems: [
@@ -1532,15 +1532,15 @@ export const BLOG_POSTS: BlogArticle[] = [
     categorySlug: "esa-guide",
     url: "/blog/esa-guide/hud-guidance-for-emotional-support-animals/",
     canonicalUrl: "https://myesatherapist.com/blog/esa-guide/hud-guidance-for-emotional-support-animals/",
-    metaTitle: "HUD ESA Guidelines 2026: What Changed for ESA Housing | My ESA Therapist",
+    metaTitle: "HUD Latest ESA Guidance: What Has Changed | My ESA Therapist",
     metaDescription:
-      "Learn what HUD's 2026 guidance changes mean for ESA housing requests, supporting documents, and Fair Housing Act protections.",
+      "Learn what the updated HUD guidance changes mean for ESA housing requests, supporting documents, and Fair Housing Act protections.",
     schema: hudGuidanceSchema,
-    title: "HUD ESA Guidance 2026: What Changed for Emotional Support Animal Housing?",
+    title: "Updated HUD ESA Guidance: What Changed for Emotional Support Animal Housing?",
     shortDescription:
-      "HUD’s 2026 ESA guidance changes how emotional support animal housing complaints are handled, shifting greater responsibility to state laws and documentation. Learn what protections remain, what has changed, and how ESA owners can better protect their housing rights.",
+      "HUD’s updated 2026 guidance on ESAs changes how emotional support animal housing complaints are handled, shifting greater responsibility to state laws and documentation. Learn what protections remain, what has changed, and how ESA owners can better protect their housing rights.",
     keyHighlights: [
-      "HUD’s 2026 guidance changes how ESA housing complaints are handled.",
+      "HUD’s latest guidance changes how ESA housing complaints are handled.",
       "More of the process now depends on state law and the quality of the documentation.",
       "Fair Housing Act protections for assistance animals have not disappeared.",
       "An ESA letter can still support a housing request when a landlord asks for documentation.",
@@ -1748,7 +1748,7 @@ export const BLOG_POSTS: BlogArticle[] = [
       id: "final-thoughts",
       title: "Final Thoughts",
       paragraphs: [
-        "HUD’s 2026 ESA guidance represents a major shift in federal enforcement priorities, but it does not eliminate emotional support animal housing protections entirely.",
+        "HUD’s latest ESA guidance represents a major shift in federal enforcement priorities, but it does not eliminate emotional support animal housing protections entirely.",
         "For tenants, the landscape is becoming more documentation-focused and more dependent on state laws, private legal remedies, and properly supported accommodation requests.",
         "Understanding these changes can help applicants prepare stronger requests and avoid confusion during the housing process.",
         "Furthermore, HUD has indicated that this guidance may not be the final step. The agency has stated that it intends to pursue formal rulemaking to update assistance animal regulations and align them more closely with disability service animal standards used under the ADA. However, HUD has not provided a timeline for when proposed rules or formal updates may be released.",
@@ -1775,7 +1775,7 @@ export const BLOG_POSTS: BlogArticle[] = [
       },
     ],
     faqSectionTitle: "Frequently Asked Questions",
-    faqSectionSubtitle: "Find quick answers about HUD's 2026 ESA guidance, changes to housing protections, landlord responsibilities, and what ESA owners should know.",
+    faqSectionSubtitle: "Find quick answers about HUD's 2026 updated ESA guidance, changes to housing protections, landlord responsibilities, and what ESA owners should know.",
     faqSectionId: "frequently-asked-questions",
   },
 

@@ -162,7 +162,7 @@ export const hudGuidanceSchema = {
         {
           "@type": "ListItem",
           "position": 4,
-          "name": "HUD ESA Guidance 2026",
+          "name": "Updated HUD ESA Guidance",
           "item": "https://myesatherapist.com/blog/esa-guide/hud-guidance-for-emotional-support-animals/"
         }
       ]
@@ -175,8 +175,8 @@ export const hudGuidanceSchema = {
         "@id": "https://myesatherapist.com/blog/esa-guide/hud-guidance-for-emotional-support-animals/"
       },
       "url": "https://myesatherapist.com/blog/esa-guide/hud-guidance-for-emotional-support-animals/",
-      "headline": "HUD ESA Guidance 2026: What Changed for Emotional Support Animal Housing?",
-      "description": "Learn what HUD's 2026 guidance changes mean for ESA housing requests, supporting documents, and Fair Housing Act protections.",
+      "headline": "Updated HUD ESA Guidance: What Changed for Emotional Support Animal Housing?",
+      "description": "Learn what the updated HUD guidance changes mean for ESA housing requests, supporting documents, and Fair Housing Act protections.",
       "image": "https://myesatherapist.com/images/blog/living-with-an-esa-in-rental-housing-image.webp",
       "articleSection": "ESA Guide",
       "datePublished": "2026-06-09T10:22:44+00:00",

@@ -87,7 +87,7 @@ export function EsaLawsFederalSection() {
             </p>
           </LawCard>
 
-          <LawCard title="What Federal Laws Mean in 2026" icon="/esa-icons/icon-18.svg">
+          <LawCard title="What Federal Laws Mean for ESA Owners" icon="/esa-icons/icon-18.svg">
             <p>
               There&apos;s no single federal law you can point to and call the &quot;ESA law.&quot; What exists instead is several federal laws, each covering a different situation involving animals. The FHA mainly applies to housing, the ADA covers service-animal access in public places, the ACAA applies to air travel, and Section 504 can apply to certain federally funded programs.
             </p>
