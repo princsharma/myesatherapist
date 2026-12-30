@@ -10,7 +10,7 @@ const ANIMALS = [
     description:
       "Request a professional consultation to determine whether a dog is suitable for your emotional and mental health needs. When appropriate, a letter may be issued to support your housing accommodation request.",
     href: "/esa-letter-for-dog/",
-    cta: "Start My Dog ESA Evaluation",
+    cta: "Explore Dog ESA Letter",
   },
   {
     image: "/esa-online/esa-letter-online-esaletterdiffernt-emotionalsupportcat.webp",
@@ -18,8 +18,8 @@ const ANIMALS = [
     title: "Emotional Support Cat Letter",
     description:
       "Undergo a professional consultation to determine whether a cat may be appropriate for your emotional and mental health needs. When appropriate, documentation may be issued in support of your housing accommodation request.",
-    href: "/pricing/",
-    cta: "Apply ESA Letter Now",
+    href: "/esa-letter-for-cat/",
+    cta: "Explore Cat ESA Letter",
   },
 ];
 

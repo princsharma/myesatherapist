@@ -12,7 +12,6 @@ import { EsaOnlineHero } from "@/components/esa-online/EsaOnlineHero";
 import { EsaHousingBarriers } from "@/components/esa-housing/EsaHousingBarriers";
 import { EsaHousingLaws } from "@/components/esa-housing/EsaHousingLaws";
 import { EsaHousingHowItWorks } from "@/components/esa-housing/EsaHousingHowItWorks";
-import { EsaHousingMoveForward } from "@/components/esa-housing/EsaHousingMoveForward";
 import { EsaHousingConditions } from "@/components/esa-housing/EsaHousingConditions";
 import { EsaHousingQualify } from "@/components/esa-housing/EsaHousingQualify";
 import { EsaHousingWhoCanIssue } from "@/components/esa-housing/EsaHousingWhoCanIssue";
@@ -125,7 +124,6 @@ export default function EsaLetterForHousingPage() {
         <EsaHousingBarriers />
         <EsaHousingLaws />
         <EsaHousingHowItWorks />
-        <EsaHousingMoveForward />
         <EsaHousingConditions />
         <EsaHousingQualify />
         <EsaHousingWhoCanIssue />
@@ -141,11 +139,9 @@ export default function EsaLetterForHousingPage() {
         <CtaBanner
           buttonHref="/pricing/"
           bgColor="bg-background"
-          title="Ready to Start Your ESA Evaluation With a Licensed Professional?"
-          description="If you believe an Emotional Support Animal may be appropriate for your situation, you can begin a professional evaluation today."
-          buttonText="Start Your ESA Evaluation"
-          note="100% Refund If No ESA Letter Is Issued"
-          disclaimer="ESA eligibility is determined by a licensed mental health professional following a clinical assessment. Approval is not guaranteed."
+          title="Need an ESA Letter for Housing?"
+          description="Connect with a state-licensed professional to discuss your emotional support needs and housing accommodation."
+          buttonText="Start My ESA Evaluation"
         />
       </main>
 

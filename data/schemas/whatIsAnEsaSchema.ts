@@ -94,7 +94,7 @@ export const whatIsAnEsaSchema = {
       "url": "https://myesatherapist.com/contributors/allyson-valley/",
       "jobTitle": "Mental Health Writer & Research Contributor",
       "description": "Licensed Professional Counselor (LPC-MHSP), Ph.D. in Counselor Education & Supervision, with experience across crisis services, behavioral health programs, and healthcare systems.",
-      "image": "https://myesatherapist.com/images/authors/allyson-valley-image.webp",
+      "image": "https://myesatherapist.com/images/authors/allyson-valley-profile-image.webp",
       "sameAs": [
         "https://www.linkedin.com/in/allyson-valley/"
       ],
@@ -122,7 +122,7 @@ export const whatIsAnEsaSchema = {
       "name": "Max Phillips",
       "url": "https://www.linkedin.com/in/max-phillips-883485a5/",
       "jobTitle": "MSW, LCSW",
-      "image": "https://myesatherapist.com/images/reviewers/max-phillips-image.webp",
+      "image": "https://myesatherapist.com/images/authors/max-phillips-image.webp",
       "sameAs": [
         "https://www.linkedin.com/in/max-phillips-883485a5/"
       ],
@@ -187,7 +187,7 @@ export const whatIsAnEsaSchema = {
       "url": "https://myesatherapist.com/blog/esa-guide/emotional-support-animal/",
       "headline": "What is an Emotional Support Animal? Everything You Need to Know.",
       "description": "Learn everything about Emotional Support Animals, including ESA letters, landlord rules, and legal protections.",
-      "image": "https://myesatherapist.com/images/blog/emotional-support-animal-image-400x250.webp",
+      "image": "https://myesatherapist.com/images/blog/og/emotional-support-animal.jpg",
       "articleSection": "ESA Guide",
       "datePublished": "2026-05-14T11:00:21+00:00",
       "dateModified": "2026-08-27T07:25:31+00:00",

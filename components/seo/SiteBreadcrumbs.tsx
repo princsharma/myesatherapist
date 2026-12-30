@@ -15,6 +15,7 @@ const LABELS: Record<string, string> = {
   "esa-letter-online": "ESA Letter Online",
   "esa-letter-for-housing": "ESA Letter for Housing",
   "esa-letter-for-dog": "ESA Letter for Dog",
+  "esa-letter-for-cat": "ESA Letter for Cat",
   "esa-letter-for-dogs": "ESA Letter for Dogs",
   "esa-letter-renewal": "ESA Letter Renewal",
   "psd-letter": "PSD Letter",
@@ -66,7 +67,7 @@ function titleCase(segment: string) {
     .join(" ");
 }
 
-const LETTER_PRODUCTS = ["esa-letter-online", "esa-letter-for-housing", "esa-letter-for-dog", "esa-letter-for-dogs", "esa-letter-renewal"];
+const LETTER_PRODUCTS = ["esa-letter-online", "esa-letter-for-housing", "esa-letter-for-dog", "esa-letter-for-dogs", "esa-letter-for-cat", "esa-letter-renewal"];
 
 function isStateLetter(segment: string) {
   return segment.startsWith("esa-letter-") && !LETTER_PRODUCTS.includes(segment);

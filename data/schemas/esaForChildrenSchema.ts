@@ -94,7 +94,7 @@ export const esaForChildrenSchema = {
       "url": "https://myesatherapist.com/contributors/allyson-valley/",
       "jobTitle": "Mental Health Writer & Research Contributor",
       "description": "Licensed Professional Counselor (LPC-MHSP), Ph.D. in Counselor Education & Supervision, with experience across crisis services, behavioral health programs, and healthcare systems.",
-      "image": "https://myesatherapist.com/images/authors/allyson-valley-image.webp",
+      "image": "https://myesatherapist.com/images/authors/allyson-valley-profile-image.webp",
       "sameAs": [
         "https://www.linkedin.com/in/allyson-valley/"
       ],
@@ -122,7 +122,7 @@ export const esaForChildrenSchema = {
       "name": "Max Phillips",
       "url": "https://www.linkedin.com/in/max-phillips-883485a5/",
       "jobTitle": "MSW, LCSW",
-      "image": "https://myesatherapist.com/images/reviewers/max-phillips-image.webp",
+      "image": "https://myesatherapist.com/images/authors/max-phillips-image.webp",
       "sameAs": [
         "https://www.linkedin.com/in/max-phillips-883485a5/"
       ],
@@ -187,7 +187,7 @@ export const esaForChildrenSchema = {
       "url": "https://myesatherapist.com/blog/esa-guide/esa-for-children/",
       "headline": "ESA for Children and Minors: How It Works and Who Signs the Letter?",
       "description": "Learn who qualifies for an ESA for children, who signs the ESA letter, parents' role, qualifying conditions, housing rights, and the evaluation process.",
-      "image": "https://myesatherapist.com/images/blog/Hero-Section-.webp",
+      "image": "https://myesatherapist.com/images/blog/og/esa-for-children.jpg",
       "articleSection": "ESA Guide",
       "datePublished": "2026-07-27T11:42:05+00:00",
       "dateModified": "2026-07-30T00:00:00+00:00",
@@ -268,7 +268,7 @@ export const esaForChildrenSchema = {
       "@type": "ItemList",
       "@id": "https://myesatherapist.com/blog/esa-guide/esa-for-children/#evaluation-checklist",
       "name": "What Parents Should Bring to the Evaluation",
-      "image": "https://myesatherapist.com/images/blog/Who-Signs-the-ESA-Letter-for-a-Mino.webp",
+      "image": "https://myesatherapist.com/blog-images/esa-for-children-and-minors-how-it-works-and-who-signs-the-letter/who-signs-the-esa-letter-for-a-mino.webp",
       "itemListElement": [
         {
           "@type": "ListItem",

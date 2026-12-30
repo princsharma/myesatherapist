@@ -15,6 +15,7 @@ import {
   EsaDogsRights,
   EsaDogsSampleNote,
   EsaDogsWhy,
+  EsaLetterDisclaimer,
 } from "@/components/esa-dogs/EsaDogsSections";
 import { EsaOnlineHowItWorks } from "@/components/esa-online/EsaOnlineHowItWorks";
 import { TherapistsSection } from "@/components/home/TherapistsSection";
@@ -173,7 +174,9 @@ export default function EsaLetterForDogPage() {
           description="Take the first step towards housing support for your dog. Start your online ESA evaluation with a state-licensed mental health professional to discuss your needs."
           buttonText="Start Your Evaluation"
           buttonHref="/pricing/"
+          className="pb-10 sm:pb-10 lg:pb-12"
         />
+        <EsaLetterDisclaimer />
       </main>
       <Footer />
     </div>

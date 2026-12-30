@@ -30,7 +30,7 @@ export const NAV: { key: MenuKey; label: string; title: string; intro: string; i
       { label: "ESA Letter Renewal", href: "/esa-letter-renewal/", note: "Keep your documentation current" },
       { label: "PSD Letter", href: "/psd-letter/", note: "For trained psychiatric service dogs" },
       { label: "ESA Letter For Dog", href: "/esa-letter-for-dog/", note: "Evaluation for your emotional support dog" },
-      { label: "Pricing", href: "/pricing/", note: "Plans, extra pets and renewals" },
+      { label: "ESA Letter For Cat", href: "/esa-letter-for-cat/", note: "Evaluation for your emotional support cat" },
     ],
   },
   {
