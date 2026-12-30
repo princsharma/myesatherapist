@@ -282,7 +282,7 @@ export const blogSchema = {
         "@id": "https://myesatherapist.com/blog/esa-guide/hud-guidance-for-emotional-support-animals/"
       },
       "url": "https://myesatherapist.com/blog/esa-guide/hud-guidance-for-emotional-support-animals/",
-      "headline": "HUD ESA Guidance 2026: What Changed for Emotional Support Animal Housing?",
+      "headline": "Updated HUD ESA Guidance: What Changed for Emotional Support Animal Housing?",
       "image": "https://myesatherapist.com/images/blog/living-with-an-esa-in-rental-housing-image.webp",
       "articleSection": "ESA Guide",
       "datePublished": "2026-06-09T10:22:44+00:00",

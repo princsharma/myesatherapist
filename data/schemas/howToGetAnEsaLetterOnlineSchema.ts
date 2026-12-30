@@ -52,7 +52,7 @@ export const howToGetAnEsaLetterOnlineSchema = {
       "contentUrl": "https://myesatherapist.com/images/blog/og/how-to-get-an-esa-letter-online.webp",
       "width": 1200,
       "height": 630,
-      "caption": "Man reviewing housing papers at a desk with an orange cat nearby",
+      "caption": "Woman using a laptop on a bed while a Shiba Inu rests beside her",
     },
     {
       "@type": "WebPage",

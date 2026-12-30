@@ -76,7 +76,7 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
     reviewedBy: { ...maxPhillips, date: published },
     publishDate: published,
     lastUpdated: published,
-    cardImage: "/blog-images/are-online-esa-letters-legit/telehealth-esa-evaluation-at-home.webp",
+    cardImage: "/blog-images/are-online-esa-letters-legit/woman-on-laptop-with-beagle-on-sofa.webp",
     ...heroes,
     keyHighlights: [
       "You can trust online ESA letter companies that conduct genuine evaluations with qualified healthcare professionals licensed in your state.",
@@ -96,8 +96,8 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
       "However, not every website follows this evaluation process and standard. Some focus more on selling certificates than providing proper healthcare evaluations. Before choosing an online ESA service, it's worth knowing what separates a legitimate provider from a questionable one.",
     ],
     introImage: {
-      src: "/blog-images/are-online-esa-letters-legit/telehealth-esa-evaluation-at-home.webp",
-      alt: "Woman on a laptop at a kitchen table while a dog sleeps beside her",
+      src: "/blog-images/are-online-esa-letters-legit/woman-on-laptop-with-beagle-on-sofa.webp",
+      alt: "Woman using a laptop on a grey sofa with a beagle beside her",
       width: 1600,
       height: 900,
       fullWidth: true,
@@ -272,7 +272,7 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
     reviewedBy: { ...maxPhillips, date: published },
     publishDate: published,
     lastUpdated: published,
-    cardImage: "/blog-images/how-to-get-an-esa-letter-online/reviewing-esa-housing-letter.webp",
+    cardImage: "/blog-images/how-to-get-an-esa-letter-online/woman-on-laptop-beside-shiba.webp",
     ...heroes,
     keyHighlights: [
       "You may receive an ESA letter online the same day if an appointment is available and the professional determines that you qualify.",
@@ -291,8 +291,8 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
       "If you're wondering how to get an ESA letter for housing, you may be able to complete the evaluation online through a qualified healthcare professional. Knowing who to contact, what information you may need, and how the process works can help you get started without confusion.",
     ],
     introImage: {
-      src: "/blog-images/how-to-get-an-esa-letter-online/reviewing-esa-housing-letter.webp",
-      alt: "Man reviewing housing papers at a desk with an orange cat nearby",
+      src: "/blog-images/how-to-get-an-esa-letter-online/woman-on-laptop-beside-shiba.webp",
+      alt: "Woman using a laptop on a bed while a Shiba Inu rests beside her",
       width: 1600,
       height: 900,
       fullWidth: true,
@@ -474,7 +474,7 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
     reviewedBy: { ...maxPhillips, date: published },
     publishDate: published,
     lastUpdated: published,
-    cardImage: "/blog-images/train-esa-around-guests-and-strangers/esa-sitting-for-guest-at-door.webp",
+    cardImage: "/blog-images/train-esa-around-guests-and-strangers/dog-waiting-at-the-door.webp",
     ...heroes,
     keyHighlights: [
       "Practice with your ESA for 5–10 minutes daily, starting with doorbell sounds and sitting when someone approaches.",
@@ -494,8 +494,8 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
       "With a little patience and regular practice, you can help your ESA feel more at ease when visitors come over, whether they are friends or strangers. You don't have to make your animal friendly with everyone or expect them to greet every guest. What matters is helping them feel comfortable and regulated, giving them space when needed, and teaching them to stay calm around new people so they can continue to help, providing emotional support rather than stress.",
     ],
     introImage: {
-      src: "/blog-images/train-esa-around-guests-and-strangers/esa-sitting-for-guest-at-door.webp",
-      alt: "Woman asking a dog to sit on a mat while a guest waits at the door",
+      src: "/blog-images/train-esa-around-guests-and-strangers/dog-waiting-at-the-door.webp",
+      alt: "Curly brown dog looking out through a door",
       width: 1600,
       height: 900,
       fullWidth: true,
@@ -662,7 +662,7 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
     ogTitle: "How to Socialize Your ESA: Tips for Dogs, Cats, and Small Animals",
     ogDescription:
       "Help your ESA feel safe around new people, places, and animals, without forcing interactions. Practical tips for every type of ESA.",
-    ogImageAlt: "Woman sitting on the floor with a dog, a cat and a rabbit relaxing around her",
+    ogImageAlt: "Brown dog sniffing a cat sitting on a bookshelf",
     shortDescription:
       "Socializing your ESA helps it feel safe and comfortable around new people, animals, sounds, and surroundings. Whether you have a dog, cat, rabbit, or another small animal, the socializing approach should suit its personality and comfort level. Learn practical ways to socialize your ESA, manage fear or anxiety, and help it adjust to everyday situations without forcing interactions.",
     keyHighlights: [
@@ -677,7 +677,7 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
     reviewedBy: { ...maxPhillips, date: publishedDec },
     publishDate: publishedDec,
     lastUpdated: publishedDec,
-    cardImage: "/blog-images/how-to-socialize-your-esa/woman-on-floor-with-dog-cat-and-rabbit.webp",
+    cardImage: "/blog-images/how-to-socialize-your-esa/dog-meeting-cat-on-bookshelf.webp",
     ...heroes,
     questionCallout: {
       question: "How often should I socialize my ESA?",
@@ -690,8 +690,8 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
       "Learning how to socialize an ESA is not about making your pet interact with everyone it meets; it is about helping your animal feel safe and comfortable in different situations. The process may look different for each pet, too. Socializing a dog, cat, rabbit, or other small animal requires an approach that suits its nature and personality.",
     ],
     introImage: {
-      src: "/blog-images/how-to-socialize-your-esa/woman-on-floor-with-dog-cat-and-rabbit.webp",
-      alt: "Woman sitting on the floor with a dog, a cat and a rabbit relaxing around her",
+      src: "/blog-images/how-to-socialize-your-esa/dog-meeting-cat-on-bookshelf.webp",
+      alt: "Brown dog sniffing a cat sitting on a bookshelf",
       width: 1600,
       height: 900,
       fullWidth: true,
@@ -842,7 +842,7 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
     reviewedBy: { ...maxPhillips, date: publishedDec },
     publishDate: publishedDec,
     lastUpdated: publishedDec,
-    cardImage: "/blog-images/can-landlord-contact-therapist-verify-esa-letter/tenant-on-phone-with-esa-letter.webp",
+    cardImage: "/blog-images/can-landlord-contact-therapist-verify-esa-letter/woman-on-phone-at-laptop.webp",
     ...heroes,
     questionCallout: {
       question: "Can a landlord verify an ESA letter without my consent?",
@@ -855,8 +855,8 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
       "Landlords can ask for supporting documentation when the disability or need for an ESA is not obvious, but they cannot use this process to dig into a tenant's medical history. Knowing what they can and cannot ask for can help tenants protect their privacy during the accommodation process.",
     ],
     introImage: {
-      src: "/blog-images/can-landlord-contact-therapist-verify-esa-letter/tenant-on-phone-with-esa-letter.webp",
-      alt: "A tenant on the phone beside his dog, with an ESA letter on the table",
+      src: "/blog-images/can-landlord-contact-therapist-verify-esa-letter/woman-on-phone-at-laptop.webp",
+      alt: "Woman smiling on a phone call at a desk with a laptop and notebook",
       width: 1600,
       height: 900,
       fullWidth: true,
@@ -1031,7 +1031,7 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
     reviewedBy: { ...maxPhillips, date: publishedDec },
     publishDate: publishedDec,
     lastUpdated: publishedDec,
-    cardImage: "/blog-images/30-day-esa-letter-rule/calendar-and-telehealth-esa-visit.webp",
+    cardImage: "/blog-images/30-day-esa-letter-rule/blank-monthly-calendar-on-desk.webp",
     ...heroes,
     questionCallout: {
       question: "Can I switch therapists during the 30-day ESA waiting period?",
@@ -1044,8 +1044,8 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
       "Currently, 5 states have specific laws covering the provider relationship or waiting period for ESA letters. These are California, Arkansas, Iowa, Louisiana, and Montana. If you are planning to get an ESA letter for residence in these states, knowing these [state ESA laws](/esa-laws/) can help you understand the process and what requirements may apply to you.",
     ],
     introImage: {
-      src: "/blog-images/30-day-esa-letter-rule/calendar-and-telehealth-esa-visit.webp",
-      alt: "The 30-Day ESA Letter Rule: Which States Require a 30-Day Provider Relationship?",
+      src: "/blog-images/30-day-esa-letter-rule/blank-monthly-calendar-on-desk.webp",
+      alt: "Blank monthly calendar standing on a desk beside a small plant",
       width: 1600,
       height: 900,
       fullWidth: true,
@@ -1241,7 +1241,7 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
     reviewedBy: { ...maxPhillips, date: publishedDec },
     publishDate: publishedDec,
     lastUpdated: publishedDec,
-    cardImage: "/blog-images/esa-letter-scams/reviewing-an-esa-letter.webp",
+    cardImage: "/blog-images/esa-letter-scams/woman-reading-document-in-kitchen.webp",
     ...heroes,
     questionCallout: {
       question: "What happens if my ESA letter has incorrect information?",
@@ -1253,8 +1253,8 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
       "Even in the advanced digital world of today, people usually fall for these traps. Both tenants with ESAs and landlords leasing out their houses can fall for ESA scams. These scams are not limited to fake documentation. They can also involve misleading claims, financial losses, or fraudulent services. This guide breaks down the 10 biggest red flags of illegitimate ESA providers so you can better protect yourself and obtain a legitimate assessment.",
     ],
     introImage: {
-      src: "/blog-images/esa-letter-scams/reviewing-an-esa-letter.webp",
-      alt: "ESA Letter Scams: 10 Red Flags to Watch For",
+      src: "/blog-images/esa-letter-scams/woman-reading-document-in-kitchen.webp",
+      alt: "Woman reading a document at her kitchen table",
       width: 1600,
       height: 900,
       fullWidth: true,
@@ -1449,8 +1449,8 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
     reviewedBy: { ...maxPhillips, date: publishedDec16 },
     publishDate: publishedDec16,
     lastUpdated: publishedDec16,
-    cardImage: "/blog-images/more-than-one-esa/two-esas-at-home.webp",
-    ogImageAlt: "Woman at home with a dog and a cat beside a folder for a housing request",
+    cardImage: "/blog-images/more-than-one-esa/couple-on-sofa-with-dog-and-cat.webp",
+    ogImageAlt: "Couple sitting on a sofa with a white dog and a cat",
     ...heroes,
     questionCallout: {
       question: "Can two people in the same household have separate ESAs?",
@@ -1462,8 +1462,8 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
       "Recent changes to the Department of Housing and Urban Development (HUD)'s enforcement policy have also affected how requests involving untrained ESAs are handled. This guide explains the rules, documentation considerations, and situations in which a housing provider may challenge an ESA accommodation request.",
     ],
     introImage: {
-      src: "/blog-images/more-than-one-esa/two-esas-at-home.webp",
-      alt: "Woman sitting at home between a dog and a cat, with a folder on the coffee table",
+      src: "/blog-images/more-than-one-esa/couple-on-sofa-with-dog-and-cat.webp",
+      alt: "Couple sitting on a sofa with a white dog and a cat",
       width: 1280,
       height: 720,
       fullWidth: true,
@@ -1556,8 +1556,8 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
           "The letter must come from a licensed healthcare professional who has evaluated you. That can include psychologists, licensed clinical social workers, licensed counselors, psychiatrists, and other qualified clinicians. Learn more about [who can write an ESA letter](/blog/esa-guide/who-can-write-an-esa-letter/) and what qualifications to look for.",
         ],
         bannerImage: {
-          src: "/blog-images/more-than-one-esa/letter-for-two-animals.webp",
-          alt: "A letter on a desk next to small photos of a dog and a cat",
+          src: "/blog-images/more-than-one-esa/dog-and-cat-on-floor.webp",
+          alt: "Jack Russell terrier sitting next to a tabby cat on the floor",
           width: 1280,
           height: 720,
           fullWidth: true,
@@ -1664,8 +1664,8 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
     reviewedBy: { ...maxPhillips, date: publishedDec16 },
     publishDate: publishedDec16,
     lastUpdated: publishedDec16,
-    cardImage: "/blog-images/what-is-an-esa-letter/letter-by-the-window.webp",
-    ogImageAlt: "Man sitting by a window with a dog, holding a closed envelope",
+    cardImage: "/blog-images/what-is-an-esa-letter/letter-paper-and-envelope.webp",
+    ogImageAlt: "Blank sheet of paper resting in an open brown envelope",
     ...heroes,
     questionCallout: {
       question: "Can an ESA letter be used as proof of a disability?",
@@ -1678,8 +1678,8 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
       "Knowing who needs an ESA letter and who may qualify is important. It also helps to understand the housing protections an ESA letter may provide.",
     ],
     introImage: {
-      src: "/blog-images/what-is-an-esa-letter/letter-by-the-window.webp",
-      alt: "Man sitting by a window with a black and white dog, holding a closed envelope",
+      src: "/blog-images/what-is-an-esa-letter/letter-paper-and-envelope.webp",
+      alt: "Blank sheet of paper resting in an open brown envelope",
       width: 1280,
       height: 720,
       fullWidth: true,
@@ -1738,8 +1738,8 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
           "Remember what an ESA letter should not include. It should not disclose your medical history or past diagnoses. Housing providers generally need to see only the information required to verify the disability and need for an ESA. Anything beyond that is not legally required and should not be disclosed without the individual’s consent. You can also refer to an [ESA letter sample](/blog/esa-guide/esa-letter-sample/) to understand what information is actually included in the document, as well as what isn’t included.",
         ],
         bannerImage: {
-          src: "/blog-images/what-is-an-esa-letter/reviewing-the-letter.webp",
-          alt: "A clinician reading a letter at a desk while a small dog sits beside her",
+          src: "/blog-images/what-is-an-esa-letter/person-reviewing-a-document.webp",
+          alt: "Person in a suit reviewing a document with a pen in hand",
           width: 1280,
           height: 720,
           fullWidth: true,

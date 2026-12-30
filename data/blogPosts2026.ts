@@ -58,7 +58,7 @@ export const NEW_BLOG_POSTS: BlogArticle[] = [
     reviewedBy: { ...maxPhillips, date: "November 26, 2026" },
     publishDate: "November 26, 2026",
     lastUpdated: "November 26, 2026",
-    cardImage: "/blog-images/esa-vs-service-animal/handler-with-service-dog-sharp.webp",
+    cardImage: "/blog-images/esa-vs-service-animal/golden-retriever-in-service-dog-vest.webp",
     ...heroes,
     keyHighlights: [
       "An ESA offers comfort through presence and companionship. A service animal is trained to perform specific tasks related to a disability.",
@@ -77,8 +77,8 @@ export const NEW_BLOG_POSTS: BlogArticle[] = [
       "Knowing the difference between an ESA and a service animal can help you understand what each one does and where they are legally recognized. Their roles, training requirements, housing protections, and public access rights are not the same. Although both can make everyday life easier for people with disabilities, federal law treats them differently.",
     ],
     introImage: {
-      src: "/blog-images/esa-vs-service-animal/handler-with-service-dog-sharp.webp",
-      alt: "Handler with a service dog at a cafe entrance",
+      src: "/blog-images/esa-vs-service-animal/golden-retriever-in-service-dog-vest.webp",
+      alt: "Golden retriever wearing a service dog vest on a leash",
       width: 1280,
       height: 720,
       fullWidth: true,
@@ -275,7 +275,7 @@ export const NEW_BLOG_POSTS: BlogArticle[] = [
     reviewedBy: { ...maxPhillips, date: "November 26, 2026" },
     publishDate: "November 26, 2026",
     lastUpdated: "November 26, 2026",
-    cardImage: "/blog-images/esa-pet-rent-and-deposits/tenant-esa-dog-reviewing-lease-with-landlord.webp",
+    cardImage: "/blog-images/esa-pet-rent-and-deposits/two-people-signing-paperwork.webp",
     ...heroes,
     keyHighlights: [
       "Under the Fair Housing Act, landlords generally cannot charge pet rent, a separate pet deposit, or extra pet fees for a qualifying ESA.",
@@ -295,8 +295,8 @@ export const NEW_BLOG_POSTS: BlogArticle[] = [
       "However, tenants should understand a few important exceptions, including responsibility for property damage and differences in state and local housing laws.",
     ],
     introImage: {
-      src: "/blog-images/esa-pet-rent-and-deposits/tenant-esa-dog-reviewing-lease-with-landlord.webp",
-      alt: "Tenant with emotional support dog reviewing a lease with a landlord",
+      src: "/blog-images/esa-pet-rent-and-deposits/two-people-signing-paperwork.webp",
+      alt: "Woman signing paperwork at a table while another person points to the page",
       width: 1280,
       height: 720,
       fullWidth: true,
@@ -496,7 +496,7 @@ export const NEW_BLOG_POSTS: BlogArticle[] = [
     reviewedBy: { ...maxPhillips, date: "November 26, 2026" },
     publishDate: "November 26, 2026",
     lastUpdated: "November 26, 2026",
-    cardImage: "/blog-images/esa-letter-for-college-dorms/college-student-with-esa-in-dorm.webp",
+    cardImage: "/blog-images/esa-letter-for-college-dorms/student-reading-under-tree-with-dog.webp",
     ...heroes,
     keyHighlights: [
       "Students request a dorm ESA by contacting housing or disability services, completing an evaluation, and submitting the required documentation.",
@@ -515,8 +515,8 @@ export const NEW_BLOG_POSTS: BlogArticle[] = [
       "An ESA letter for college dorms can make campus life more comfortable by providing emotional support during stressful academic and personal situations. Let's understand the housing rights, documentation, and application steps involved in bringing an emotional support animal to a college dorm.",
     ],
     introImage: {
-      src: "/blog-images/esa-letter-for-college-dorms/college-student-with-esa-in-dorm.webp",
-      alt: "College student with emotional support animal in a dorm room",
+      src: "/blog-images/esa-letter-for-college-dorms/student-reading-under-tree-with-dog.webp",
+      alt: "Student with a backpack reading under a tree beside a dog",
       width: 1280,
       height: 720,
       fullWidth: true,
@@ -703,7 +703,7 @@ export const NEW_BLOG_POSTS: BlogArticle[] = [
     reviewedBy: { ...maxPhillips, date: "October 28, 2026" },
     publishDate: "October 28, 2026",
     lastUpdated: "October 28, 2026",
-    cardImage: "/blog-images/who-can-write-an-esa-letter/therapist-conducting-telehealth-esa-evaluation.webp",
+    cardImage: "/blog-images/who-can-write-an-esa-letter/professional-in-glasses-at-laptop.webp",
     ...heroes,
     keyHighlights: [
       "A state-licensed mental health professional can write an ESA letter after evaluating your needs. Other providers may qualify, depending on credentials, scope of practice, and state rules.",
@@ -723,8 +723,8 @@ export const NEW_BLOG_POSTS: BlogArticle[] = [
       "You don’t need to register your animal with any government agency or online registry, and you don’t need to buy a certificate, vest, or harness to show you have a disability-related need. What counts is having completed a proper individual mental health assessment, obtaining the right documentation when your landlord asks for it, and understanding the [ESA laws](/esa-laws/) that apply where you live.",
     ],
     introImage: {
-      src: "/blog-images/who-can-write-an-esa-letter/therapist-conducting-telehealth-esa-evaluation.webp",
-      alt: "Licensed therapist conducting a telehealth session from her home office, her dog asleep nearby",
+      src: "/blog-images/who-can-write-an-esa-letter/professional-in-glasses-at-laptop.webp",
+      alt: "Woman in glasses working at a laptop",
       width: 1600,
       height: 1063,
       fullWidth: true,
@@ -937,7 +937,7 @@ export const NEW_BLOG_POSTS: BlogArticle[] = [
     reviewedBy: { ...maxPhillips, date: "October 21, 2026" },
     publishDate: "October 21, 2026",
     lastUpdated: "October 21, 2026",
-    cardImage: "/blog-images/esa-for-bipolar-disorder/woman-resting-with-orange-cat.webp",
+    cardImage: "/blog-images/esa-for-bipolar-disorder/person-resting-with-orange-cat.webp",
     ...heroes,
     questionCallout: {
       question: "Can You Get an ESA Letter for Bipolar Disorder?",
@@ -967,8 +967,8 @@ export const NEW_BLOG_POSTS: BlogArticle[] = [
           "Bipolar disorder is lifelong, but it is manageable. With the right treatment, which can include medication, therapy, and healthy daily habits, along with steady support, many people keep their symptoms under control. A qualified mental health professional can evaluate symptoms and suggest the right care.",
         ],
         bannerImage: {
-          src: "/blog-images/esa-for-bipolar-disorder/woman-resting-with-orange-cat.webp",
-          alt: "Woman resting on the couch under a blanket with her orange cat on her chest",
+          src: "/blog-images/esa-for-bipolar-disorder/person-resting-with-orange-cat.webp",
+          alt: "Person lying on a sofa with an orange tabby cat curled up against them",
           width: 1600,
           height: 1063,
           fullWidth: true,
@@ -1197,7 +1197,7 @@ export const NEW_BLOG_POSTS: BlogArticle[] = [
     reviewedBy: { ...maxPhillips, date: "October 30, 2026" },
     publishDate: "October 30, 2026",
     lastUpdated: "October 30, 2026",
-    cardImage: "/blog-images/esa-for-adhd/young-man-at-desk-with-dog.webp",
+    cardImage: "/blog-images/esa-for-adhd/man-at-desk-petting-brown-dog.webp",
     ...heroes,
     aboutAuthor: {
       name: "Max Phillips",
@@ -1233,8 +1233,8 @@ export const NEW_BLOG_POSTS: BlogArticle[] = [
           "In daily life, ADHD can touch nearly everything: work, school, relationships, and the upkeep of a home. A person might find it hard to finish what they start, forget appointments, or stick to a steady routine. Over time, that can build into frustration, stress, or a constant sense of being overwhelmed. ADHD is manageable with the right treatment and support, though how much it affects someone depends on their own symptoms and what’s going on in their life. A qualified healthcare professional can evaluate the symptoms and suggest treatment that fits. [ESA for children and minors](/blog/esa-guide/esa-for-children/) may also be considered when a child has a qualifying mental or emotional disability and an emotional support animal helps address disability-related needs.",
         ],
         bannerImage: {
-          src: "/blog-images/esa-for-adhd/young-man-at-desk-with-dog.webp",
-          alt: "Young man working at his desk with a planner while his dog rests beside his chair",
+          src: "/blog-images/esa-for-adhd/man-at-desk-petting-brown-dog.webp",
+          alt: "Man at a computer desk reaching down to a brown dog",
           width: 1600,
           height: 1063,
           fullWidth: true,

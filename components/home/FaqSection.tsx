@@ -41,12 +41,12 @@ const defaultFaqs: FaqItem[] = [
   {
     num: "05.",
     q: "How quickly can I receive my ESA letter?",
-    a: "After completing your telehealth evaluation with our licensed provider, approved ESA letters are delivered via secure digital PDF within 24 to 48 hours. Priority expedited delivery options are also available.",
+    a: "After you complete your telehealth evaluation with a licensed provider, approved ESA letters are usually mailed within 24 to 48 hours. However, some states have additional requirements, such as a 30-day provider-client relationship, which may affect the evaluation timeline.",
   },
   {
     num: "06.",
-    q: "What if I don't qualify for an ESA?",
-    a: "Your card is charged when you book. If the evaluation cannot be completed, you receive a full refund. A completed evaluation is non-refundable, whether or not a letter is issued.",
+    q: "What if I don’t qualify for an ESA letter?",
+    a: "You are charged nothing if you do not qualify for an ESA letter. Your card is authorized when you book your appointment to confirm your payment method. You are charged only if an ESA letter is issued. If you do not qualify for an ESA letter, you receive a 100% refund.",
   },
 ];
 

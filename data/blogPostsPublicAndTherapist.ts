@@ -47,7 +47,7 @@ export function publicAndTherapistPosts({
       reviewedBy: { ...maxPhillips, date: publishedDec },
       publishDate: publishedDec,
       lastUpdated: publishedDec,
-      cardImage: "/blog-images/esa-public-access-rights/person-and-dog-outside-a-shop.webp",
+      cardImage: "/blog-images/esa-public-access-rights/dog-outside-a-cafe.webp",
       ...heroes,
       questionCallout: {
         question: "Can I take my ESA on public transportation?",
@@ -60,8 +60,8 @@ export function publicAndTherapistPosts({
         "The truth is that an ESA letter does not guarantee access for your support animal everywhere that you go. Restaurants, retail stores, shopping malls, and other public places have their own set of rules and policies regarding ESAs. Understanding these can help you avoid awkward situations when you are out with your animal.",
       ],
       introImage: {
-        src: "/blog-images/esa-public-access-rights/person-and-dog-outside-a-shop.webp",
-        alt: "Can ESAs Go Everywhere? Stores, Restaurants, and Public Access",
+        src: "/blog-images/esa-public-access-rights/dog-outside-a-cafe.webp",
+        alt: "Fluffy brown dog standing by an outdoor cafe table",
         width: 1600,
         height: 900,
         fullWidth: true,
@@ -190,7 +190,7 @@ export function publicAndTherapistPosts({
       reviewedBy: { ...maxPhillips, date: publishedDec },
       publishDate: publishedDec,
       lastUpdated: publishedDec,
-      cardImage: "/blog-images/esa-letter-from-your-therapist/therapy-session-with-a-dog.webp",
+      cardImage: "/blog-images/esa-letter-from-your-therapist/therapist-talking-with-client.webp",
       ...heroes,
       questionCallout: {
         question: "Can my regular therapist and ESA evaluator work together?",
@@ -203,8 +203,8 @@ export function publicAndTherapistPosts({
         "The good news is that Kasey may not need to look for another therapist in order to obtain an [ESA letter for housing](/esa-letter-for-housing/). If her current therapist meets the applicable state licensing and professional requirements, they can evaluate her need for an ESA and provide an ESA letter if her pet, Bella, qualifies. The therapist decides independently and may decline to issue a letter if the conditions are not met. This means she can continue her therapy with the same therapist without starting over with someone new.",
       ],
       introImage: {
-        src: "/blog-images/esa-letter-from-your-therapist/therapy-session-with-a-dog.webp",
-        alt: "Already Have a Therapist? How an ESA Evaluation Works Alongside Your Care",
+        src: "/blog-images/esa-letter-from-your-therapist/therapist-talking-with-client.webp",
+        alt: "Therapist with a clipboard talking with a client on a sofa",
         width: 1600,
         height: 900,
         fullWidth: true,

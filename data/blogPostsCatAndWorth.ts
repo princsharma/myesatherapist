@@ -47,7 +47,7 @@ export function catAndWorthPosts({
       reviewedBy: { ...maxPhillips, date: publishedDec },
       publishDate: publishedDec,
       lastUpdated: publishedDec,
-      cardImage: "/blog-images/emotional-support-cat-training/cat-with-a-scratching-post.webp",
+      cardImage: "/blog-images/emotional-support-cat-training/kitten-on-a-scratching-post.webp",
       ...heroes,
       questionCallout: {
         question: "What basic commands can an emotional support cat learn?",
@@ -60,8 +60,8 @@ export function catAndWorthPosts({
         "Whether you have recently brought an ESA cat home or you want to work on your cat's typical habits, small steps can make a difference. With time, patience, and a little consistency, your cat can learn to feel more at ease in your home.",
       ],
       introImage: {
-        src: "/blog-images/emotional-support-cat-training/cat-with-a-scratching-post.webp",
-        alt: "Training an Emotional Support Cat: Litter, Scratching, and Handling",
+        src: "/blog-images/emotional-support-cat-training/kitten-on-a-scratching-post.webp",
+        alt: "Tabby kitten climbing on a sisal scratching post",
         width: 1600,
         height: 900,
         fullWidth: true,
@@ -265,7 +265,7 @@ export function catAndWorthPosts({
       reviewedBy: { ...maxPhillips, date: publishedDec },
       publishDate: publishedDec,
       lastUpdated: publishedDec,
-      cardImage: "/blog-images/is-esa-letter-worth-it/comparing-rent-and-an-esa-letter.webp",
+      cardImage: "/blog-images/is-esa-letter-worth-it/phone-calculator-over-papers.webp",
       ...heroes,
       questionCallout: {
         question: "Do You Need a New ESA Letter to Avoid Pet Fees Every Time You Move to an Apartment?",
@@ -278,8 +278,8 @@ export function catAndWorthPosts({
         "Under the federal housing law, that changes how landlords can treat her animal. ESAs are not considered pets and therefore are not eligible for pet restrictions or pet fees. It is important to clarify whether an ESA letter is worth it financially. Let us look at the ESA letter cost vs pet rent to find out what is true!",
       ],
       introImage: {
-        src: "/blog-images/is-esa-letter-worth-it/comparing-rent-and-an-esa-letter.webp",
-        alt: "Is an ESA Letter Worth It? Cost vs Pet Rent and Deposits",
+        src: "/blog-images/is-esa-letter-worth-it/phone-calculator-over-papers.webp",
+        alt: "Hand using a phone calculator over papers",
         width: 1600,
         height: 900,
         fullWidth: true,

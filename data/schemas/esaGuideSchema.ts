@@ -45,7 +45,7 @@ export const esaGuideSchemas = [
           "@type": "ListItem",
           "position": 5,
           "url": "https://myesatherapist.com/blog/esa-guide/hud-guidance-for-emotional-support-animals/",
-          "name": "HUD ESA Guidance 2026: What Changed for Emotional Support Animal Housing?"
+          "name": "Updated HUD ESA Guidance: What Changed for Emotional Support Animal Housing?"
         },
         {
           "@type": "ListItem",

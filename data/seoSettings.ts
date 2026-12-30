@@ -199,8 +199,8 @@ export const SEO_SETTINGS: Record<string, SheetSeo> = {
     "ogType": "website"
   },
   "/blog/esa-guide/hud-guidance-for-emotional-support-animals/": {
-    "title": "HUD ESA Guidance 2026: What Changed for Housing | My ESA Therapist",
-    "description": "Learn what HUD's 2026 guidance changes mean for ESA housing requests, supporting documents, and Fair Housing Act protections.",
+    "title": "HUD Latest ESA Guidance: What Has Changed | My ESA Therapist",
+    "description": "Learn what the updated HUD guidance changes mean for ESA housing requests, supporting documents, and Fair Housing Act protections.",
     "robots": "full",
     "ogType": "article"
   },

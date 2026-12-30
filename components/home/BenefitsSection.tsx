@@ -43,10 +43,10 @@ export function BenefitsSection() {
     },
     {
       icon: RefreshCw,
-      title: "Refund if the evaluation is not completed",
+      title: "Full refund if you do not qualify",
       description:
-        "Your card is charged when you book. If the evaluation cannot be completed, you receive a full refund. A completed evaluation is non-refundable.",
-      badge: "Published policy",
+        "Your card is authorized when you book. You are charged only if an ESA letter is issued. If you do not qualify, you receive a 100% refund.",
+      badge: "100% refund",
     },
     {
       icon: PhoneCall,

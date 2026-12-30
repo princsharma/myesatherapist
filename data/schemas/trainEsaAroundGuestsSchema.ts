@@ -52,7 +52,7 @@ export const trainEsaAroundGuestsSchema = {
       "contentUrl": "https://myesatherapist.com/images/blog/og/train-esa-around-guests-and-strangers.webp",
       "width": 1200,
       "height": 630,
-      "caption": "Woman asking a dog to sit on a mat while a guest waits at the door",
+      "caption": "Curly brown dog looking out through a door",
     },
     {
       "@type": "WebPage",

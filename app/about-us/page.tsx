@@ -83,7 +83,7 @@ const ABOUT_FAQS: FaqItem[] = [
   {
     num: "07.",
     q: "What happens if a refund is needed?",
-    a: "Your card is charged when you book. If the evaluation cannot be completed, you receive a full refund. A completed evaluation is non-refundable, whether or not a letter is issued.",
+    a: "You are charged nothing if you do not qualify for an ESA letter. Your card is authorized when you book your appointment to confirm your payment method. You are charged only if an ESA letter is issued. If you do not qualify for an ESA letter, you receive a 100% refund.",
   },
   {
     num: "08.",

@@ -56,7 +56,7 @@ export const esaLetterForCollegeDormsSchema = {
       "contentUrl": "https://myesatherapist.com/images/blog/og/esa-letter-for-college-dorms.jpg",
       "width": 1200,
       "height": 630,
-      "caption": "College student with emotional support animal in a dorm room",
+      "caption": "Student with a backpack reading under a tree beside a dog",
     },
     {
       "@type": "WebPage",

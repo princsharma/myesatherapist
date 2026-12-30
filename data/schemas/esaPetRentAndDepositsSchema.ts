@@ -52,7 +52,7 @@ export const esaPetRentAndDepositsSchema = {
       "contentUrl": "https://myesatherapist.com/images/blog/og/esa-pet-rent-and-deposits.jpg",
       "width": 1200,
       "height": 630,
-      "caption": "Tenant with emotional support dog reviewing a lease with a landlord",
+      "caption": "Woman signing paperwork at a table while another person points to the page",
     },
     {
       "@type": "WebPage",

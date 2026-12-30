@@ -181,7 +181,7 @@ export const allysonValleySchemas = [
         "position": 8,
         "item": {
           "@type": "Article",
-          "headline": "HUD ESA Guidance 2026: What Changed for Emotional Support Animal Housing?",
+          "headline": "Updated HUD ESA Guidance: What Changed for Emotional Support Animal Housing?",
           "url": "https://myesatherapist.com/blog/esa-guide/hud-guidance-for-emotional-support-animals/",
           "datePublished": "2026-06-09",
           "dateModified": "2026-10-16",

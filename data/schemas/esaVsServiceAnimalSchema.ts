@@ -52,7 +52,7 @@ export const esaVsServiceAnimalSchema = {
       "contentUrl": "https://myesatherapist.com/images/blog/og/esa-vs-service-animal.jpg",
       "width": 1200,
       "height": 630,
-      "caption": "Handler with a service dog at a cafe entrance",
+      "caption": "Golden retriever wearing a service dog vest on a leash",
     },
     {
       "@type": "WebPage",

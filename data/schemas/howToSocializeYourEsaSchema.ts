@@ -52,7 +52,7 @@ export const howToSocializeYourEsaSchema = {
       "contentUrl": "https://myesatherapist.com/images/blog/og/how-to-socialize-your-esa.webp",
       "width": 1200,
       "height": 630,
-      "caption": "Woman sitting on the floor with a dog, a cat and a rabbit relaxing around her",
+      "caption": "Brown dog sniffing a cat sitting on a bookshelf",
     },
     {
       "@type": "WebPage",

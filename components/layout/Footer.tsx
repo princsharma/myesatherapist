@@ -169,7 +169,7 @@ export function Footer({ bgColor = "bg-background" }: { bgColor?: string }) {
         </div>
 
         <div className="flex flex-col gap-4 border-t border-white/10 py-6 font-sans text-base leading-[20px] text-white/55 sm:flex-row sm:items-center sm:justify-between">
-          <p>&copy; 2026 My ESA Therapist. All rights reserved.</p>
+          <p>&copy; 2027 My ESA Therapist. All rights reserved.</p>
           <ul className="flex items-center gap-2">
             {socialLinks.map(({ label, href, icon: Icon }) => (
               <li key={label}>

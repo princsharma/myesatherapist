@@ -115,7 +115,7 @@ export function AboutWhoWeHelp() {
 /** Policies, with links to the full documents. */
 export function AboutPolicies() {
   const cards = [
-    { icon: RotateCcw, title: "Refund Policy", description: "Your card is charged when you book. A refund is issued if the evaluation cannot be completed. A completed evaluation is non-refundable.", href: "/refund-policy/", link: "Read the refund policy" },
+    { icon: RotateCcw, title: "Refund Policy", description: "Your card is authorized when you book. You are charged only if an ESA letter is issued. If you do not qualify, you receive a 100% refund.", href: "/refund-policy/", link: "Read the refund policy" },
     { icon: CreditCard, title: "Secure Payment", description: "All payments are processed securely through encrypted systems to ensure your financial information is protected.", href: "/privacy-policy/", link: "How we protect your data" },
     { icon: Laptop, title: "No Hidden Fees", description: "Upfront, transparent pricing with no surprise charges or recurring fees. One payment covers the complete evaluation.", href: "/pricing/", link: "See pricing" },
   ];
