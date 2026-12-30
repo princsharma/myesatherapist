@@ -65,6 +65,6 @@ export const HOME_FAQS = [
   },
   {
     q: "Does My ESA Therapist provide letters for dorms or university housing?",
-    a: "When applicable under the Fair Housing Act or related housing regulations, ESA documentation issued following a clinical evaluation may be used to request housing accommodations in university or dorm settings.",
+    a: "Yes. My ESA Therapist provides ESA evaluations and, when clinically appropriate, documentation that may be used to request reasonable accommodations in university housing or dorms under applicable housing regulations.",
   },
 ];
