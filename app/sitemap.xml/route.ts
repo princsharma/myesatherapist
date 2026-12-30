@@ -49,6 +49,7 @@ function buildEntries(): SitemapEntry[] {
     { path: "/esa-letter-online/", changefreq: "monthly", priority: 0.9 },
     { path: "/esa-letter-for-housing/", changefreq: "monthly", priority: 0.9 },
     { path: "/esa-letter-for-dog/", changefreq: "monthly", priority: 0.8 },
+    { path: "/esa-letter-for-cat/", changefreq: "monthly", priority: 0.8 },
     { path: "/psd-letter/", changefreq: "monthly", priority: 0.9 },
     { path: "/pricing/", changefreq: "monthly", priority: 0.9 },
     { path: "/esa-letter-renewal/", changefreq: "monthly", priority: 0.8 },

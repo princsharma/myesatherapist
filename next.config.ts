@@ -121,6 +121,7 @@ const nextConfig: NextConfig = {
         destination: "/esa-letter-for-dog/",
         statusCode: 301,
       },
+      ...withSlashVariants("/esa-letter-for-cats", "/esa-letter-for-cat/", 301),
       ...withSlashVariants(
         "/blog/esa-guide/more-than-one-esa",
         "/blog/esa-guide/esa-letter-for-multiple-pets/",

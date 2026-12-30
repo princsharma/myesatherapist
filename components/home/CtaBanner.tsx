@@ -20,6 +20,9 @@ type CtaBannerProps = {
   buttonText?: string;
   buttonHref?: string;
   flushBottom?: boolean;
+  /** Transparent cut-out shown at the bottom right. */
+  image?: string;
+  imageAlt?: string;
 };
 
 export function CtaBanner({
@@ -34,6 +37,8 @@ export function CtaBanner({
   buttonText = "Start Your Evaluation",
   buttonHref = "#how-it-works",
   flushBottom = false,
+  image = "/common/cta-banner-background.webp",
+  imageAlt = "Woman embracing emotional support dog",
 }: CtaBannerProps) {
   void flushBottom;
   return (
@@ -52,8 +57,8 @@ export function CtaBanner({
         >
           <Image
             quality={90}
-            src="/common/cta-banner-background.webp"
-            alt="Woman embracing emotional support dog"
+            src={image}
+            alt={imageAlt}
             fill
             className="object-contain object-right-bottom"
             sizes="620px"
@@ -87,8 +92,8 @@ export function CtaBanner({
         <div className="pointer-events-none relative -mt-4 h-[240px] w-full overflow-hidden rounded-b-[28px] sm:h-[300px] lg:hidden">
           <Image
             quality={90}
-            src="/common/cta-banner-background.webp"
-            alt="Woman embracing emotional support dog"
+            src={image}
+            alt={imageAlt}
             fill
             className="object-contain object-bottom"
             sizes="(max-width: 1023px) 100vw, 1px"
