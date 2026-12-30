@@ -7,6 +7,10 @@ function Glyph({ src, alt }: { src: string; alt: string }) {
   return <Image src={src} alt={alt} width={32} height={32} unoptimized />;
 }
 
+export type IconItem = { icon: string; title: string; description: string };
+export type Breed = { image?: string; /** Licence credit, shown when hovering the photo. */ imageCredit?: string; name: string; text: string; tags: string[] };
+type IconSectionProps = { title?: string; description?: string; items?: IconItem[] };
+
 function SectionIntro({ title, description }: { title: string; description: string }) {
   return (
     <div className="mx-auto flex max-w-[1062px] flex-col items-center gap-4 text-center">
@@ -51,20 +55,24 @@ const WHY = [
     icon: "/esa-dogs/icon-secure.svg",
     title: "No Unnecessary Add-ons",
     description:
-      "You don’t need to purchase registrations, vests, or certificates to get ESA letter for dog. Only relevant documentation issued by a state-licensed mental health professional matters.",
+      "We don’t sell extra add-ons like registrations or certificates that provide no legal value. Only a relevant ESA letter for a dog is issued after proper evaluation by a state-licensed mental health professional.",
   },
 ];
 
-export function EsaDogsWhy() {
+export function EsaDogsWhy({
+  title = "Why Choose My ESA Therapist?",
+  description = "Get personalized ESA evaluations, connect with state-licensed professionals, and enjoy convenient online consultations throughout the process.",
+  items = WHY,
+}: IconSectionProps = {}) {
   return (
     <section className="bg-background px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
       <div className="mx-auto flex max-w-[1283px] flex-col gap-16">
         <SectionIntro
-          title="Why Choose My ESA Therapist?"
-          description="Your ESA letter for emotional support dog request receives individual attention from a licensed professional. Each step is handled with care and confidentiality."
+          title={title}
+          description={description}
         />
         <div className="grid gap-x-6 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
-          {WHY.map((item) => (
+          {items.map((item) => (
             <article key={item.title} className="relative">
               <div className="absolute inset-x-0 top-0 h-[234px] rounded-[20px] bg-accent shadow-[0px_2px_4px_rgba(0,0,0,0.15)]" aria-hidden="true" />
               <div className="relative mt-2 flex min-h-[228px] flex-col items-center rounded-[20px] bg-white px-8 pb-8 pt-14 text-center shadow-[0px_1px_4px_rgba(0,0,0,0.15)]">
@@ -133,16 +141,20 @@ const BENEFITS = [
   },
 ];
 
-export function EsaDogsBenefits() {
+export function EsaDogsBenefits({
+  title = "Benefits of Having an Emotional Support Dog",
+  description = "An emotional support dog can not only offer company, but also provide comfort and bring a sense of connection to everyday life.",
+  items = BENEFITS,
+}: IconSectionProps = {}) {
   return (
     <section className="bg-white">
       <div className="mx-auto flex max-w-[1281px] flex-col gap-12 px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
         <SectionIntro
-          title="Benefits of Having an Emotional Support Dog"
-          description="An emotional support dog can not only offer company, but also provide comfort and bring a sense of connection to everyday life."
+          title={title}
+          description={description}
         />
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {BENEFITS.map((item) => (
+          {items.map((item) => (
             <article key={item.title} className="flex min-h-[300px] flex-col items-center rounded-[20px] border border-[#E7E1D8] bg-white px-6 py-8 text-center shadow-[0px_1px_4px_rgba(0,0,0,0.06)]">
               <span className="flex size-16 items-center justify-center rounded-full bg-[#F6F1E8]">
                 <Glyph src={item.icon} alt={item.title} />
@@ -217,7 +229,7 @@ export function EsaDogsConditions() {
   );
 }
 
-function IconRow({
+export function IconRow({
   title,
   description,
   items,
@@ -225,7 +237,7 @@ function IconRow({
 }: {
   title: string;
   description: string;
-  items: { icon: string; title: string; description: string }[];
+  items: IconItem[];
   tone?: "white" | "cream";
 }) {
   return (
@@ -311,7 +323,7 @@ export function EsaDogsComparison() {
     <section className="bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
       <div className="mx-auto flex max-w-[1210px] flex-col items-center gap-12">
         <SectionIntro
-          title="Compared Emotional Support Dogs, Service Animals & Regular Pets"
+          title="Comparing Emotional Support Dogs, Service Animals & Regular Pets"
           description="Understand how emotional support dogs, service animals, and regular pets differ in their purpose, documentation, and legal protections"
         />
         <div className="w-full overflow-x-auto rounded-[24px] bg-background px-4 py-6 sm:px-8">
@@ -351,33 +363,41 @@ export function EsaDogsComparison() {
   );
 }
 
-const BREEDS = [
-  { image: "/esa-dogs/breed-labrador.webp", name: "Labrador Retriever", text: "Gentle, patient, and eager to bond. A classic choice for emotional support.", tags: ["Friendly", "Large", "Loyal"] },
-  { image: "/esa-dogs/breed-golden.webp", name: "Golden Retriever", text: "Warm and intuitive, known for sensing and responding to their owner's mood.", tags: ["Gentle", "Large", "Affection"] },
-  { image: "/esa-dogs/breed-cavalier.webp", name: "Cavalier King Charles Spaniel", text: "Born companions who love cuddles and adapt well to apartment living.", tags: ["Cuddly", "Small", "Friendly"] },
-  { image: "/esa-dogs/breed-poodle.webp", name: "Poodle", text: "Smart, calm, and low-shedding. Great for allergy-prone owners.", tags: ["Intelligent", "Toy–Standard", "Hypoallergenic"] },
-  { image: "/esa-dogs/breed-pug.webp", name: "Pug", text: "Playful and clingy, a comforting lap companion with a big personality.", tags: ["Playful", "Small", "Low exercise"] },
-  { image: "/esa-dogs/breed-greyhound.webp", name: "Greyhound", text: "Surprisingly calm and quiet indoors. A gentle, low-key companion.", tags: ["Calm", "Large", "Quiet"] },
-  { image: "/esa-dogs/breed-frenchie.webp", name: "French Bulldog", text: "Easygoing, quiet, and affectionate. Ideal for small homes.", tags: ["Easygoing", "Small", "Loving"] },
-  { image: "/esa-dogs/breed-corgi.webp", name: "Pembroke Welsh Corgi", text: "Cheerful and loyal, lifting your mood with constant energy and humor.", tags: ["Cheerful", "Medium", "Loyal"] },
-  { image: "/esa-dogs/breed-bichon.webp", name: "Bichon Frisé", text: "Happy, gentle, and social. Low-shedding and easy to love.", tags: ["Happy", "Small", "Allergic"] },
+// Breed photos are cropped from Unsplash (Unsplash License), in order: 5l88_7v6Ayo, rFao8fcvTdY,
+// 8rdX9FraXug, rkEJ0JuevBg, 9fV3DBIrp94, XjV9D7wOEXs, jVOkrxUSzAQ, 3cMzkE-hRaA, ej9CT_iv1s0.
+const BREEDS: Breed[] = [
+  { image: "/esa-dogs/breed-labrador-sitting.webp", name: "Labrador Retriever", text: "Gentle, patient, and eager to bond. A classic choice for emotional support.", tags: ["Friendly", "Large", "Loyal"] },
+  { image: "/esa-dogs/breed-golden-retriever.webp", name: "Golden Retriever", text: "Warm and intuitive, known for sensing and responding to their owner's mood.", tags: ["Gentle", "Large", "Affection"] },
+  { image: "/esa-dogs/breed-cavalier-spaniel.webp", name: "Cavalier King Charles Spaniel", text: "Born companions who love cuddles and adapt well to apartment living.", tags: ["Cuddly", "Small", "Friendly"] },
+  { image: "/esa-dogs/breed-toy-poodle.webp", name: "Poodle", text: "Smart, calm, and low-shedding. Great for allergy-prone owners.", tags: ["Intelligent", "Toy–Standard", "Hypoallergenic"] },
+  { image: "/esa-dogs/breed-fawn-pug.webp", name: "Pug", text: "Playful and clingy, a comforting lap companion with a big personality.", tags: ["Playful", "Small", "Low exercise"] },
+  { image: "/esa-dogs/breed-black-greyhound.webp", name: "Greyhound", text: "Surprisingly calm and quiet indoors. A gentle, low-key companion.", tags: ["Calm", "Large", "Quiet"] },
+  { image: "/esa-dogs/breed-french-bulldog.webp", name: "French Bulldog", text: "Easygoing, quiet, and affectionate. Ideal for small homes.", tags: ["Easygoing", "Small", "Loving"] },
+  { image: "/esa-dogs/breed-welsh-corgi.webp", name: "Pembroke Welsh Corgi", text: "Cheerful and loyal, lifting your mood with constant energy and humor.", tags: ["Cheerful", "Medium", "Loyal"] },
+  { image: "/esa-dogs/breed-bichon-frise.webp", name: "Bichon Frisé", text: "Happy, gentle, and social. Low-shedding and easy to love.", tags: ["Happy", "Small", "Cheerful"] },
 ];
 
-export function EsaDogsBreeds() {
+export function EsaDogsBreeds({
+  title = "Top Emotional Support Dog Breeds",
+  description = "There is no single breed or size that makes the perfect emotional support dog. Some breeds are especially popular for their calm, affectionate, and gentle temperaments.",
+  breeds = BREEDS,
+}: { title?: string; description?: string; breeds?: Breed[] } = {}) {
   return (
     <section className="bg-background px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
       <div className="mx-auto flex max-w-[1280px] flex-col gap-12">
         <SectionIntro
-          title="Top Emotional Support Dog Breeds"
-          description="There is no single breed or size that makes the perfect emotional support dog. Some breeds are especially popular for their calm, affectionate, and gentle temperaments."
+          title={title}
+          description={description}
         />
         <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
-          {BREEDS.map((breed) => (
-            <article key={breed.name} className="flex min-h-[284px] overflow-hidden rounded-[30px] bg-white shadow-[0px_1px_4px_rgba(0,0,0,0.08)]">
-              <div className="relative w-[134px] shrink-0">
-                <Image src={breed.image} alt={breed.name} fill quality={85} sizes="134px" className="object-cover" />
-              </div>
-              <div className="flex flex-col justify-center gap-3 px-5 py-6">
+          {breeds.map((breed) => (
+            <article key={breed.name} className={`flex overflow-hidden rounded-[30px] bg-white shadow-[0px_1px_4px_rgba(0,0,0,0.08)] ${breed.image ? "min-h-[284px]" : ""}`}>
+              {breed.image && (
+                <div className="relative w-[134px] shrink-0">
+                  <Image src={breed.image} alt={breed.name} title={breed.imageCredit} fill quality={85} sizes="134px" className="object-cover" />
+                </div>
+              )}
+              <div className={`flex flex-col gap-3 px-5 py-6 ${breed.image ? "justify-center" : ""}`}>
                 <h3 className="heading-h3 text-primary">{breed.name}</h3>
                 <p className="body text-body-text">{breed.text}</p>
                 <ul className="flex flex-wrap gap-1">
@@ -392,6 +412,17 @@ export function EsaDogsBreeds() {
           ))}
         </div>
       </div>
+    </section>
+  );
+}
+
+/** Disclaimer note shown below the closing banner on the dog and cat letter pages. */
+export function EsaLetterDisclaimer() {
+  return (
+    <section className="bg-background px-4 pb-12 sm:px-6 lg:px-8 lg:pb-16">
+      <p className="body mx-auto max-w-[1280px] text-center text-[18px]! leading-7! text-body-text">
+        <strong className="font-bold text-primary">Disclaimer:</strong> This content is for informational purposes only and does not replace care from a licensed professional. If you are in crisis, call or text 988.
+      </p>
     </section>
   );
 }
