@@ -42,6 +42,9 @@ export function VideoTestimonialStory({ story }: { story: VideoTestimonial }) {
   const related = getRelatedVideoTestimonials(story.slug);
   const first = givenName(story.name);
 
+  // Without a quote there is no h2 above these cards, so they step up a level to keep the order.
+  const PointHeading = story.quote ? "h3" : "h2";
+
   return (
     <article>
       <section className="relative overflow-hidden bg-background">
@@ -122,7 +125,7 @@ export function VideoTestimonialStory({ story }: { story: VideoTestimonial }) {
           <ul className={`${story.quote ? "mt-5 " : ""}grid grid-cols-1 gap-4 md:grid-cols-3`}>
             {TRUST_POINTS.map((point) => (
               <li key={point.title} className="rounded-[24px] bg-background p-5 sm:p-6">
-                <h3 className="font-sans text-lg font-bold text-primary">{point.title}</h3>
+                <PointHeading className="font-sans text-lg font-bold text-primary">{point.title}</PointHeading>
                 <p className="mt-2 font-sans text-base leading-6 text-body-text">{point.text}</p>
               </li>
             ))}
