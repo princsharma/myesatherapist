@@ -49,8 +49,8 @@ export function EsaHousingLaws() {
         <div className="w-full grid grid-cols-1 lg:grid-cols-3 gap-6">
           {CARDS.map((card) => (
             <article key={card.title} className="flex flex-col gap-4 rounded-[24px] border-t-[8px] border-accent bg-background px-6 pt-6 pb-8 shadow-[0px_2px_4px_rgba(0,0,0,0.1)]">
-              <span className="flex size-[60px] items-center justify-center rounded-full bg-white shadow-[0px_1.89px_3.78px_rgba(0,0,0,0.25)]">
-                <Image src={card.icon} alt="" width={30} height={30} unoptimized className="size-[30px] object-contain" />
+              <span aria-hidden className="flex size-[60px] items-center justify-center rounded-full bg-white shadow-[0px_1.89px_3.78px_rgba(0,0,0,0.25)]">
+                <Image src={card.icon} alt={`${card.title} icon`} width={30} height={30} unoptimized className="size-[30px] object-contain" />
               </span>
               <h3 className="heading-h3 text-primary">{card.title}</h3>
               <p className="body text-body-text">{card.text}</p>
