@@ -7,7 +7,7 @@ const cards = [
     icon: "/esa-icons/icon-22.svg",
     title: "Refund Policy",
     description:
-      "Your card is charged when you book. A refund is issued if the evaluation cannot be completed. A completed evaluation is non-refundable.",
+      "Your card is authorized when you book. You are charged only if an ESA letter is issued. If you do not qualify, you receive a 100% refund.",
   },
   {
     icon: "/esa-icons/icon-14.svg",

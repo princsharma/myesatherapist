@@ -45,8 +45,8 @@ const defaultFaqs: FaqItem[] = [
   },
   {
     num: "06.",
-    q: "What if I don't qualify for an ESA?",
-    a: "Your card is charged when you book. If the evaluation cannot be completed, you receive a full refund. A completed evaluation is non-refundable, whether or not a letter is issued.",
+    q: "What if I don’t qualify for an ESA letter?",
+    a: "You are charged nothing if you do not qualify for an ESA letter. Your card is authorized when you book your appointment to confirm your payment method. You are charged only if an ESA letter is issued. If you do not qualify for an ESA letter, you receive a 100% refund.",
   },
 ];
 

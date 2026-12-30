@@ -290,7 +290,7 @@ export const aboutUsSchema = {
           "name": "What happens if a refund is needed?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "If a licensed mental health professional determines an ESA letter is not clinically appropriate, a refund may be provided according to the platform's refund policy."
+            "text": "You are charged nothing if you do not qualify for an ESA letter. Your card is authorized when you book your appointment to confirm your payment method. You are charged only if an ESA letter is issued. If you do not qualify for an ESA letter, you receive a 100% refund."
           }
         },
         {

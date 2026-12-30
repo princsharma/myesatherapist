@@ -16,8 +16,8 @@ export const HOME_FAQS = [
     a: "Under the Fair Housing Act, individuals with disabilities may request a reasonable accommodation to keep an assistance animal when the animal is needed because of their disability. When the disability or disability-related need is not readily apparent, reliable documentation from a healthcare professional may help support the request.",
   },
   {
-    q: "What if I don't qualify for an ESA?",
-    a: "We offer a 100% money-back satisfaction guarantee. If our licensed mental health professional evaluates your case and determines that an ESA is not clinically appropriate for your situation, you will receive a full refund.",
+    q: "What if I don’t qualify for an ESA letter?",
+    a: "You are charged nothing if you do not qualify for an ESA letter. Your card is authorized when you book your appointment to confirm your payment method. You are charged only if an ESA letter is issued. If you do not qualify for an ESA letter, you receive a 100% refund.",
   },
   {
     q: "Does My ESA Therapist comply with HUD and Fair Housing Act guidelines?",
