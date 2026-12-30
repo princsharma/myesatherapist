@@ -282,7 +282,7 @@ export const BLOG_POSTS: BlogArticle[] = [
     },
     publishDate: "June 19, 2026",
     lastUpdated: "June 19, 2026",
-    cardImage: "/blog-images/how-to-verify-if-an-esa-letter-is-legitimate-a-landlord-and-tenant-checklist-esa-guide/tenant-sharing-esa-letter-with-property-manager.webp",
+    cardImage: "/blog-images/how-to-verify-if-an-esa-letter-is-legitimate-a-landlord-and-tenant-checklist-esa-guide/two-people-reviewing-documents.webp",
     heroImageMobile: "/hero-image-for-mobile-all.webp",
     heroImageTablet: "/blogs/blog-hero-section-tablet.webp",
     heroImageDesktop: "/blogs/blog-hero-section.webp",
@@ -580,7 +580,7 @@ export const BLOG_POSTS: BlogArticle[] = [
     },
     publishDate: "July 22, 2026",
     lastUpdated: "August 17, 2026",
-    cardImage: "/blog-images/does-esa-registration-actually-mean-anything/woman-reviewing-esa-registry-site-with-cat.webp",
+    cardImage: "/blog-images/does-esa-registration-actually-mean-anything/woman-on-tablet-beside-orange-cat.webp",
     heroImageMobile: "/hero-image-for-mobile-all.webp",
     heroImageTablet: "/blogs/blog-hero-section-tablet.webp",
     heroImageDesktop: "/blogs/blog-hero-section.webp",
@@ -590,8 +590,8 @@ export const BLOG_POSTS: BlogArticle[] = [
       "Unlike what many websites suggest, there is no official federal ESA registry in the United States, and registering your animal with one of these sites does not grant any legal rights. This guide explains what ESA registration actually entails, why it’s necessary, what landlords really look for, and how to save money by avoiding services that have little to no legal value.",
     ],
     introImage: {
-      src: "/blog-images/does-esa-registration-actually-mean-anything/woman-reviewing-esa-registry-site-with-cat.webp",
-      alt: "Woman at her kitchen table reviewing an online ESA registration offer on her laptop, her cat beside her",
+      src: "/blog-images/does-esa-registration-actually-mean-anything/woman-on-tablet-beside-orange-cat.webp",
+      alt: "Woman using a tablet on a bed with an orange cat beside her",
     },
     tocItems: [
       {
@@ -955,7 +955,7 @@ export const BLOG_POSTS: BlogArticle[] = [
     publishDate: "July 27, 2026",
     lastUpdated: "July 30, 2026",
     cardImage:
-      "/blog-images/esa-for-children-and-minors-how-it-works-and-who-signs-the-letter/parent-and-child-with-family-dog.webp",
+      "/blog-images/esa-for-children-and-minors-how-it-works-and-who-signs-the-letter/boy-sitting-with-samoyed.webp",
     heroImageMobile: "/hero-image-for-mobile-all.webp",
     heroImageTablet: "/blogs/blog-hero-section-tablet.webp",
     heroImageDesktop: "/blogs/blog-hero-section.webp",
@@ -966,8 +966,8 @@ export const BLOG_POSTS: BlogArticle[] = [
       "Understanding how ESA eligibility works for children can help families make informed decisions while avoiding common misconceptions about ESA rights, school accommodations, and housing protections.",
     ],
     introImage: {
-      src: "/blog-images/esa-for-children-and-minors-how-it-works-and-who-signs-the-letter/parent-and-child-with-family-dog.webp",
-      alt: "Mother and son sitting on the living room rug while the boy gently pets their golden retriever",
+      src: "/blog-images/esa-for-children-and-minors-how-it-works-and-who-signs-the-letter/boy-sitting-with-samoyed.webp",
+      alt: "Young boy sitting next to a white Samoyed dog",
       width: 1600,
       height: 1063,
     },
@@ -1060,8 +1060,8 @@ export const BLOG_POSTS: BlogArticle[] = [
           },
         ],
         bannerImage: {
-          src: "/blog-images/esa-for-children-and-minors-how-it-works-and-who-signs-the-letter/parent-on-telehealth-call-while-child-pets-dog.webp",
-          alt: "Father on a telehealth call taking notes while his daughter pets the family dog in the background",
+          src: "/blog-images/esa-for-children-and-minors-how-it-works-and-who-signs-the-letter/professional-listening-to-client.webp",
+          alt: "Professional in glasses talking with a client in an office",
         },
         bannerPosition: "bottom",
       },
@@ -1219,8 +1219,8 @@ export const BLOG_POSTS: BlogArticle[] = [
           },
         ],
         bannerImage: {
-          src: "/blog-images/esa-for-children-and-minors-how-it-works-and-who-signs-the-letter/mother-talking-with-daughter-beside-dog.webp",
-          alt: "Mother talking gently with her daughter on the sofa, their small dog resting on the girl’s knee",
+          src: "/blog-images/esa-for-children-and-minors-how-it-works-and-who-signs-the-letter/girl-on-sofa-holding-white-puppy.webp",
+          alt: "Girl in a pink jacket sitting on a sofa with a small white dog",
         },
         bannerPosition: "bottom",
       },
@@ -1298,7 +1298,7 @@ export const BLOG_POSTS: BlogArticle[] = [
     },
     publishDate: "July 30, 2026",
     lastUpdated: "August 17, 2026",
-    cardImage: "/blog-images/esa-letter-sample-what-a-legitimate-esa-letter-looks-like/reading-esa-letter-on-letterhead.webp",
+    cardImage: "/blog-images/esa-letter-sample-what-a-legitimate-esa-letter-looks-like/hand-signing-a-document.webp",
     heroImageMobile: "/hero-image-for-mobile-all.webp",
     heroImageTablet: "/blogs/blog-hero-section-tablet.webp",
     heroImageDesktop: "/blogs/blog-hero-section.webp",
@@ -1565,7 +1565,7 @@ export const BLOG_POSTS: BlogArticle[] = [
     publishDate: "June 09, 2026",
     lastUpdated: "June 09, 2026",
     cardImage:
-      "/blog-images/hud-esa-guidance-2026-what-changed-for-emotional-support-animal-housing/couple-unpacking-rental-apartment-with-beagle.webp",
+      "/blog-images/hud-esa-guidance-2026-what-changed-for-emotional-support-animal-housing/couple-carrying-moving-boxes.webp",
     heroImageMobile: "/hero-image-for-mobile-all.webp",
     heroImageTablet: "/blogs/blog-hero-section-tablet.webp",
     heroImageDesktop: "/blogs/blog-hero-section.webp",
@@ -1650,8 +1650,8 @@ export const BLOG_POSTS: BlogArticle[] = [
           "Because enforcement standards may now differ more significantly across jurisdictions, tenants may need stronger documentation supporting both their disability-related need for accommodation and an understanding of the protections available under their state’s housing laws.",
         ],
         bannerImage: {
-          src: "/blog-images/hud-esa-guidance-2026-what-changed-for-emotional-support-animal-housing/couple-unpacking-rental-apartment-with-beagle.webp",
-          alt: "Couple unpacking boxes in their newly rented apartment while their beagle explores",
+          src: "/blog-images/hud-esa-guidance-2026-what-changed-for-emotional-support-animal-housing/couple-carrying-moving-boxes.webp",
+          alt: "Couple carrying a moving box and a plant into a new home",
           caption:
             "Housing accommodations can help ESA owners live with the animal that supports their emotional well-being.",
         },
@@ -1819,7 +1819,7 @@ export const BLOG_POSTS: BlogArticle[] = [
     publishDate: "May 27, 2026",
     lastUpdated: "August 17, 2026",
     cardImage:
-      "/blog-images/can-landlords-reject-emotional-support-animals-here-s-the-truth/tenant-talking-with-landlord-with-small-dog.webp",
+      "/blog-images/can-landlords-reject-emotional-support-animals-here-s-the-truth/man-hugging-dog-by-the-river.webp",
     heroImageMobile: "/hero-image-for-mobile-all.webp",
     heroImageTablet: "/blogs/blog-hero-section-tablet.webp",
     heroImageDesktop: "/blogs/blog-hero-section.webp",
@@ -1916,8 +1916,8 @@ export const BLOG_POSTS: BlogArticle[] = [
           "This means a denial based on an untrained ESA is no longer treated as a federal violation by HUD, though state fair housing laws may still apply separately",
         ],
         bannerImage: {
-          src: "/blog-images/can-landlords-reject-emotional-support-animals-here-s-the-truth/tenant-talking-with-landlord-with-small-dog.webp",
-          alt: "Tenant talking with his landlord at the apartment door, his small terrier mix by his feet",
+          src: "/blog-images/can-landlords-reject-emotional-support-animals-here-s-the-truth/man-hugging-dog-by-the-river.webp",
+          alt: "Man holding his black and tan dog on a riverside walkway",
           caption: "Emotional support animals help create a sense of calm, security, and connection.",
         },
         bannerPosition: "bottom",
@@ -2021,7 +2021,7 @@ export const BLOG_POSTS: BlogArticle[] = [
     publishDate: "May 14, 2026",
     lastUpdated: "August 17, 2026",
     cardImage:
-      "/blog-images/what-is-an-emotional-support-animal-everything-you-need-to-know/man-reading-with-cat-and-dog-on-sofa.webp",
+      "/blog-images/what-is-an-emotional-support-animal-everything-you-need-to-know/man-drinking-coffee-beside-cat.webp",
     heroImageMobile: "/hero-image-for-mobile-all.webp",
     heroImageTablet: "/blogs/blog-hero-section-tablet.webp",
     heroImageDesktop: "/blogs/blog-hero-section.webp",
@@ -2158,8 +2158,8 @@ export const BLOG_POSTS: BlogArticle[] = [
           },
         ],
         bannerImage: {
-          src: "/blog-images/what-is-an-emotional-support-animal-everything-you-need-to-know/man-reading-with-cat-and-dog-on-sofa.webp",
-          alt: "Man reading on the sofa with his cat on his lap and his dog dozing beside him",
+          src: "/blog-images/what-is-an-emotional-support-animal-everything-you-need-to-know/man-drinking-coffee-beside-cat.webp",
+          alt: "Man in a plaid shirt drinking coffee on a sofa beside a tabby cat",
           caption:
             "The bond between humans and emotional support animals provides powerful therapeutic benefits",
         },
@@ -2450,7 +2450,7 @@ export const BLOG_POSTS: BlogArticle[] = [
   },
   "publishDate": "July 10, 2026",
   "lastUpdated": "July 10, 2026",
-  "cardImage": "/blog-images/which-dsm-5-conditions-qualify-for-an-esa-a-condition-by-condition-guide/woman-journaling-with-dog-resting-on-knee.webp",
+  "cardImage": "/blog-images/which-dsm-5-conditions-qualify-for-an-esa-a-condition-by-condition-guide/woman-writing-in-notebook-beside-dog.webp",
   "heroImageMobile": "/hero-image-for-mobile-all.webp",
   "heroImageTablet": "/blogs/blog-hero-section-tablet.webp",
   "heroImageDesktop": "/blogs/blog-hero-section.webp",
@@ -2463,8 +2463,8 @@ export const BLOG_POSTS: BlogArticle[] = [
     "An ESA is more than just a pet. It is an animal recommended by a licensed mental health professional to provide emotional support related to a person’s mental health condition. Unlike service animals, ESAs don’t require specialized training, but their presence can significantly improve an individual’s daily functioning and emotional stability."
   ],
   "introImage": {
-    "src": "/blog-images/which-dsm-5-conditions-qualify-for-an-esa-a-condition-by-condition-guide/woman-journaling-with-dog-resting-on-knee.webp",
-    "alt": "Woman writing in a journal on the sofa while her dog rests its head on her knee",
+    "src": "/blog-images/which-dsm-5-conditions-qualify-for-an-esa-a-condition-by-condition-guide/woman-writing-in-notebook-beside-dog.webp",
+    "alt": "Woman writing in a notebook with a small black and white dog beside her",
     "width": 1600,
     "height": 1063
   },
@@ -2665,7 +2665,7 @@ export const BLOG_POSTS: BlogArticle[] = [
   },
   "publishDate": "August 26, 2026",
   "lastUpdated": "August 26, 2026",
-  "cardImage": "/images/blog/esa-for-anxiety/woman-breathing-calmly-with-black-labrador.webp",
+  "cardImage": "/images/blog/esa-for-anxiety/woman-hugging-golden-retriever.webp",
   "heroImageMobile": "/hero-image-for-mobile-all.webp",
   "heroImageTablet": "/blogs/blog-hero-section-tablet.webp",
   "heroImageDesktop": "/blogs/blog-hero-section.webp",
@@ -2679,8 +2679,8 @@ export const BLOG_POSTS: BlogArticle[] = [
     "Having anxiety just by itself, though, does not automatically qualify someone for an ESA. Whether the animal offers support linked to a diagnosed mental health need and a professional assessment will help to determine an individual’s qualification for an ESA."
   ],
   "introImage": {
-    "src": "/images/blog/esa-for-anxiety/woman-breathing-calmly-with-black-labrador.webp",
-    "alt": "Woman sitting against the sofa with her eyes closed, one hand resting on her black Labrador",
+    "src": "/images/blog/esa-for-anxiety/woman-hugging-golden-retriever.webp",
+    "alt": "Woman in a yellow t-shirt hugging a golden retriever on a sofa",
     "width": 1600,
     "height": 1063
   },
@@ -2804,7 +2804,7 @@ export const BLOG_POSTS: BlogArticle[] = [
     {
       "id": "choosing-esa",
       "title": "How to Choose an ESA for Anxiety Support",
-        bannerImage: {"src":"/images/blog/esa-for-anxiety/meeting-a-calm-shelter-dog.webp","alt":"Man kneeling to meet a calm adult dog in an animal shelter meeting room"},
+        bannerImage: {"src":"/images/blog/esa-for-anxiety/hand-petting-brindle-dog.webp","alt":"Hand stroking the chin of a brindle dog"},
         bannerPosition: "bottom",
       "paragraphs": [
         "Choosing an emotional support animal should not depend on the size, breed, or color of the animal. The right choice depends on the person’s lifestyle, emotional connection, and ability to provide proper care.",
@@ -2890,7 +2890,7 @@ export const BLOG_POSTS: BlogArticle[] = [
   },
   "publishDate": "September 11, 2026",
   "lastUpdated": "September 11, 2026",
-  "cardImage": "/blog-images/8-basic-obedience-commands-every-esa-should-know/teaching-dog-to-sit-with-treat.webp",
+  "cardImage": "/blog-images/8-basic-obedience-commands-every-esa-should-know/puppy-lying-down-for-a-treat.webp",
   "heroImageMobile": "/hero-image-for-mobile-all.webp",
   "heroImageTablet": "/blogs/blog-hero-section-tablet.webp",
   "heroImageDesktop": "/blogs/blog-hero-section.webp",
@@ -3085,7 +3085,7 @@ export const BLOG_POSTS: BlogArticle[] = [
   },
   "publishDate": "October 13, 2026",
   "lastUpdated": "October 13, 2026",
-  "cardImage": "/blog-images/esa-for-depression/man-by-window-with-golden-retriever.webp",
+  "cardImage": "/blog-images/esa-for-depression/man-hugging-golden-dog.webp",
   "heroImageMobile": "/hero-image-for-mobile-all.webp",
   "heroImageTablet": "/blogs/blog-hero-section-tablet.webp",
   "heroImageDesktop": "/blogs/blog-hero-section.webp",
@@ -3141,8 +3141,8 @@ export const BLOG_POSTS: BlogArticle[] = [
         "According to the National Institute of Mental Health (NIMH), depression can interfere with everyday activities, relationships, and work. It can also make it harder to maintain personal hygiene, manage household responsibilities, or stay connected with others. The severity of these effects varies from person to person, and symptoms may last for weeks or longer."
       ],
       "bannerImage": {
-        "src": "/blog-images/esa-for-depression/man-by-window-with-golden-retriever.webp",
-        "alt": "Man sitting by a window with a morning coffee, his golden retriever leaning against him",
+        "src": "/blog-images/esa-for-depression/man-hugging-golden-dog.webp",
+        "alt": "Man hugging a golden dog outdoors",
         "width": 1600,
         "height": 1063
       },
@@ -3323,7 +3323,7 @@ export const BLOG_POSTS: BlogArticle[] = [
   },
   publishDate: "September 30, 2026",
   lastUpdated: "September 30, 2026",
-  cardImage: "/blog-images/esa-for-ptsd/man-resting-with-shepherd-mix-on-couch.webp",
+  cardImage: "/blog-images/esa-for-ptsd/man-hugging-black-puppy.webp",
   heroImageMobile: "/hero-image-for-mobile-all.webp",
   heroImageTablet: "/blogs/blog-hero-section-tablet.webp",
   heroImageDesktop: "/blogs/blog-hero-section.webp",
@@ -3337,8 +3337,8 @@ export const BLOG_POSTS: BlogArticle[] = [
     "A licensed mental health professional must make the decision through an independent, clinical assessment. Understanding this process can help you know what to expect before requesting an ESA letter."
   ],
   introImage: {
-    src: "/blog-images/esa-for-ptsd/man-resting-with-shepherd-mix-on-couch.webp",
-    alt: "Man resting on the couch in the evening with his shepherd mix’s head on his lap",
+    src: "/blog-images/esa-for-ptsd/man-hugging-black-puppy.webp",
+    alt: "Man in a brown jacket hugging a small black dog",
     width: 1600,
     height: 1063,
     fullWidth: true
@@ -3553,7 +3553,7 @@ export const BLOG_POSTS: BlogArticle[] = [
     },
     publishDate: "October 05, 2026",
     lastUpdated: "October 16, 2026",
-    cardImage: "/blog-images/how-to-prepare-your-esa-for-rental-housing/apartment-walkthrough-with-corgi.webp",
+    cardImage: "/blog-images/how-to-prepare-your-esa-for-rental-housing/dachshund-in-moving-box.webp",
     heroImageMobile: "/hero-image-for-mobile-all.webp",
     heroImageTablet: "/blogs/blog-hero-section-tablet.webp",
     heroImageDesktop: "/blogs/blog-hero-section.webp",
@@ -3567,8 +3567,8 @@ export const BLOG_POSTS: BlogArticle[] = [
       "Before moving day, focus on a few practical areas: house-training, barking, leash manners, being comfortable around strangers and other animals, and adjusting to being alone in a new home. At the same time, make sure your [housing documentation is ready](/esa-letter-for-housing/) and understand your responsibilities as a tenant."
     ],
     introImage: {
-      src: "/blog-images/how-to-prepare-your-esa-for-rental-housing/apartment-walkthrough-with-corgi.webp",
-      alt: "Renter doing an apartment walkthrough with a property manager, her corgi on a loose leash",
+      src: "/blog-images/how-to-prepare-your-esa-for-rental-housing/dachshund-in-moving-box.webp",
+      alt: "Black and tan dachshund standing in a cardboard moving box",
       width: 1600,
       height: 1063,
       fullWidth: true
@@ -3767,7 +3767,7 @@ export const BLOG_POSTS: BlogArticle[] = [
     },
     publishDate: "October 12, 2026",
     lastUpdated: "October 16, 2026",
-    cardImage: "/blog-images/esa-training-myths/loose-leash-practice-in-apartment-hallway.webp",
+    cardImage: "/blog-images/esa-training-myths/golden-retriever-walking-on-leash.webp",
     heroImageMobile: "/hero-image-for-mobile-all.webp",
     heroImageTablet: "/blogs/blog-hero-section-tablet.webp",
     heroImageDesktop: "/blogs/blog-hero-section.webp",
@@ -3780,8 +3780,8 @@ export const BLOG_POSTS: BlogArticle[] = [
       "With the rise in online ESA information, misleading claims about ESA training and certifications have made it even more difficult for ESA owners to understand the actual legal responsibilities. Knowing what the law actually requires can help ESA owners make informed decisions about their support animals and housing rights."
     ],
     introImage: {
-      src: "/blog-images/esa-training-myths/loose-leash-practice-in-apartment-hallway.webp",
-      alt: "Woman practicing loose-leash walking with her dog in an apartment hallway",
+      src: "/blog-images/esa-training-myths/golden-retriever-walking-on-leash.webp",
+      alt: "Golden retriever walking on a leash along a sidewalk",
       width: 1600,
       height: 1063,
       fullWidth: true

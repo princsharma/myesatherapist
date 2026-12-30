@@ -1,0 +1,51 @@
+# Blog photo sources
+
+Real photos used on blog cards and in articles, all under the [Unsplash License](https://unsplash.com/license) (free for commercial use, no credit required).
+
+| File in `public/` | Source |
+|---|---|
+| `/blog-images/30-day-esa-letter-rule/blank-monthly-calendar-on-desk.webp` | https://unsplash.com/photos/oWpartNqAnM |
+| `/blog-images/8-basic-obedience-commands-every-esa-should-know/puppy-lying-down-for-a-treat.webp` | https://unsplash.com/photos/nWKMtmbpxQs |
+| `/blog-images/are-online-esa-letters-legit/woman-on-laptop-with-beagle-on-sofa.webp` | https://unsplash.com/photos/JhJyZL0KZw0 |
+| `/blog-images/can-landlord-contact-therapist-verify-esa-letter/woman-on-phone-at-laptop.webp` | https://unsplash.com/photos/vbd1ONgbZlY |
+| `/blog-images/can-landlords-reject-emotional-support-animals-here-s-the-truth/man-hugging-dog-by-the-river.webp` | https://unsplash.com/photos/nPRK_w6tcQ4 |
+| `/blog-images/does-esa-registration-actually-mean-anything/woman-on-tablet-beside-orange-cat.webp` | https://unsplash.com/photos/RgPQNvoIcdg |
+| `/blog-images/emotional-support-cat-training/kitten-on-a-scratching-post.webp` | https://unsplash.com/photos/TKugnnBlwkg |
+| `/blog-images/esa-evaluation-questions/woman-waving-on-video-call.webp` | https://unsplash.com/photos/DHrmBvaey5g |
+| `/blog-images/esa-evaluation-questions/man-on-sofa-with-two-dogs-and-laptop.webp` | https://unsplash.com/photos/jzV-7FveWkc |
+| `/blog-images/esa-for-adhd/man-at-desk-petting-brown-dog.webp` | https://unsplash.com/photos/JmmXKlJ8MKQ |
+| `/blog-images/esa-for-bipolar-disorder/person-resting-with-orange-cat.webp` | https://unsplash.com/photos/JIMOf3JHV-M |
+| `/blog-images/esa-for-children-and-minors-how-it-works-and-who-signs-the-letter/girl-on-sofa-holding-white-puppy.webp` | https://unsplash.com/photos/BFGbGa_2YBU |
+| `/blog-images/esa-for-children-and-minors-how-it-works-and-who-signs-the-letter/boy-sitting-with-samoyed.webp` | https://unsplash.com/photos/Eji1MXQ5AW8 |
+| `/blog-images/esa-for-children-and-minors-how-it-works-and-who-signs-the-letter/professional-listening-to-client.webp` | https://unsplash.com/photos/RqR2pnTpmHA |
+| `/blog-images/esa-for-depression/man-hugging-golden-dog.webp` | https://unsplash.com/photos/ISg37AI2A-s |
+| `/blog-images/esa-for-grief-and-bereavement/woman-hugging-tabby-cat.webp` | https://unsplash.com/photos/ECmFhSAYcXQ |
+| `/blog-images/esa-for-panic-disorder/woman-on-sofa-beside-dog.webp` | https://unsplash.com/photos/zAZApHDW83c |
+| `/blog-images/esa-for-ptsd/man-hugging-black-puppy.webp` | https://unsplash.com/photos/q_TH75_MFTc |
+| `/blog-images/esa-for-social-anxiety/woman-and-shiba-by-window.webp` | https://unsplash.com/photos/KoHhFp9NxKM |
+| `/blog-images/esa-letter-for-college-dorms/student-reading-under-tree-with-dog.webp` | https://unsplash.com/photos/QgxHFubUbsc |
+| `/blog-images/esa-letter-from-your-therapist/therapist-talking-with-client.webp` | https://unsplash.com/photos/rG5elqddGzo |
+| `/blog-images/esa-letter-sample-what-a-legitimate-esa-letter-looks-like/hand-signing-a-document.webp` | https://unsplash.com/photos/GJao3ZTX9gU |
+| `/blog-images/esa-letter-scams/woman-reading-document-in-kitchen.webp` | https://unsplash.com/photos/RNUNbvIXUbg |
+| `/blog-images/esa-pet-rent-and-deposits/two-people-signing-paperwork.webp` | https://unsplash.com/photos/HJckKnwCXxQ |
+| `/blog-images/esa-public-access-rights/dog-outside-a-cafe.webp` | https://unsplash.com/photos/JW9Ob3AT9_A |
+| `/blog-images/esa-training-myths/golden-retriever-walking-on-leash.webp` | https://unsplash.com/photos/VehdYPKnX8Y |
+| `/blog-images/esa-vs-service-animal/golden-retriever-in-service-dog-vest.webp` | https://unsplash.com/photos/8hjHLRkrxSk |
+| `/blog-images/how-to-get-an-esa-letter-online/woman-on-laptop-beside-shiba.webp` | https://unsplash.com/photos/WZaGwg2Ywvk |
+| `/blog-images/how-to-prepare-your-esa-for-rental-housing/dachshund-in-moving-box.webp` | https://unsplash.com/photos/sxNt9g77PE0 |
+| `/blog-images/how-to-socialize-your-esa/dog-meeting-cat-on-bookshelf.webp` | https://unsplash.com/photos/TqLl2LiJxLM |
+| `/blog-images/how-to-verify-if-an-esa-letter-is-legitimate-a-landlord-and-tenant-checklist-esa-guide/two-people-reviewing-documents.webp` | https://unsplash.com/photos/MhqUBTxQ3Hw |
+| `/blog-images/hud-esa-guidance-2026-what-changed-for-emotional-support-animal-housing/couple-carrying-moving-boxes.webp` | https://unsplash.com/photos/41S8eu6nImg |
+| `/blog-images/is-esa-evaluation-private/private-conversation-hands.webp` | https://unsplash.com/photos/F9DFuJoS9EU |
+| `/blog-images/is-esa-evaluation-private/blank-letter-and-brown-envelope.webp` | https://unsplash.com/photos/ehI8qokwP7s |
+| `/blog-images/is-esa-letter-worth-it/phone-calculator-over-papers.webp` | https://unsplash.com/photos/3-Tc_5LROrM |
+| `/blog-images/more-than-one-esa/dog-and-cat-on-floor.webp` | https://unsplash.com/photos/O36ujE4ljzQ |
+| `/blog-images/more-than-one-esa/couple-on-sofa-with-dog-and-cat.webp` | https://unsplash.com/photos/-itLKdE7ojA |
+| `/blog-images/train-esa-around-guests-and-strangers/dog-waiting-at-the-door.webp` | https://unsplash.com/photos/1sJgiNgw2k0 |
+| `/blog-images/what-is-an-emotional-support-animal-everything-you-need-to-know/man-drinking-coffee-beside-cat.webp` | https://unsplash.com/photos/H3FEQaGsKBY |
+| `/blog-images/what-is-an-esa-letter/letter-paper-and-envelope.webp` | https://unsplash.com/photos/xmddEHyCisc |
+| `/blog-images/what-is-an-esa-letter/person-reviewing-a-document.webp` | https://unsplash.com/photos/1H1LBKvD7ew |
+| `/blog-images/which-dsm-5-conditions-qualify-for-an-esa-a-condition-by-condition-guide/woman-writing-in-notebook-beside-dog.webp` | https://unsplash.com/photos/IlxhYnxvud0 |
+| `/blog-images/who-can-write-an-esa-letter/professional-in-glasses-at-laptop.webp` | https://unsplash.com/photos/NPy59VPyYYg |
+| `/images/blog/esa-for-anxiety/hand-petting-brindle-dog.webp` | https://unsplash.com/photos/O3L9n7_QI70 |
+| `/images/blog/esa-for-anxiety/woman-hugging-golden-retriever.webp` | https://unsplash.com/photos/G_M2tB3dZeo |

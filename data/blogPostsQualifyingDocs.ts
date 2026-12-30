@@ -60,7 +60,7 @@ export const QUALIFYING_DOC_POSTS: BlogArticle[] = [
     reviewedBy: { ...maxPhillips, date: published },
     publishDate: published,
     lastUpdated: published,
-    cardImage: "/blog-images/esa-for-social-anxiety/person-with-dog-by-the-window.webp",
+    cardImage: "/blog-images/esa-for-social-anxiety/woman-and-shiba-by-window.webp",
     ...heroes,
     keyHighlights: [
       "Minors may qualify when an evaluation establishes a disability-related need. A parent or legal guardian may need to participate and provide consent.",
@@ -79,8 +79,8 @@ export const QUALIFYING_DOC_POSTS: BlogArticle[] = [
       "But does having social anxiety mean you automatically qualify for an ESA? Not necessarily. Eligibility depends on how your symptoms affect daily life and whether a licensed mental health professional determines that an ESA is appropriate for your needs.",
     ],
     introImage: {
-      src: "/blog-images/esa-for-social-anxiety/person-with-dog-by-the-window.webp",
-      alt: "Person sitting by a window with a dog resting against them",
+      src: "/blog-images/esa-for-social-anxiety/woman-and-shiba-by-window.webp",
+      alt: "Woman sitting by a large window with a Shiba Inu",
       width: 1600,
       height: 900,
       fullWidth: true,
@@ -232,7 +232,7 @@ export const QUALIFYING_DOC_POSTS: BlogArticle[] = [
     reviewedBy: { ...maxPhillips, date: published },
     publishDate: published,
     lastUpdated: published,
-    cardImage: "/blog-images/esa-for-panic-disorder/person-sitting-with-dog-during-a-hard-moment.webp",
+    cardImage: "/blog-images/esa-for-panic-disorder/woman-on-sofa-beside-dog.webp",
     ...heroes,
     keyHighlights: [
       "You may qualify for an emotional support dog if panic attacks significantly affect daily life and the animal provides disability-related support.",
@@ -252,8 +252,8 @@ export const QUALIFYING_DOC_POSTS: BlogArticle[] = [
       "Some people find that [an emotional support animal](/blog/esa-guide/emotional-support-animal/) helps both during panic attacks as well as in between attacks. But just having panic disorder doesn't mean you automatically qualify for an ESA. So what actually matters?",
     ],
     introImage: {
-      src: "/blog-images/esa-for-panic-disorder/person-sitting-with-dog-during-a-hard-moment.webp",
-      alt: "Person sitting on the floor with a dog close beside them",
+      src: "/blog-images/esa-for-panic-disorder/woman-on-sofa-beside-dog.webp",
+      alt: "Woman resting on the arm of a sofa with a dog lying beside her",
       width: 1600,
       height: 900,
       fullWidth: true,
@@ -398,7 +398,7 @@ export const QUALIFYING_DOC_POSTS: BlogArticle[] = [
     reviewedBy: { ...maxPhillips, date: published },
     publishDate: published,
     lastUpdated: published,
-    cardImage: "/blog-images/esa-for-grief-and-bereavement/woman-with-cat-at-the-kitchen-table.webp",
+    cardImage: "/blog-images/esa-for-grief-and-bereavement/woman-hugging-tabby-cat.webp",
     ...heroes,
     keyHighlights: [
       "An ESA may help someone who is grieving by offering comfort and companionship. Grief alone does not establish eligibility.",
@@ -418,8 +418,8 @@ export const QUALIFYING_DOC_POSTS: BlogArticle[] = [
       "Knowing how animals support emotional well-being can help you decide if an ESA could be a useful part of how you cope.",
     ],
     introImage: {
-      src: "/blog-images/esa-for-grief-and-bereavement/woman-with-cat-at-the-kitchen-table.webp",
-      alt: "Woman sitting at a kitchen table with a cat on her lap",
+      src: "/blog-images/esa-for-grief-and-bereavement/woman-hugging-tabby-cat.webp",
+      alt: "Woman holding a tabby cat close in a dim room",
       width: 1600,
       height: 900,
       fullWidth: true,

@@ -149,7 +149,7 @@ export const esaForSocialAnxietySchema = postGraph({
   headline: "ESA for Social Anxiety Disorder: Qualification and Benefits",
   description:
     "Social anxiety may qualify you for an ESA if it affects daily life. See what a licensed professional looks at and how an ESA can support you.",
-  caption: "Person sitting by a window with a dog resting against them",
+  caption: "Woman sitting by a large window with a Shiba Inu",
   crumb: "ESA for Social Anxiety Disorder",
   about: ["Social anxiety disorder", "Emotional support animals", "Fair Housing Act"],
   faqs: [
@@ -182,7 +182,7 @@ export const esaForPanicDisorderSchema = postGraph({
   headline: "ESA for Panic Disorder: Eligibility and Emotional Support Benefits",
   description:
     "Not sure if panic disorder qualifies for an ESA? Find out how licensed professionals assess your needs and what an ESA can realistically offer.",
-  caption: "Person sitting on the floor with a dog close beside them",
+  caption: "Woman resting on the arm of a sofa with a dog lying beside her",
   crumb: "ESA for Panic Disorder",
   about: ["Panic disorder", "Emotional support animals", "Fair Housing Act"],
   faqs: [
@@ -215,7 +215,7 @@ export const esaForGriefSchema = postGraph({
   headline: "Can an ESA Help With Grief or Bereavement? What Therapists Say",
   description:
     "An ESA may offer comfort, routine, and companionship after a loss. Learn how it can help with grief, who may qualify, and what therapists say.",
-  caption: "Woman sitting at a kitchen table with a cat on her lap",
+  caption: "Woman holding a tabby cat close in a dim room",
   crumb: "ESA for Grief and Bereavement",
   about: ["Grief", "Bereavement", "Emotional support animals"],
   extra: [robert],

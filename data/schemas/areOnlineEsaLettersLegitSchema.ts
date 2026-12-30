@@ -52,7 +52,7 @@ export const areOnlineEsaLettersLegitSchema = {
       "contentUrl": "https://myesatherapist.com/images/blog/og/are-online-esa-letters-legit.webp",
       "width": 1200,
       "height": 630,
-      "caption": "Woman on a laptop at a kitchen table while a dog sleeps beside her",
+      "caption": "Woman using a laptop on a grey sofa with a beagle beside her",
     },
     {
       "@type": "WebPage",
