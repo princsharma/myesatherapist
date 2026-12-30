@@ -65,6 +65,6 @@ export const HOME_FAQS = [
   },
   {
     q: "Does My ESA Therapist provide letters for dorms or university housing?",
-    a: "Yes. My ESA Therapist provides ESA evaluations and, when clinically appropriate, documentation that may be used to request reasonable accommodations in university housing or dorms under applicable housing regulations.",
+    a: "Yes. My ESA Therapist provides ESA letters for dorms and university housing when clinically appropriate. They may be used to request reasonable accommodations in university housing or dorms under applicable housing regulations.",
   },
 ];
