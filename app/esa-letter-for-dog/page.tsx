@@ -164,7 +164,7 @@ export default function EsaLetterForDogPage() {
           subtitle="Here’s what clients say about their ESA evaluation."
         />
         <FaqSection
-          title="FAQs About ESA Letter for Dog"
+          title="Frequently Asked Questions"
           subtitle=""
           faqs={DOG_FAQS}
           image={{ src: "/esa-dogs/faq-photo.webp", alt: "Woman kneeling beside her yellow Labrador on a forest path" }}

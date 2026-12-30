@@ -4,24 +4,24 @@ import { useState, type CSSProperties } from "react";
 import Image from "next/image";
 import { CAT_CONDITIONS } from "@/data/esaCatPage";
 
-type Placement = { top: number; left?: number; right?: number; label?: string; photo: string };
+type Placement = { top: number; left?: number; right?: number; label?: string; photo: string; alt: string };
 
 // Where each label floats around the photo from 1024px up, in % of the stage.
 // `label` is a short name for the pill (the popover then spells it out), `photo` is the
 // popover cover: real photos of people with cats (Unsplash), no generated images.
 const PLACEMENTS: Record<string, Placement> = {
-  "Anxiety Disorders": { left: 28, top: 0, photo: "/blog-images/instant-esa-letter/woman-typing-on-laptop-with-kitten.webp" },
-  "Obsessive-Compulsive Disorder (OCD)": { left: 3, top: 23, label: "OCD", photo: "/blog-images/esa-for-ocd/woman-stroking-tabby-cat-by-window.webp" },
-  "Post-Traumatic Stress Disorder (PTSD)": { left: 22, top: 20, label: "PTSD", photo: "/esa-cats/condition-woman-hugging-kitten.webp" },
-  "Attention-Deficit/Hyperactivity Disorder (ADHD)": { left: 0, top: 60, label: "ADHD", photo: "/esa-cats/condition-petting-cat-by-laptop.webp" },
-  "Autism Spectrum Disorder (ASD)": { left: 3, top: 41, photo: "/blog-images/esa-for-autism/calico-cat-sleeping-on-a-lap.webp" },
-  "Cyclothymic Disorder": { left: 6, top: 4, photo: "/esa-cats/condition-cat-on-lap.webp" },
-  "Hoarding Disorder": { right: 2, top: 80, photo: "/esa-cats/condition-cat-held-in-sweater.webp" },
-  "Body Dysmorphic Disorder (BDD)": { right: 0, top: 15, photo: "/esa-cats/condition-kitten-in-arms.webp" },
-  "Acute Stress Disorder": { right: 22, top: 0, photo: "/esa-cats/condition-woman-carrying-tabby.webp" },
-  "Dissociative Identity Disorder (DID)": { right: 0, top: 37, photo: "/esa-cats/condition-hand-petting-cat.webp" },
-  "Eating Disorders": { left: 3, top: 80, photo: "/esa-cats/condition-orange-cat-on-lap.webp" },
-  "Chronic Insomnia Disorder": { right: 1, top: 59, photo: "/esa-cats/condition-kitten-on-knee.webp" },
+  "Anxiety Disorders": { left: 28, top: 0, photo: "/blog-images/instant-esa-letter/woman-typing-on-laptop-with-kitten.webp", alt: "Woman in a pink shirt typing on a laptop while a kitten sits on the keyboard" },
+  "Obsessive-Compulsive Disorder (OCD)": { left: 3, top: 23, label: "OCD", photo: "/blog-images/esa-for-ocd/woman-stroking-tabby-cat-by-window.webp", alt: "Woman stroking a tabby cat beside a sunlit window" },
+  "Post-Traumatic Stress Disorder (PTSD)": { left: 22, top: 20, label: "PTSD", photo: "/esa-cats/condition-woman-hugging-kitten.webp", alt: "Woman hugging a tabby cat close to her face" },
+  "Attention-Deficit/Hyperactivity Disorder (ADHD)": { left: 0, top: 60, label: "ADHD", photo: "/esa-cats/condition-petting-cat-by-laptop.webp", alt: "Person petting a white and orange cat lying beside a laptop" },
+  "Autism Spectrum Disorder (ASD)": { left: 3, top: 41, photo: "/blog-images/esa-for-autism/calico-cat-sleeping-on-a-lap.webp", alt: "Calico cat sleeping on a person's lap" },
+  "Cyclothymic Disorder": { left: 6, top: 4, photo: "/esa-cats/condition-cat-on-lap.webp", alt: "White and orange cat sitting on a person's lap" },
+  "Hoarding Disorder": { right: 2, top: 80, photo: "/esa-cats/condition-cat-held-in-sweater.webp", alt: "Black and white cat held in the arms of a person in a knit sweater" },
+  "Body Dysmorphic Disorder (BDD)": { right: 0, top: 15, photo: "/esa-cats/condition-kitten-in-arms.webp", alt: "Sleepy orange kitten resting in a person's arms" },
+  "Acute Stress Disorder": { right: 22, top: 0, photo: "/esa-cats/condition-woman-carrying-tabby.webp", alt: "Person in a purple sweater holding a tabby kitten outdoors" },
+  "Dissociative Identity Disorder (DID)": { right: 0, top: 37, photo: "/esa-cats/condition-hand-petting-cat.webp", alt: "Hand stroking the chin of a calico cat with its eyes closed" },
+  "Eating Disorders": { left: 3, top: 80, photo: "/esa-cats/condition-orange-cat-on-lap.webp", alt: "Orange and white cat on a person's lap beside a tablet" },
+  "Chronic Insomnia Disorder": { right: 1, top: 59, photo: "/esa-cats/condition-kitten-on-knee.webp", alt: "Tabby kitten resting on a person's knee" },
 };
 
 export function EsaCatsConditions() {
@@ -79,8 +79,8 @@ export function EsaCatsConditions() {
                     onBlur={() => setOpen(null)}
                     className="badge-hover flex h-12 cursor-pointer items-center gap-3 whitespace-nowrap rounded-[10px] bg-white pl-2 pr-4 shadow-[0_10px_25px_-10px_rgba(46,90,102,0.35)] lg:h-[38px] lg:gap-2 lg:pr-3 xl:h-12 xl:gap-3 xl:pr-4"
                   >
-                    <span className="inline-flex size-8 shrink-0 items-center justify-center rounded-full bg-[#E8EEF0] lg:size-[26px] xl:size-[35px]">
-                      <Image src={icon} alt="" width={20} height={20} unoptimized className="size-[18px] object-contain lg:size-4 xl:size-5" />
+                    <span aria-hidden className="inline-flex size-8 shrink-0 items-center justify-center rounded-full bg-[#E8EEF0] lg:size-[26px] xl:size-[35px]">
+                      <Image src={icon} alt={`${title} icon`} width={20} height={20} unoptimized className="size-[18px] object-contain lg:size-4 xl:size-5" />
                     </span>
                     <span
                       className="bg-clip-text font-sans text-base font-medium text-transparent sm:text-[18px] lg:text-[15px] xl:text-[18px]"
@@ -105,7 +105,7 @@ export function EsaCatsConditions() {
                     <div className="relative h-[140px] overflow-hidden rounded-[8px] bg-[#E8EEF0]">
                       <Image
                         src={place.photo}
-                        alt=""
+                        alt={place.alt}
                         fill
                         quality={85}
                         sizes="250px"

@@ -141,7 +141,7 @@ export default function EsaLetterForCatPage() {
           subtitle="Here’s what clients say about their ESA evaluation."
         />
         <FaqSection
-          title="FAQs About ESA Letter for Cat"
+          title="Frequently Asked Questions"
           subtitle=""
           faqs={CAT_FAQS}
           image={{
