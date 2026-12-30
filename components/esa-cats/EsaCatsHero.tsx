@@ -7,26 +7,28 @@ const ALT = "Woman in a green sweater hugging a Ragdoll cat on a couch";
 
 export function EsaCatsHero() {
   return (
-    <section className="relative overflow-hidden bg-background sm:bg-[#EFF6F1] lg:bg-background">
+    <section className="relative z-30 bg-background sm:bg-[#EFF6F1] lg:bg-background">
       <HeroPhoneBackground />
-      <BreakpointImage
-        media="(min-width: 640px) and (max-width: 1023px)"
-        src="/esa-cats/hero-mobile.webp"
-        alt={ALT}
-        width={1024}
-        height={1536}
-        sizes="100vw"
-        className="pointer-events-none absolute inset-x-0 bottom-0 hidden h-auto w-full [mask-image:linear-gradient(to_bottom,transparent,#000_30%)] sm:block lg:hidden"
-      />
-      <BreakpointImage
-        media="(min-width: 1024px)"
-        src="/esa-cats/hero.webp"
-        alt={ALT}
-        width={1847}
-        height={852}
-        sizes="100vw"
-        className="pointer-events-none absolute inset-0 hidden h-full w-full object-cover object-[72%_10%] lg:block"
-      />
+      <div className="pointer-events-none absolute inset-0 overflow-hidden">
+        <BreakpointImage
+          media="(min-width: 640px) and (max-width: 1023px)"
+          src="/esa-cats/hero-mobile.webp"
+          alt={ALT}
+          width={1024}
+          height={1536}
+          sizes="100vw"
+          className="pointer-events-none absolute inset-x-0 bottom-0 hidden h-auto w-full [mask-image:linear-gradient(to_bottom,transparent,#000_30%)] sm:block lg:hidden"
+        />
+        <BreakpointImage
+          media="(min-width: 1024px)"
+          src="/esa-cats/hero.webp"
+          alt={ALT}
+          width={1847}
+          height={852}
+          sizes="100vw"
+          className="pointer-events-none absolute inset-0 hidden h-full w-full object-cover object-[72%_10%] lg:block"
+        />
+      </div>
 
       <div className="relative z-10 mx-auto flex w-full max-w-[1440px] flex-col items-center px-5 py-12 sm:px-8 sm:pb-[66vw] lg:min-h-[664px] lg:items-start lg:justify-center lg:py-16 lg:pl-[80px] lg:pr-20">
         <div className="flex w-full max-w-[560px] flex-col items-center text-center lg:items-start lg:text-left">

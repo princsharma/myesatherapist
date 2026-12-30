@@ -12,6 +12,8 @@ type Condition = {
   left: number;
   top: number;
   alignRight?: boolean;
+  /** Wide label: pin to the right edge below xl so it stays on screen. */
+  flushRight?: boolean;
   description: string;
 };
 
@@ -104,6 +106,7 @@ const conditions: Condition[] = [
     icon: "/esa-icons/icon-18.svg",
     image: "/qualifying-conditions/other-ada-conditions.webp",
     left: 76.21,
+    flushRight: true,
     top: 60.29,
     alignRight: true,
     description:
@@ -154,7 +157,7 @@ export function QualifyingConditions({
   const [hoveredCondition, setHoveredCondition] = useState<string | null>(null);
 
   return (
-    <section id={id} className={`cv-auto pt-12 sm:pt-16 xl:pt-20 pb-14 sm:pb-16 md:pb-0 color-background overflow-x-clip ${className}`}>
+    <section id={id} className={`relative z-10 pt-12 sm:pt-16 xl:pt-20 pb-14 sm:pb-16 md:pb-0 color-background overflow-x-clip ${className}`}>
       <div className="max-w-[1278px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className={`text-center mb-8 sm:mb-10 xl:mb-14 space-y-2.5 mx-auto ${introMaxClass}`}>
           <h2 className="heading-h2">
@@ -187,7 +190,7 @@ export function QualifyingConditions({
               return (
                 <div
                   key={c.label}
-                  className="absolute group"
+                  className={`absolute group ${c.flushRight ? "max-xl:!left-auto max-xl:right-0" : ""}`}
                   style={{
                     left: `${c.left}%`,
                     top: `${c.top}%`,

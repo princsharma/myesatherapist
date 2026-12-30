@@ -10,7 +10,7 @@ const POINTS = [
 
 export function EsaDogsHero() {
   return (
-    <section className="relative overflow-hidden bg-background">
+    <section className="relative z-30 bg-background">
       <HeroPhoneBackground />
       <div className="pointer-events-none absolute inset-0 hidden lg:block" aria-hidden="true">
         <BreakpointImage
