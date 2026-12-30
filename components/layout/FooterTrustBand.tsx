@@ -15,7 +15,7 @@ const SEALS = [
 export function FooterTrustBand() {
   return (
     <div className="border-b border-white/10 py-9 lg:py-10">
-      <ul className="flex flex-wrap justify-center gap-x-4 gap-y-7 sm:grid sm:grid-cols-5 lg:gap-x-8">
+      <ul className="flex flex-wrap justify-center gap-x-4 gap-y-7 sm:grid sm:grid-cols-5 lg:gap-x-8 xl:gap-x-3">
         {SEALS.map((s) => (
           <li key={s.src} className="w-[30%] sm:w-auto">
             <Link href={s.href} className="group flex flex-col items-center gap-3 text-center">
@@ -27,7 +27,7 @@ export function FooterTrustBand() {
                 unoptimized
                 className="size-[84px] drop-shadow-[0_10px_18px_rgba(0,0,0,0.35)] transition-transform duration-300 group-hover:-translate-y-1 group-hover:rotate-[-4deg] sm:size-[96px] lg:size-[108px]"
               />
-              <span className="font-sans text-[12.5px] font-semibold leading-[17px] text-white/80 group-hover:text-accent sm:text-[13.5px]">{s.label}</span>
+              <span className="font-sans text-[12.5px] font-semibold leading-[17px] text-white/80 group-hover:text-accent sm:text-[13.5px] lg:text-base lg:leading-[22px]">{s.label}</span>
             </Link>
           </li>
         ))}
