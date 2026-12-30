@@ -8,6 +8,8 @@ export const SCALED_H2 =
   "font-heading text-[28px] sm:text-[40px] font-bold text-primary leading-[1.2] lg:leading-[min(3.75vw,54px)] tracking-[-0.00015em]";
 export const SCALED_P = "body-large text-body-text";
 
+export const NOTE_LINK = "font-bold text-primary underline underline-offset-2 hover:no-underline";
+
 export function SectionHeader({
   title,
   children,

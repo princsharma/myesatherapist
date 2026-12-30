@@ -1,96 +1,76 @@
 import React from "react";
 import Image from "next/image";
-import { FeatureCard, GoldCallout } from "@/components/esa-online/EsaOnlineShared";
+import { GoldCallout } from "@/components/esa-online/EsaOnlineShared";
 import { CheckCircle, SectionHeader } from "./EsaHousingShared";
 
-const CARDS = [
+type LawCard = { title: string; icon: string; text: string; items?: string[] };
+
+const CARDS: LawCard[] = [
   {
-    title: "No Discrimination",
-    description: "Landlords cannot discriminate against an ESA based on its size, weight, or breed.",
+    title: "The Fair Housing Act (FHA)",
     icon: "/esa-icons/icon-25.svg",
+    text: "The FHA requires landlords to make \"reasonable accommodations\" for tenants with a valid ESA letter, regardless of a building's pet policy. Under this law:",
+    items: [
+      "Landlords must waive \"no pets\" policies for a legitimate ESA",
+      "No pet deposits, pet rent, or additional fees can be charged for an ESA",
+      "Breed and weight restrictions typically do not apply to ESAs",
+      "Protection applies in most private rentals, though some exemptions exist for owner-occupied buildings with four or fewer units",
+    ],
   },
   {
-    title: "No Pet Policies",
-    description: "Landlords must allow ESAs even if there’s a general “no-pet” policy.",
+    title: "HUD Guidance on ESA Verification",
+    icon: "/esa-icons/icon-17.svg",
+    text: "The Department of Housing and Urban Development (HUD) oversees the implementation of FHA housing provisions and regularly updates guidance on how landlords should evaluate ESA accommodation requests. The landlord has to respond in a reasonable period of time to an accommodation demand. Unjustifiable delays can be seen as a denial.",
+    items: [
+      "HUD recommends evaluating accommodation requests without unnecessary delays.",
+      "Landlords should communicate decisions and request missing information promptly.",
+    ],
+  },
+  {
+    title: "State-Specific Protections",
     icon: "/esa-icons/icon-20.svg",
-  },
-  {
-    title: "No Pet Fees",
-    description: "Landlords cannot impose pet rent, pet fees, or deposits for tenants with a valid ESA letter.",
-    icon: "/esa-icons/icon-21.svg",
-  },
-];
-
-const COLUMNS = [
-  {
-    title: "Your Rights",
-    image: "/esa-housing/esa-letter-housing-housinglawssection-yourright.webp",
-    alt: "Woman with her emotional support dog at home",
+    text: "Some states add additional layers of protection or regulation beyond the FHA. For example California's AB 468 sets stricter requirements around who is legally permitted to issue ESA letters that aim to prevent fraudulent online certificates. Renters should check whether their state has similar laws that affect documentation requirements.",
     items: [
-      "Live with your ESA in no-pet buildings",
-      "No pet deposits or monthly pet rent",
-      "No breed, size, or weight restrictions",
-      "Protected from housing discrimination",
-    ],
-  },
-  {
-    title: "Your Landlord’s Obligatory Rights",
-    image: "/esa-housing/esa-letter-housing-housinglawssection-landlordobligatory.webp",
-    alt: "Landlord reviewing a lease agreement with a tenant and her dog",
-    items: [
-      "Must allow housing regardless of pet policies",
-      "Must not require special training, certification, or licensing for your ESA",
-      "Must individually review ESA accommodation requests before making a decision",
-      "Must respect privacy and cannot demand detailed medical records beyond a valid ESA letter",
+      "Some states require a minimum professional-client relationship before issuing ESA letters.",
+      "State laws may restrict who can legally provide ESA documentation.",
+      "Renters should review state-specific requirements before requesting ESA documentation.",
     ],
   },
 ];
-
 
 export function EsaHousingLaws() {
   return (
     <section className="w-full bg-white py-14 sm:py-20 lg:py-24">
-      <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center gap-14">
-        <SectionHeader title="Housing Laws That Protect Emotional Support Animals">
-          Emotional Support Animals (ESAs) are protected under federal housing laws that recognize the important role they play in supporting individuals with mental or emotional disabilities. These laws ensure that individuals are not unfairly denied housing or charged extra fees because of their ESA. They also require housing providers to make reasonable accommodations to support tenants’ needs.
+      <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center gap-12">
+        <SectionHeader title="What Laws Protect Emotional Support Animals in Housing?" titleMax="max-w-[760px]">
+          The Fair Housing Act (FHA) is the primary federal law that protects the rights of an individual living with an ESA, even in housing that does not normally allow pets. Understanding these protections enables you to confidently claim your rights with any property manager or landlord.
         </SectionHeader>
 
-        <div className="w-full grid grid-cols-1 lg:grid-cols-2 gap-6">
-          {COLUMNS.map((col) => (
-            <div key={col.title} className="flex flex-col overflow-hidden rounded-[30px] bg-background shadow-[0px_1px_4px_rgba(0,0,0,0.06)]">
-              <div className="relative w-full aspect-[1983/793]">
-                <Image
-            quality={90} src={col.image} alt={col.alt} fill className="object-cover" sizes="(min-width: 1024px) 620px, (max-width: 639px) 430px, 100vw" />
-              </div>
-              <div className="flex flex-col items-center gap-6 px-6 sm:px-10 pt-8 pb-10 flex-1">
-                <h3 className="heading-h3 font-heading font-bold text-primary text-center">{col.title}</h3>
-                <ul className="w-full flex flex-col gap-3">
-                  {col.items.map((item) => (
+        <div className="w-full grid grid-cols-1 lg:grid-cols-3 gap-6">
+          {CARDS.map((card) => (
+            <article key={card.title} className="flex flex-col gap-4 rounded-[24px] border-t-[8px] border-accent bg-background px-6 pt-6 pb-8 shadow-[0px_2px_4px_rgba(0,0,0,0.1)]">
+              <span className="flex size-[60px] items-center justify-center rounded-full bg-white shadow-[0px_1.89px_3.78px_rgba(0,0,0,0.25)]">
+                <Image src={card.icon} alt="" width={30} height={30} unoptimized className="size-[30px] object-contain" />
+              </span>
+              <h3 className="heading-h3 text-primary">{card.title}</h3>
+              <p className="body text-body-text">{card.text}</p>
+              {card.items && (
+                <ul className="flex flex-col gap-3">
+                  {card.items.map((item) => (
                     <li key={item} className="flex items-start gap-3">
                       <CheckCircle />
-                      <span className="font-sans font-semibold text-base sm:text-[18px] leading-[30px] text-body-text">{item}</span>
+                      <span className="body text-body-text">{item}</span>
                     </li>
                   ))}
                 </ul>
-              </div>
-            </div>
+              )}
+            </article>
           ))}
         </div>
 
-        <div className="w-full grid grid-cols-1 md:grid-cols-3 gap-x-6 gap-y-14 pt-2">
-          {CARDS.map((card) => (
-            <FeatureCard key={card.title} headingFont="lato" {...card} />
-          ))}
-        </div>
-
-        <div className="w-full max-w-[980px] flex flex-col gap-8">
-          <GoldCallout title="Important">
-            Under the Americans with Disabilities Act (ADA), Emotional Support Animals are not classified as service animals because they are not individually trained to perform specific tasks. ESA housing protections mainly come under the Fair Housing Act (FHA), not the ADA.
-          </GoldCallout>
-          <GoldCallout>
-            “Housing providers cannot refuse to make reasonable accommodations in rules, policies, practices, or services when such accommodations may be necessary to afford a person with a disability the equal opportunity to use and enjoy a dwelling.” – U.S. Department of Housing and Urban Development
-          </GoldCallout>
-        </div>
+        <GoldCallout className="max-w-[1062px]">
+          <strong>Note:</strong> HUD permanently rescinded its 2020 ESA guidance in May 2026 and now applies the ADA&apos;s training-based standard to FHA complaints. Renters should check state law rather than rely on HUD enforcement for untrained ESAs.
+        </GoldCallout>
       </div>
     </section>
   );

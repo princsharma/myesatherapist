@@ -139,14 +139,17 @@ export function WaveImage({
   mobile,
   tablet,
   badge = true,
+  hideClass = "lg:hidden",
 }: {
   alt: string;
   mobile: WaveImageSource;
   tablet: WaveImageSource;
   badge?: boolean;
+  /** Breakpoint class at which the side photo takes over. */
+  hideClass?: string;
 }) {
   return (
-    <div className="lg:hidden relative -mx-4 sm:-mx-8 mb-12">
+    <div className={`${hideClass} relative -mx-4 sm:-mx-8 mb-12`}>
       <div className="sm:hidden">
         <WaveImageFrame img={mobile} alt={alt} />
       </div>

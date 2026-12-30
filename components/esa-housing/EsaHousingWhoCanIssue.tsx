@@ -1,6 +1,7 @@
 import React from "react";
+import Link from "next/link";
 import { FeatureCard, GoldCallout } from "@/components/esa-online/EsaOnlineShared";
-import { SectionHeader } from "./EsaHousingShared";
+import { NOTE_LINK, SectionHeader } from "./EsaHousingShared";
 
 const CARDS = [
   {
@@ -50,7 +51,8 @@ export function EsaHousingWhoCanIssue() {
         </div>
 
         <GoldCallout title="Important" className="max-w-[984px]">
-          Not every consultation results in an ESA letter. A licensed mental health professional must independently evaluate your emotional or mental health needs and determine whether emotional support is clinically appropriate based on professional judgment and applicable state guidelines.
+          Not every consultation results in an ESA letter. A licensed mental health professional must independently evaluate your emotional or mental health needs and determine whether emotional support is clinically appropriate based on professional judgment and applicable state guidelines. For more information, read our detailed guide on:{" "}
+          <Link href="/blog/esa-guide/who-can-write-an-esa-letter/" className={NOTE_LINK}>Who Can Write an ESA Letter in Your State?</Link>
         </GoldCallout>
       </div>
     </section>

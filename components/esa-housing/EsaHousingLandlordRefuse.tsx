@@ -1,37 +1,39 @@
 import React from "react";
 import Image from "next/image";
-import { SectionHeader } from "./EsaHousingShared";
+import Link from "next/link";
+import { GoldCallout } from "@/components/esa-online/EsaOnlineShared";
+import { NOTE_LINK, SectionHeader } from "./EsaHousingShared";
 
 const REASONS = [
   {
-    title: "Invalid or Unverifiable ESA Documentation",
+    title: "Invalid or Unverified ESA Documentation",
     icon: "/esa-icons/icon-17.svg",
     description:
-      "A landlord may deny an ESA request if the letter is fraudulent, outdated, or issued by an unlicensed provider. ESA documentation must come from a properly licensed mental health professional.",
+      "A housing provider may deny your request if the ESA letter is incomplete, appears fraudulent, or was not issued by a licensed mental health professional authorized to practice in your state.",
   },
   {
-    title: "Health or Safety Conflicts",
-    icon: "/esa-icons/glyph-2.svg",
-    description:
-      "If another resident has a documented medical condition that could be significantly affected, a landlord may evaluate whether accommodations can be made without compromising health or safety.",
-  },
-  {
-    title: "Behavior or Safety Concerns",
-    icon: "/esa-icons/icon-44.svg",
-    description:
-      "An ESA may be restricted if it displays aggressive behavior, causes repeated disturbances, or poses a genuine safety risk to others within the property.",
-  },
-  {
-    title: "Lack of Reasonable Accommodation",
-    icon: "/esa-icons/icon-20.svg",
-    description:
-      "If accommodating the ESA would impose an undue burden due to space, structural, or operational limitations, a landlord may deny the request.",
-  },
-  {
-    title: "Property Damage Responsibility",
+    title: "Undue Financial or Administrative Burden",
     icon: "/esa-icons/icon-21.svg",
     description:
-      "While pet deposits cannot be charged for ESAs, tenants remain responsible for covering the cost of any actual damage caused by their animal.",
+      "A landlord may refuse an ESA accommodation if granting the request would create a significant financial or administrative burden beyond what is considered reasonable under housing laws.",
+  },
+  {
+    title: "Direct Threat to Health or Safety",
+    icon: "/esa-icons/glyph-2.svg",
+    description:
+      "If an ESA has a documented history of aggressive behavior or poses a direct threat to the health or safety of others, the accommodation request may be denied.",
+  },
+  {
+    title: "Significant Property Damage",
+    icon: "/esa-icons/icon-44.svg",
+    description:
+      "An ESA may be refused if there is reliable evidence that the animal has caused substantial property damage or is likely to cause serious damage that cannot be reasonably prevented.",
+  },
+  {
+    title: "Housing Not Covered by FHA",
+    icon: "/esa-icons/icon-20.svg",
+    description:
+      "Some housing types are exempt from certain Fair Housing Act requirements. In these limited situations, a housing provider may not be legally required to accommodate an emotional support animal.",
   },
 ];
 
@@ -39,19 +41,19 @@ export function EsaHousingLandlordRefuse() {
   return (
     <section className="w-full bg-background py-14 sm:py-20 lg:py-24">
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center gap-12">
-        <SectionHeader title="When Can a Landlord Legally Refuse Your Emotional Support Animal?" titleMax="max-w-[644px]" leadMax="max-w-[1062px]">
-          Although the Fair Housing Act offers important protections for tenants with Emotional Support Animals, there are limited circumstances where a housing provider may lawfully deny an ESA request. Knowing these situations can help set realistic expectations and prevent misunderstandings.
+        <SectionHeader title="Can a Landlord Legally Deny an ESA?" titleMax="max-w-[644px]" leadMax="max-w-[1062px]">
+          A landlord may deny an emotional support animal only in specific situations permitted under the Fair Housing Act, not simply because pets are prohibited. Understanding these exceptions can help you know your housing rights and when an ESA request may be lawfully refused.
         </SectionHeader>
 
         <div className="w-full max-w-[1062px] overflow-hidden rounded-[30px] shadow-[0px_1px_4px_rgba(0,0,0,0.06)]">
-          <div className="relative w-full aspect-[1983/793]">
+          <div className="relative w-full aspect-[7/5] sm:aspect-[1344/690]">
             <Image
             quality={90}
-              src="/esa-housing/esa-letter-housing-landlordrefusesesa.webp"
-              alt="Tenant and her dog being refused by a landlord holding a denied notice"
+              src="/esa-housing/esa-letter-housing-landlord-no-pets.webp"
+              alt="Tenant with her dog talking to a landlord outside a building with a no pets allowed sign"
               fill
-              className="object-cover"
-              sizes="(min-width: 1100px) 1062px, 100vw"
+              className="object-cover object-[49%_50%]"
+              sizes="(min-width: 1100px) 1062px, (min-width: 640px) 100vw, 150vw"
             />
           </div>
 
@@ -70,6 +72,11 @@ export function EsaHousingLandlordRefuse() {
             ))}
           </ul>
         </div>
+
+        <GoldCallout className="max-w-[1062px]">
+          <strong>Note:</strong> To get more detailed information on cases where housing providers can refuse an emotional support animal, read our detailed guide on:{" "}
+          <Link href="/blog/esa-guide/can-landlords-deny-emotional-support-animals/" className={NOTE_LINK}>Can a landlord deny an ESA? Know what the law says.</Link>
+        </GoldCallout>
       </div>
     </section>
   );

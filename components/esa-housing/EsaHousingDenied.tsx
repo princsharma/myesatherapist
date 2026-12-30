@@ -1,26 +1,27 @@
 import React from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { WaveImage } from "@/components/esa-online/EsaOnlineShared";
-import { SCALED_H2 } from "./EsaHousingShared";
+import { NOTE_LINK, SCALED_H2 } from "./EsaHousingShared";
 
 const STEPS = [
   {
-    title: "File a Complaint",
-    icon: "/esa-icons/icon-18.svg",
-    description:
-      "You may submit a complaint to the U.S. Department of Housing and Urban Development (HUD) if you believe your rights under the Fair Housing Act were violated.",
-  },
-  {
-    title: "Seek Legal Guidance",
-    icon: "/esa-icons/icon-25.svg",
-    description:
-      "An attorney familiar with fair housing or ESA-related matters can help you assess your situation and advise you on appropriate next steps.",
-  },
-  {
-    title: "Provide Written Clarification",
+    title: "Request the Reason in Writing",
     icon: "/esa-icons/icon-17.svg",
     description:
-      "A clear, written explanation to your landlord can help resolve misunderstandings and support your accommodation request.",
+      "Ask your landlord to explain why your ESA accommodation was denied. A written statement clarifies whether the denial is due to a legal exception or a misunderstanding.",
+  },
+  {
+    title: "Review Your ESA Documentation",
+    icon: "/esa-icons/icon-18.svg",
+    description:
+      "Ensure your ESA letter was issued by a licensed mental health professional and meets applicable state requirements. Missing or invalid documentation can result in a lawful denial.",
+  },
+  {
+    title: "File a Fair Housing Complaint",
+    icon: "/esa-icons/icon-25.svg",
+    description:
+      "If your ESA accommodation is unlawfully denied, contact a local fair housing agency or HUD's FHEO. Seek legal guidance to understand your rights and available options.",
   },
 ];
 
@@ -47,7 +48,7 @@ export function EsaHousingDenied() {
           />
         </div>
         <div className="w-full max-w-[626px] lg:max-w-[min(41vw,590px)] flex flex-col gap-8 lg:gap-[min(2.5vw,36px)]">
-          <h2 className={`heading-h2 ${SCALED_H2} text-center lg:text-left lg:max-w-[min(43.5vw,626px)]`}>What to Do If Your ESA Is Denied Without a Valid Reason?</h2>
+          <h2 className={`heading-h2 ${SCALED_H2} text-center lg:text-left lg:max-w-[min(43.5vw,626px)]`}>What to Do When an ESA Accommodation Is Denied?</h2>
 
           <div className="flex flex-col gap-5 lg:gap-[min(1.5vw,22px)]">
             {STEPS.map((s) => (
@@ -68,7 +69,9 @@ export function EsaHousingDenied() {
           </div>
 
           <p className="body-small text-body-text text-center lg:text-left">
-            <strong>Note:</strong> HUD’s May 22, 2026 update may affect how ESA housing accommodation requests are reviewed, including the assessment of supporting documentation and disability-related needs.
+            <strong>Note:</strong>{" "}
+            <Link href="/blog/esa-guide/hud-guidance-for-emotional-support-animals/" className={NOTE_LINK}>HUD&apos;s May 22, 2026, enforcement guidance</Link>{" "}
+            changed how FHEO handles complaints involving untrained emotional support animals. The Fair Housing Act itself remains unchanged. Check the latest HUD updates and applicable state laws for current requirements.
           </p>
         </div>
 
