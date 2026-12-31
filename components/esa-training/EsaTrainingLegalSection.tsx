@@ -9,8 +9,8 @@ export function EsaTrainingLegalSection() {
         <div className="flex w-full flex-col items-center gap-8">
           <SectionHeader title="Is ESA Training Required By Law?" />
           <GoldPill title="2026">
-            HUD enforcement now prioritizes trained, task-specific animals — but valid ESA letters still matter for
-            housing.
+            HUD&apos;s 2026 enforcement approach highlights the importance of understanding how assistance animal requests
+            are reviewed under fair housing laws.
           </GoldPill>
         </div>
 
