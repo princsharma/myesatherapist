@@ -91,6 +91,7 @@ export default function PricingPage() {
 
         <FaqSection
           title="Frequently Asked Questions"
+          subtitle="Get answers to common questions about ESA & PSD letter pricing and how payment works."
           faqs={PRICING_FAQS}
         />
 

@@ -116,6 +116,7 @@ export default function AlabamaEsaLawsPage() {
           id="faq"
           bg="bg-white"
           title="Frequently Asked Questions"
+          subtitle="Answers to common questions about emotional support animal rules in Alabama."
           faqs={ALABAMA_FAQS}
         />
 

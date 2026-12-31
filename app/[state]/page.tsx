@@ -186,6 +186,7 @@ export default async function DynamicStatePage({ params }: Props) {
         <div id="faq">
           <FaqSection
             title={data.faqTitle}
+            subtitle={data.faqSubtitle}
             faqs={data.faqs}
             bg={hasPricing ? "bg-background" : "bg-white"}
             variant={isSectionPilot(data.slug) ? "light" : "classic"}

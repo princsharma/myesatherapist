@@ -53,6 +53,7 @@ const defaultFaqs: FaqItem[] = [
 interface FaqSectionProps {
   id?: string;
   title?: string;
+  subtitle?: string;
   faqs?: FaqItem[];
   bg?: string;
   className?: string;
@@ -65,6 +66,7 @@ interface FaqSectionProps {
 export function FaqSection({
   id = "faq",
   title = "Frequently Asked Questions",
+  subtitle = "Get answers to common questions about ESA letters and our service.",
   faqs: customFaqs,
   bg = "bg-background",
   className,
@@ -86,6 +88,7 @@ export function FaqSection({
         <div className="mx-auto max-w-[1180px]">
           <div className="mx-auto mb-10 max-w-[880px] text-center lg:mb-12">
             <h2 className="heading-h2 text-primary">{title}</h2>
+            {subtitle && <p className="body-large mx-auto mt-3 max-w-[760px] text-body-text">{subtitle}</p>}
           </div>
 
           <div className="grid gap-8 lg:grid-cols-[320px_minmax(0,1fr)] lg:gap-14">
@@ -144,6 +147,7 @@ export function FaqSection({
       <div className="max-w-[1442px] mx-auto px-4 sm:px-6 lg:px-12">
         <div className="text-center max-w-[1254px] mx-auto mb-14 space-y-2">
           <h2 className="heading-h2">{title}</h2>
+          {subtitle && <p className="body-large">{subtitle}</p>}
         </div>
 
         <div className="flex flex-col lg:flex-row items-center lg:items-start justify-center gap-8 lg:gap-8 xl:gap-[60px] max-w-[1184px] mx-auto relative">

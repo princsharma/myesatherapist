@@ -64,6 +64,9 @@ export function StatesFaqSection() {
           <h2 className="heading-h2 font-heading font-bold tracking-tight text-primary mb-3">
             Frequently Asked Questions
           </h2>
+          <p className="font-sans font-semibold text-base sm:text-lg leading-relaxed text-body-text">
+            Explore ESA letter information by state, including local requirements, housing rights, applicable laws, and the process for getting an ESA letter.
+          </p>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">

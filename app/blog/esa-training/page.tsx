@@ -127,6 +127,7 @@ export default function EsaTrainingPage() {
         <FaqSection
           id="faq"
           title="Frequently Asked Questions"
+          subtitle="Get answers to common questions about ESA letters and our service."
           faqs={esaTrainingFaqs}
           bg="bg-background"
         />
