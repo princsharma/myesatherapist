@@ -44,7 +44,7 @@ export const POLICIES_DATA: PolicyDocument[] = [
     "rawTitle": "Privacy Policy | My ESA Therapist — Layout Mockup",
     "eyebrow": "Your Privacy Matters",
     "lede": "Learn how we collect, use, protect, and share information when you use our website and services.",
-    "updatedDate": "December 25, 2025",
+    "updatedDate": "December 25, 2026",
     "heroStats": [],
     "relatedLinks": [
       {
@@ -621,7 +621,7 @@ export const POLICIES_DATA: PolicyDocument[] = [
       "Information is collected only when necessary",
       "Transparency and trust guide our practices"
     ],
-    "reviewerLine": "Content reviewed by Robert Staaf · Last updated: December 25, 2025"
+    "reviewerLine": "Content reviewed by Robert Staaf · Last updated: December 25, 2026"
   },
   {
     "slug": "terms-of-use",
@@ -630,7 +630,7 @@ export const POLICIES_DATA: PolicyDocument[] = [
     "rawTitle": "Terms of Use | My ESA Therapist — Layout Mockup",
     "eyebrow": "Legal & Service Policies",
     "lede": "The rules and responsibilities that apply when you access My ESA Therapist and use our platform for an ESA evaluation.",
-    "updatedDate": "December 30, 2025",
+    "updatedDate": "December 30, 2026",
     "heroStats": [],
     "relatedLinks": [],
     "tocItems": [
@@ -1286,7 +1286,7 @@ export const POLICIES_DATA: PolicyDocument[] = [
       "No outcomes are guaranteed",
       "Transparency, compliance, and ethical standards guide our services"
     ],
-    "reviewerLine": "Content reviewed by Robert Staaf · Last updated: December 30, 2025"
+    "reviewerLine": "Content reviewed by Robert Staaf · Last updated: December 30, 2026"
   },
   {
     "slug": "refund-policy",
@@ -1295,7 +1295,7 @@ export const POLICIES_DATA: PolicyDocument[] = [
     "rawTitle": "Refund & Cancellation Policy | My ESA Therapist — Layout Mockup",
     "eyebrow": "Fees & Refunds",
     "lede": "How eligibility for a refund is determined, when refunds are and aren't available, and how requests are reviewed and processed.",
-    "updatedDate": "December 29, 2025",
+    "updatedDate": "December 29, 2026",
     "heroStats": [],
     "relatedLinks": [],
     "tocItems": [
@@ -1767,7 +1767,7 @@ export const POLICIES_DATA: PolicyDocument[] = [
       "Refunds are available at 100% with no provider fee deduction.",
       "Transparency, ethics, and regulatory compliance guide our process."
     ],
-    "reviewerLine": "Content reviewed by Robert Staaf · Last updated: December 29, 2025"
+    "reviewerLine": "Content reviewed by Robert Staaf · Last updated: December 29, 2026"
   },
   {
     "slug": "consent-for-telehealth",
@@ -1776,7 +1776,7 @@ export const POLICIES_DATA: PolicyDocument[] = [
     "rawTitle": "Consent for Telehealth | My ESA Therapist",
     "eyebrow": "Legal & Clinical Consent",
     "lede": "Before your evaluation, please review how telehealth works at My ESA Therapist, what to expect from a video-based clinical session, and the rights you hold as a client.",
-    "updatedDate": "December 30, 2025",
+    "updatedDate": "December 30, 2026",
     "heroStats": [],
     "relatedLinks": [
       {
@@ -2327,7 +2327,7 @@ export const POLICIES_DATA: PolicyDocument[] = [
       "Your information is kept confidential, consistent with HIPAA and law",
       "Providers are matched to your state of licensure"
     ],
-    "reviewerLine": "Content reviewed by Robert Staaf · Last updated: December 30, 2025"
+    "reviewerLine": "Content reviewed by Robert Staaf · Last updated: December 30, 2026"
   },
   {
     "slug": "hipaa-compliance",
@@ -2336,7 +2336,7 @@ export const POLICIES_DATA: PolicyDocument[] = [
     "rawTitle": "HIPAA Compliance & Data Privacy | My ESA Therapist — Layout Mockup",
     "eyebrow": "Privacy & Data Protection",
     "lede": "How we protect your personal and health information, how HIPAA applies to ESA evaluations, and the rights you have regarding your data.",
-    "updatedDate": "December 30, 2025",
+    "updatedDate": "December 30, 2026",
     "heroStats": [
       {
         "num": "50 States",
@@ -2800,7 +2800,7 @@ export const POLICIES_DATA: PolicyDocument[] = [
       "Licensed professionals control evaluations",
       "No guarantees: only ethical, confidential care"
     ],
-    "reviewerLine": "Content reviewed by Robert Staaf · Last updated: December 30, 2025"
+    "reviewerLine": "Content reviewed by Robert Staaf · Last updated: December 30, 2026"
   },
   {
     "slug": "editorial-policy",
@@ -2809,7 +2809,7 @@ export const POLICIES_DATA: PolicyDocument[] = [
     "rawTitle": "Editorial Policy | My ESA Therapist",
     "eyebrow": "Editorial & Content Standards",
     "lede": "How we research, write, review, and maintain the educational content on My ESA Therapist, so what you read here is accurate, current, and clinically sound.",
-    "updatedDate": "December 30, 2025",
+    "updatedDate": "December 30, 2026",
     "heroStats": [],
     "relatedLinks": [
       {
@@ -3224,7 +3224,7 @@ export const POLICIES_DATA: PolicyDocument[] = [
       "Authors and reviewers are disclosed on every article",
       "Content informs, but does not replace, an individualized evaluation"
     ],
-    "reviewerLine": "Content reviewed by Robert Staaf · Last updated: December 30, 2025"
+    "reviewerLine": "Content reviewed by Robert Staaf · Last updated: December 30, 2026"
   },
   {
     "slug": "disclaimer-and-policies",
@@ -3233,7 +3233,7 @@ export const POLICIES_DATA: PolicyDocument[] = [
     "rawTitle": "Disclaimer & Policies | My ESA Therapist",
     "eyebrow": "General Disclaimer",
     "lede": "A plain-language summary of what My ESA Therapist is, what it is not, and where to find the full policies that govern your use of our website and services.",
-    "updatedDate": "December 30, 2025",
+    "updatedDate": "December 30, 2026",
     "heroStats": [],
     "relatedLinks": [
       {
@@ -3564,7 +3564,7 @@ export const POLICIES_DATA: PolicyDocument[] = [
       "No outcome or approval is guaranteed",
       "Detailed policies govern each specific topic; this page is a summary"
     ],
-    "reviewerLine": "Content reviewed by Robert Staaf · Last updated: December 30, 2025"
+    "reviewerLine": "Content reviewed by Robert Staaf · Last updated: December 30, 2026"
   },
   {
     "slug": "accessibility-statement",
@@ -3573,7 +3573,7 @@ export const POLICIES_DATA: PolicyDocument[] = [
     "rawTitle": "Accessibility Statement | My ESA Therapist",
     "eyebrow": "Accessibility Commitment",
     "lede": "We want every visitor, including people who use assistive technology, to be able to access information and services on My ESA Therapist. Here's how we approach that, and how to reach us if something isn't working for you.",
-    "updatedDate": "December 30, 2025",
+    "updatedDate": "December 30, 2026",
     "heroStats": [],
     "relatedLinks": [
       {
@@ -3897,7 +3897,7 @@ export const POLICIES_DATA: PolicyDocument[] = [
       "Some third-party tools and legacy content may have limitations",
       "We welcome feedback and respond to reported barriers"
     ],
-    "reviewerLine": "Content reviewed by Robert Staaf · Last updated: December 30, 2025"
+    "reviewerLine": "Content reviewed by Robert Staaf · Last updated: December 30, 2026"
   }
 ];
 

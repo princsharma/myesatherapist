@@ -59,7 +59,7 @@ export default function EditorialPolicyPage() {
         "name": "Editorial Policy | My ESA Therapist",
         "description":
           "Learn how My ESA Therapist creates, reviews, updates, and maintains accurate, trustworthy, and helpful educational content about emotional support animals and mental health.",
-        "dateModified": "2025-12-30",
+        "dateModified": "2026-12-30",
         "isPartOf": {
           "@type": "WebSite",
           "@id": "https://myesatherapist.com/#website",

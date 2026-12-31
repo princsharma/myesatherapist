@@ -59,7 +59,7 @@ export default function HipaaCompliancePage() {
         "name": "HIPAA Compliance & Data Privacy | My ESA Therapist",
         "description":
           "My ESA Therapist follows HIPAA-aligned standards to protect your data during ESA evaluations conducted by licensed mental health professionals.",
-        "dateModified": "2025-12-30",
+        "dateModified": "2026-12-30",
         "isPartOf": {
           "@type": "WebSite",
           "@id": "https://myesatherapist.com/#website",

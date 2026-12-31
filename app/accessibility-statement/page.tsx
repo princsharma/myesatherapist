@@ -59,7 +59,7 @@ export default function AccessibilityStatementPage() {
         "name": "Accessibility Statement | My ESA Therapist",
         "description":
           "Learn about My ESA Therapist’s commitment to digital accessibility and efforts to provide an accessible, inclusive online experience for all visitors.",
-        "dateModified": "2025-12-30",
+        "dateModified": "2026-12-30",
         "isPartOf": {
           "@type": "WebSite",
           "@id": "https://myesatherapist.com/#website",
