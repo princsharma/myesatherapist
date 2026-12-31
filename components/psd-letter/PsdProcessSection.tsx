@@ -40,7 +40,7 @@ export function PsdProcessSection() {
             Three-Step Process
           </h2>
           <p className="body-large max-w-xl lg:mt-2">
-            From PSD consultation to PSD letter delivery, everything happens online. No paperwork, no waiting rooms, just a simple path to a legitimate psychiatric service dog letter and professional documentation.
+            From PSD consultation to letter delivery, everything happens online. No paperwork, no waiting rooms, just a simple path to a legitimate psychiatric service dog letter and professional documentation.
           </p>
         </div>
 
@@ -123,7 +123,7 @@ export function PsdProcessSection() {
             Start Your Consultation
           </CtaButton>
           <p className="body-small text-center">
-            100% Refund If No ESA Letter Is Issued
+            100% Refund If No PSD Letter Is Issued
           </p>
         </div>
 
