@@ -145,7 +145,7 @@ export const SEO_SETTINGS: Record<string, SheetSeo> = {
     "ogType": "article"
   },
   "/esa-laws/": {
-    "title": "ESA Laws 2026: Federal & State Rules | My ESA Therapist",
+    "title": "ESA Laws: Federal & State Rules | My ESA Therapist",
     "description": "Complete guide to ESA laws in the U.S. Covers housing rights, landlord rules, ESA letters, state regulations, and what federal law does and doesn't allow.",
     "robots": "full",
     "ogType": "website"

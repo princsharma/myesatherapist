@@ -327,7 +327,7 @@ const STATE_LAWS_INTRO = [
   "State laws can add requirements for emotional support animals, while housing providers must also follow applicable federal fair housing protections. Under federal law, ESAs do not have the public-access rights of service animals, so businesses generally do not have to admit an ESA.",
   "In housing, a person may request an assistance animal as a reasonable accommodation. If the disability or need for the animal is not obvious, a housing provider may request reliable information supporting the request. Federal law does not require a specific ESA letter format or a particular method for submitting an accommodation request.",
   "State requirements vary. Some states, like California require a minimum 30 days provider-client relationship, specific licensing requirements, or particular evaluation standards before documentation can be issued. Some states, like Florida, also impose penalties for falsely representing a service animal, although these laws generally concern service-animal misrepresentation rather than ESA requests.",
-  "Because requirements can vary and change, renters should check the current federal, state, and local rules that apply to their housing situation.",
+  "Pet fee and deposit exemptions apply to qualifying assistance-animal accommodation requests under applicable fair housing laws. Tenants remain responsible for any damage caused by their animals. These protections are subject to individual circumstances and applicable federal and state laws. Because requirements can vary and change, renters should check the current federal, state, and local rules that apply to their housing situation.",
 ];
 
 export function EsaLawsStateSection() {
