@@ -1,3 +1,5 @@
+import { ESA_LAWS_FAQS } from "@/data/esaLawsFaqs";
+
 export const esaLawsSchema = {
   "@context": "https://schema.org",
   "@graph": [
@@ -102,7 +104,7 @@ export const esaLawsSchema = {
       "@type": "WebPage",
       "@id": "https://myesatherapist.com/esa-laws/#webpage",
       "url": "https://myesatherapist.com/esa-laws/",
-      "name": "ESA Laws 2026: Federal & State Rules | My ESA Therapist",
+      "name": "ESA Laws: Federal & State Rules | My ESA Therapist",
       "description": "Complete guide to ESA laws in the U.S. Covers housing rights, landlord rules, ESA letters, state regulations, and what federal law does and doesn't allow.",
       "isPartOf": {
         "@id": "https://myesatherapist.com/#website"
@@ -326,40 +328,14 @@ export const esaLawsSchema = {
     {
       "@type": "FAQPage",
       "@id": "https://myesatherapist.com/esa-laws/#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Are ESA letters legally required?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Under federal ESA law, housing providers can ask for reliable documentation when someone requests an ESA. In most cases, this is an ESA letter from a licensed medical professional issued after a clinical evaluation of the individual, their disability, and their need for an ESA."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can Landlords Deny ESAs?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Landlords generally cannot deny ESAs under federal law. However, they can refuse a request if they can prove the ESA would cause major property damage, create an undue financial or administrative burden, or directly threaten health and safety, or if the accommodation would fundamentally change the nature of the housing."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do ESA laws apply nationwide?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Federal ESA laws apply across all fifty states, including the Fair Housing Act. Some states have additional rules, such as requiring an ongoing relationship of 30 days or more between the individual and a licensed mental health professional before issuing an ESA letter."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Are online ESA evaluations legal?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Online ESA evaluations are legal if conducted by a licensed healthcare professional through a HIPAA-compliant telehealth platform following state guidelines. Instant or guaranteed approvals after a short online questionnaire are not valid, nor are registrations, certificates, or IDs purchased without a proper clinical evaluation."
-          }
+      "mainEntity": ESA_LAWS_FAQS.map((faq) => ({
+        "@type": "Question",
+        "name": faq.q,
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": faq.a
         }
-      ]
+      }))
     }
   ]
 };

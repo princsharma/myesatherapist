@@ -11,13 +11,13 @@ import { EsaLawsFederalSection } from "@/components/esa-laws/EsaLawsFederalSecti
 import { EsaLawsStateSection } from "@/components/esa-laws/EsaLawsStateSection";
 import { EsaLawsSituationSection } from "@/components/esa-laws/EsaLawsSituationSection";
 import { FaqSection } from "@/components/home/FaqSection";
-import { ESA_LAWS_FAQS } from "@/components/esa-laws/EsaLawsFaqSection";
+import { ESA_LAWS_FAQS } from "@/data/esaLawsFaqs";
 import { CtaBanner } from "@/components/home/CtaBanner";
 import { esaLawsSchema } from "@/data/schemas/esaLawsSchema";
 import { socialImage, withFeatureImage } from "@/data/socialImages";
 
 export const metadata: Metadata = applySheetSeo({
-  title: "ESA Laws 2026: Federal & State Rules | My ESA Therapist",
+  title: "ESA Laws: Federal & State Rules | My ESA Therapist",
   description:
     "Complete guide to ESA laws in the U.S. Covers housing rights, landlord rules, ESA letters, state regulations, and what federal law does and doesn't allow.",
   alternates: {
@@ -31,7 +31,7 @@ export const metadata: Metadata = applySheetSeo({
     "max-video-preview": -1,
   },
   openGraph: {
-    title: "ESA Laws 2026: Federal & State Rules | My ESA Therapist",
+    title: "ESA Laws: Federal & State Rules | My ESA Therapist",
     description:
       "Complete guide to ESA laws in the U.S. Covers housing rights, landlord rules, ESA letters, state regulations, and what federal law does and doesn't allow.",
     url: "https://myesatherapist.com/esa-laws/",
@@ -44,7 +44,7 @@ export const metadata: Metadata = applySheetSeo({
     card: "summary_large_image",
     site: "@MyESATherapist",
     creator: "@MyESATherapist",
-    title: "ESA Laws 2026: Federal & State Rules | My ESA Therapist",
+    title: "ESA Laws: Federal & State Rules | My ESA Therapist",
     description:
       "Complete guide to ESA laws in the U.S. Covers housing rights, landlord rules, ESA letters, state regulations, and what federal law does and doesn't allow.",
     images: socialImage("esa-laws", "Emotional support animal laws by state").twitter,

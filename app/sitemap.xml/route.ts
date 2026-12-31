@@ -3,6 +3,8 @@ import { BLOG_POSTS } from "@/data/blogsData";
 import { AUTHORS_DATA } from "@/data/authorsData";
 import { DOCTORS_DATA } from "@/data/doctorsData";
 import { VIDEO_TESTIMONIALS } from "@/data/videoTestimonials";
+import { getPolicyBySlug } from "@/data/policiesData";
+import { esaLawsAlabamaSchemas } from "@/data/schemas/esaLawsAlabamaSchema";
 import { SITE_URL } from "@/lib/site";
 
 export const revalidate = 3600;
@@ -13,17 +15,43 @@ interface SitemapEntry {
   path: string;
   changefreq: ChangeFreq;
   priority: number;
+  /** Date of the last real content edit. Leave out when unknown: never use today. */
   lastmod?: Date;
 }
 
 function parseDate(value?: string): Date | undefined {
   if (!value) return undefined;
-  const d = new Date(value);
+  // Dates written in words are read as UTC so the day is the same on every machine.
+  const d = new Date(/^\d{4}-/.test(value) ? value : `${value} UTC`);
   return Number.isNaN(d.getTime()) ? undefined : d;
 }
 
 function startOfDayUtc(d: Date): Date {
   return new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate()));
+}
+
+/** The first dateModified a page's structured data declares. */
+function schemaDate(node: unknown): Date | undefined {
+  if (!node || typeof node !== "object") return undefined;
+  const own = (node as { dateModified?: unknown }).dateModified;
+  if (typeof own === "string") return parseDate(own);
+  for (const child of Object.values(node)) {
+    const found = schemaDate(child);
+    if (found) return found;
+  }
+  return undefined;
+}
+
+/** The newest post date, for the blog index and category pages. */
+function latestPostDate(categorySlug?: string): Date | undefined {
+  const times = BLOG_POSTS.filter((p) => !categorySlug || p.categorySlug === categorySlug)
+    .map((p) => parseDate(p.lastUpdated)?.getTime())
+    .filter((t): t is number => t !== undefined);
+  return times.length ? new Date(Math.max(...times)) : undefined;
+}
+
+function policyDate(slug: string): Date | undefined {
+  return parseDate(getPolicyBySlug(slug)?.updatedDate);
 }
 
 function absolute(pathOrUrl: string): string {
@@ -64,26 +92,31 @@ function buildEntries(): SitemapEntry[] {
     { path: "/contributors/awais-arshad/", changefreq: "monthly", priority: 0.5 },
     { path: "/esa-doctors/", changefreq: "weekly", priority: 0.7 },
 
-    { path: "/blog/", changefreq: "weekly", priority: 0.7 },
-    { path: "/blog/esa-guide/", changefreq: "monthly", priority: 0.6 },
-    { path: "/blog/esa-training/", changefreq: "monthly", priority: 0.6 },
-    { path: "/blog/qualifying-conditions/", changefreq: "monthly", priority: 0.6 },
-    { path: "/esa-laws/", changefreq: "weekly", priority: 0.7 },
-    { path: "/esa-laws/alabama/", changefreq: "monthly", priority: 0.5 },
+    { path: "/blog/", changefreq: "weekly", priority: 0.7, lastmod: latestPostDate() },
+    { path: "/blog/esa-guide/", changefreq: "monthly", priority: 0.6, lastmod: latestPostDate("esa-guide") },
+    { path: "/blog/esa-training/", changefreq: "monthly", priority: 0.6, lastmod: latestPostDate("esa-training") },
+    { path: "/blog/qualifying-conditions/", changefreq: "monthly", priority: 0.6, lastmod: latestPostDate("qualifying-conditions") },
+    { path: "/esa-laws/", changefreq: "weekly", priority: 0.7, lastmod: parseDate("2026-12-31") },
+    { path: "/esa-laws/alabama/", changefreq: "monthly", priority: 0.5, lastmod: schemaDate(esaLawsAlabamaSchemas) },
     { path: "/state/", changefreq: "weekly", priority: 0.7 },
-    { path: "/disclaimer/", changefreq: "yearly", priority: 0.3 },
-    { path: "/editorial-policy/", changefreq: "yearly", priority: 0.3 },
-    { path: "/accessibility-statement/", changefreq: "yearly", priority: 0.3 },
-    { path: "/telehealth-consent/", changefreq: "yearly", priority: 0.3 },
+    { path: "/disclaimer/", changefreq: "yearly", priority: 0.3, lastmod: policyDate("disclaimer-and-policies") },
+    { path: "/editorial-policy/", changefreq: "yearly", priority: 0.3, lastmod: policyDate("editorial-policy") },
+    { path: "/accessibility-statement/", changefreq: "yearly", priority: 0.3, lastmod: policyDate("accessibility-statement") },
+    { path: "/telehealth-consent/", changefreq: "yearly", priority: 0.3, lastmod: policyDate("consent-for-telehealth") },
 
-    { path: "/privacy-policy/", changefreq: "yearly", priority: 0.3 },
-    { path: "/terms-of-use/", changefreq: "yearly", priority: 0.3 },
-    { path: "/refund-policy/", changefreq: "yearly", priority: 0.3 },
-    { path: "/hipaa-compliance/", changefreq: "yearly", priority: 0.3 },
+    { path: "/privacy-policy/", changefreq: "yearly", priority: 0.3, lastmod: policyDate("privacy-policy") },
+    { path: "/terms-of-use/", changefreq: "yearly", priority: 0.3, lastmod: policyDate("terms-of-use") },
+    { path: "/refund-policy/", changefreq: "yearly", priority: 0.3, lastmod: policyDate("refund-policy") },
+    { path: "/hipaa-compliance/", changefreq: "yearly", priority: 0.3, lastmod: policyDate("hipaa-compliance") },
   ];
 
   for (const state of Object.values(STATES_DATA)) {
-    entries.push({ path: `/esa-letter-${state.slug}/`, changefreq: "monthly", priority: 0.8 });
+    entries.push({
+      path: `/esa-letter-${state.slug}/`,
+      changefreq: "monthly",
+      priority: 0.8,
+      lastmod: schemaDate(state.schema),
+    });
   }
 
   for (const post of BLOG_POSTS) {
@@ -120,15 +153,14 @@ function buildEntries(): SitemapEntry[] {
 }
 
 export function GET() {
-  const now = new Date();
-
   const urls = buildEntries()
     .map((e) => {
-      const lastmod = startOfDayUtc(e.lastmod ?? now).toISOString().slice(0, 10);
       return [
         "  <url>",
         `    <loc>${escapeXml(absolute(e.path))}</loc>`,
-        `    <lastmod>${lastmod}</lastmod>`,
+        ...(e.lastmod
+          ? [`    <lastmod>${startOfDayUtc(e.lastmod).toISOString().slice(0, 10)}</lastmod>`]
+          : []),
         `    <changefreq>${e.changefreq}</changefreq>`,
         `    <priority>${e.priority}</priority>`,
         "  </url>",
