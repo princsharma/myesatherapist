@@ -99,8 +99,7 @@ export default function ContributorsPage() {
 
         <FaqSection
           id="faq"
-          title="Frequently Asked Questions About Our Contributors"
-          subtitle="Learn about our contributors' qualifications, expertise, and roles in reviewing content."
+          title="Frequently Asked Questions"
           faqs={CONTRIBUTORS_FAQS}
           bg="bg-background"
         />

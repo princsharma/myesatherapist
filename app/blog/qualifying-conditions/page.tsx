@@ -118,8 +118,7 @@ export default function QualifyingConditionsPage() {
 
         <FaqSection
           id="faq"
-          title="Frequently Asked Questions About ESA Qualifying Conditions"
-          subtitle="Get answers to common questions about ESA letters and our service."
+          title="Frequently Asked Questions"
           faqs={qualifyingConditionsFaqs}
           bg="bg-background"
         />

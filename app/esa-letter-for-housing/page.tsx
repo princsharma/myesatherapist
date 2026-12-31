@@ -133,7 +133,6 @@ export default function EsaLetterForHousingPage() {
         <FaqSection
           id="faq"
           bg="bg-background"
-          subtitle="Everything you need to know about an ESA letter for housing"
           faqs={HOUSING_FAQS}
         />
         <CtaBanner

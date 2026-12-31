@@ -113,8 +113,7 @@ export default function AboutUsPage() {
 
         <FaqSection
           bg="bg-background"
-          title="Frequently Asked Questions About My ESA Therapist and Our Process"
-          subtitle="Get answers to common questions about our mission, evaluations, and process."
+          title="Frequently Asked Questions"
           faqs={ABOUT_FAQS}
         />
 

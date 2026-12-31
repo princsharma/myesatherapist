@@ -56,14 +56,12 @@ const DEFAULT_BLOG_FAQS: BlogFaqItem[] = [
 interface BlogFaqSectionProps {
   id?: string;
   title?: string;
-  subtitle?: string;
   faqs?: BlogFaqItem[];
 }
 
 export function BlogFaqSection({
   id = "faqs",
-  title = "Frequently Asked Questions About ESA Letters and Evaluations",
-  subtitle = "Get answers to common questions about ESA letters and our service.",
+  title = "Frequently Asked Questions",
   faqs: customFaqs,
 }: BlogFaqSectionProps) {
   const [openIdx, setOpenIdx] = useState<number | null>(null);
@@ -79,11 +77,6 @@ export function BlogFaqSection({
         <h2 className="heading-h2 text-primary">
           {title}
         </h2>
-        {subtitle && (
-          <p className="body-text text-body-text max-w-[588px]">
-            {subtitle}
-          </p>
-        )}
       </div>
 
       <div className="w-full max-w-[951px] space-y-4 sm:space-y-5">

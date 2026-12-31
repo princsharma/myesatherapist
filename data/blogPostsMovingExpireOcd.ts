@@ -623,7 +623,6 @@ export function movingExpireOcdPosts({
         },
       ],
       faqSectionTitle: "Frequently Asked Questions",
-      faqSectionSubtitle: "Get quick answers to all your queries about an ESA for OCD, how you can get one, and what the process looks like.",
       faqSectionId: "faqs",
       bottomCta,
     },

@@ -196,7 +196,6 @@ export const QUALIFYING_DOC_POSTS: BlogArticle[] = [
       },
     ],
     faqSectionTitle: "Frequently Asked Questions",
-    faqSectionSubtitle: "Find quick answers about ESA eligibility for social anxiety, evaluation requirements, potential benefits, and housing rights.",
     faqSectionId: "faqs",
     finalThoughts: {
       id: "inconclusion",
@@ -362,7 +361,6 @@ export const QUALIFYING_DOC_POSTS: BlogArticle[] = [
       },
     ],
     faqSectionTitle: "Frequently Asked Questions",
-    faqSectionSubtitle: "Find quick answers about ESA eligibility for panic disorder, evaluation requirements, emotional support benefits, and housing protections.",
     faqSectionId: "faqs",
     finalThoughts: {
       id: "bottomline",
@@ -569,7 +567,6 @@ export const QUALIFYING_DOC_POSTS: BlogArticle[] = [
       },
     ],
     faqSectionTitle: "Frequently Asked Questions",
-    faqSectionSubtitle: "Find quick answers about ESA eligibility for grief and bereavement, emotional support benefits, evaluation requirements, and housing protections.",
     faqSectionId: "faqs",
     bottomCta,
   },

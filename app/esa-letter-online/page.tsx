@@ -111,8 +111,7 @@ export default function EsaLetterOnlinePage() {
         <FaqSection
           id="faq"
           bg="bg-white"
-          title="Frequently Asked Questions About Getting an ESA Letter Online"
-          subtitle="Everything you need to know about getting your ESA letter"
+          title="Frequently Asked Questions"
           faqs={[
             {
               num: "01.",
