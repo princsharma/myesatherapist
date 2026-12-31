@@ -10,13 +10,6 @@ const ITEMS = [
     iconClass: "w-[72px] h-[64px] sm:w-[88px] sm:h-[76px]",
   },
   {
-    src: "/video-testimonial/video-testimonial-trustsection-rating.webp",
-    alt: "Average Rating",
-    value: "4.9/5",
-    label: "Average Rating",
-    iconClass: "w-[72px] h-[60px] sm:w-[88px] sm:h-[72px]",
-  },
-  {
     src: "/video-testimonial/video-testimonial-trustsection-acceptancerate.webp",
     alt: "Money-Back Guarantee",
     value: "100%",
