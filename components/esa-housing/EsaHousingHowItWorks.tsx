@@ -29,7 +29,7 @@ export function EsaHousingHowItWorks() {
       subtitle="A simple 3-step process to complete your housing esa letter evaluation"
       steps={STEPS}
       buttonText="Get Started"
-      note="If not approved after your evaluation? You get a full refund."
+      note="Not approved after your ESA evaluation? You get a full refund!"
       paymentNote="We authorize your payment first, but we will only charge it after your evaluation is completed."
     />
   );
