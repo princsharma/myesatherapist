@@ -9,7 +9,7 @@ export function EsaRenewalHousingSection() {
     <section className="w-full bg-background pt-12 pb-16 sm:pb-20 lg:pb-24">
       <div className="max-w-[1040px] mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-8 sm:space-y-10">
         <h2 className="heading-h2 font-heading font-bold text-primary tracking-tight max-w-[980px] mx-auto">
-          Renewals for Housing Accommodation Requests
+          ESA Letter Renewals for Housing Accommodation Requests
         </h2>
 
         <div className="mx-auto max-w-[960px] space-y-4 text-body-text">
