@@ -128,6 +128,7 @@ export default function PsdLetterPage() {
           <PricingSection
             bgColor="bg-background"
             defaultPlan="psd"
+            heading="Simple, Transparent Plans & Pricing for Your PSD Evaluation"
             sectionClassName="py-16 lg:py-24"
           />
         </div>

@@ -260,7 +260,7 @@ export function PsdComparisonTable() {
             Start Your Consultation
           </CtaButton>
           <p className="body-small text-center">
-            100% Refund If No ESA Letter Is Issued
+            100% Refund If No PSD Letter Is Issued
           </p>
         </div>
       </div>
