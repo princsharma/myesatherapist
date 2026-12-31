@@ -3,6 +3,7 @@ import Image from "next/image";
 
 interface SituationEntry {
   image: string;
+  imagePosition?: string;
   title: string;
   description: string;
   bullets: string[];
@@ -21,7 +22,9 @@ const SITUATIONS: SituationEntry[] = [
     ],
   },
   {
-    image: "/esa-laws/esalaws-situation-colleges-dorms.webp",
+    image: "/esa-laws/esalaws-situation-colleges-dorms-student-with-cat.webp",
+    // Keeps the wording on the right of the picture inside the crop.
+    imagePosition: "right center",
     title: "ESA Laws for Colleges & Dorms",
     description:
       "Students with disabilities may request an assistance animal as a reasonable accommodation in college or university housing when applicable federal disability and fair housing laws cover the housing.",
@@ -67,6 +70,7 @@ function SituationCard({ entry }: { entry: SituationEntry }) {
           alt={entry.title}
           fill
           className="object-cover"
+          style={entry.imagePosition ? { objectPosition: entry.imagePosition } : undefined}
           loading="lazy"
           sizes="(min-width: 1024px) 560px, (max-width: 639px) 430px, 100vw"
         />
