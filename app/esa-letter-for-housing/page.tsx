@@ -114,7 +114,7 @@ export default function EsaLetterForHousingPage() {
           title="Online ESA Letter for Housing From Licensed Therapist"
           description="Connect with a licensed mental health professional for a secure online ESA evaluation. When clinically appropriate, documentation may be provided to support a housing-related accommodation request."
           buttonText="Start Your Application"
-          refundText="Not approved after your evaluation? You get a full refund."
+          refundText="Not approved after your ESA evaluation? You get a full refund!"
           showStats
           image="/esa-housing/esa-letter-housing-herosection.webp"
           imageMobile="/hero-image-for-mobile-all.webp"
@@ -133,7 +133,7 @@ export default function EsaLetterForHousingPage() {
         <FaqSection
           id="faq"
           bg="bg-background"
-          subtitle="Everything you need to know about an ESA letter for housing"
+          subtitle="Everything you need to know about an ESA letter for housing."
           faqs={HOUSING_FAQS}
         />
         <CtaBanner

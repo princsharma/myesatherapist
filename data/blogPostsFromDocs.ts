@@ -1815,6 +1815,7 @@ export const DOC_BLOG_POSTS: BlogArticle[] = [
       },
     ],
     faqSectionTitle: "Frequently Asked Questions",
+    faqSectionSubtitle: "Understand what an ESA letter is, what it includes, and how it supports housing accommodation requests.",
     faqSectionId: "faqs",
     nextStepIntro:
       "Now that you know what an ESA letter is, these guides can help you learn more about getting one and what to explore next.",

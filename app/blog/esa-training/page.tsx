@@ -100,7 +100,7 @@ export default function EsaTrainingPage() {
           intro={
             <p>
               Wondering whether your emotional support animal needs training? Here&apos;s the honest, complete answer,
-              including what changed in 2026 and what it means for your housing rights.
+              including what changed and what it means for your housing rights.
             </p>
           }
           aside={<EsaTrainingAnswerCard />}

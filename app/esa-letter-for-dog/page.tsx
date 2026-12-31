@@ -121,7 +121,7 @@ export default function EsaLetterForDogPage() {
           title="Get Your Emotional Support Dog Letter in 3 Easy Steps"
           subtitle="Complete your ESA evaluation for your dog to find out whether an ESA letter is appropriate for you."
           buttonText="Get Started"
-          note="If not approved after your evaluation? You get a full refund."
+          note="Not approved after your ESA evaluation? You get a full refund!"
           // paymentNote="We authorize your payment first, but we will only charge it after your evaluation is completed."
           steps={[
             {
@@ -149,7 +149,7 @@ export default function EsaLetterForDogPage() {
           bgColor="bg-background"
           title="Our Licensed Mental Health Professionals"
           subtitle="We connect individuals with licensed mental health professionals who are qualified to conduct evaluations and provide recommendations when clinically appropriate."
-          refundText="If not approved after your evaluation? You get a full refund."
+          refundText="Not approved after your ESA evaluation? You get a full refund!"
         />
         <EsaDogsRights />
         <EsaDogsComparison />
@@ -165,7 +165,7 @@ export default function EsaLetterForDogPage() {
         />
         <FaqSection
           title="Frequently Asked Questions"
-          subtitle=""
+          subtitle="Learn about ESA letters for dogs, including eligibility, evaluations, and housing requirements."
           faqs={DOG_FAQS}
           image={{ src: "/esa-dogs/faq-photo.webp", alt: "Woman kneeling beside her yellow Labrador on a forest path" }}
         />

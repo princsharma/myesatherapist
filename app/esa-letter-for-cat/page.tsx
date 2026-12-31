@@ -82,7 +82,7 @@ export default function EsaLetterForCatPage() {
           title="Three Steps to Get an ESA Letter for Cat Online"
           subtitle="Complete your ESA evaluation to find out if an emotional support cat letter is right for you."
           buttonText="Get Started"
-          note="If not approved after your evaluation? You get a full refund."
+          note="Not approved after your ESA evaluation? You get a full refund!"
           steps={[
             {
               image: "/esa-renewal/esa-renewal-processworks-step1.webp",
@@ -119,7 +119,7 @@ export default function EsaLetterForCatPage() {
           bgColor="bg-background"
           title="Our Licensed Mental Health Professionals"
           subtitle="We connect individuals with licensed mental health professionals who are qualified to conduct evaluations and provide recommendations when clinically appropriate."
-          refundText="If not approved after your evaluation? You get a full refund."
+          refundText="Not approved after your ESA evaluation? You get a full refund!"
         />
         <IconRow
           title="Your Emotional Support Cat Housing Rights"
@@ -142,7 +142,7 @@ export default function EsaLetterForCatPage() {
         />
         <FaqSection
           title="Frequently Asked Questions"
-          subtitle=""
+          subtitle="Find answers to common questions about ESA letters for cats, eligibility, housing rules, and evaluations."
           faqs={CAT_FAQS}
           image={{
             src: "/blog-images/esa-for-autism/calico-cat-sleeping-on-a-lap.webp",
