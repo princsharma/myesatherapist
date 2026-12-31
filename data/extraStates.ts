@@ -392,9 +392,7 @@ export const EXTRA_STATES: Record<string, StateData> = {
         "/myesa-state/Vermont/1x/All%20Other%20Vermont%20Cities.webp",
       ],
     ]),
-    faqTitle: "Frequently Asked Questions About ESA Letters in Vermont",
-    faqSubtitle:
-      "Get answers to all your queries regarding getting an emotional support animal letter in Vermont by looking at the most asked questions below!",
+    faqTitle: "Frequently Asked Questions",
     faqs: [
       {
         q: "Do Vermont Housing providers have the right to verify an ESA letter?",
@@ -432,7 +430,7 @@ export const EXTRA_STATES: Record<string, StateData> = {
       { id: "scams", label: "Truth vs. Myths About Emotional Support Animals in Vermont" },
       { id: "psd-vs-esa", label: "Psychiatric Service Dogs vs. Emotional Support Animals in Vermont" },
       { id: "available-cities", label: "Available Everywhere in Vermont" },
-      { id: "faq", label: "Frequently Asked Questions About ESA Letter in Vermont" },
+      { id: "faq", label: "Frequently Asked Questions" },
     ],
   },
   tennessee: {
@@ -682,8 +680,7 @@ export const EXTRA_STATES: Record<string, StateData> = {
         "/myesa-state/Tennessee/1x/All%20Other%20Tennessee%20Cities.webp",
       ],
     ]),
-    faqTitle: "Frequently Asked Questions About ESA Letters in Tennessee",
-    faqSubtitle: "Relax while we walk you through everything you need to know about ESA letters in Tennessee.",
+    faqTitle: "Frequently Asked Questions",
     faqs: [
       {
         q: "Can a landlord in Tennessee ask for a New ESA letter every year?",
@@ -721,7 +718,7 @@ export const EXTRA_STATES: Record<string, StateData> = {
       { id: "scams", label: "ESA Letters in Tennessee: Facts vs. Common Misconceptions" },
       { id: "psd-vs-esa", label: "Psychiatric Service Dogs vs. Emotional Support Animals in Tennessee" },
       { id: "available-cities", label: "Available Everywhere in Tennessee" },
-      { id: "faq", label: "Frequently Asked Questions About ESA Letter in Tennessee" },
+      { id: "faq", label: "Frequently Asked Questions" },
     ],
   },
   "rhode-island": {
@@ -970,8 +967,7 @@ export const EXTRA_STATES: Record<string, StateData> = {
         "/myesa-state/Rhode%20Island/4x/All%20Other%20Rhode%20Island%20Cities%20&%20Towns.webp",
       ],
     ]),
-    faqTitle: "Frequently Asked Questions About ESA Letters in Rhode Island",
-    faqSubtitle: "Get answers to all your queries regarding emotional support animal letters in Rhode Island!",
+    faqTitle: "Frequently Asked Questions",
     faqs: [
       {
         q: "Can a landlord in Rhode Island ask for additional verification of my ESA letter?",
@@ -1012,7 +1008,7 @@ export const EXTRA_STATES: Record<string, StateData> = {
       { id: "scams", label: "ESA Letter Rhode Island : Fake vs Reality" },
       { id: "psd-vs-esa", label: "Psychiatric Service Dogs vs. Emotional Support Animals in Rhode Island" },
       { id: "available-cities", label: "Available Everywhere in Rhode Island" },
-      { id: "faq", label: "Frequently Asked Questions About ESA Letters in Rhode Island" },
+      { id: "faq", label: "Frequently Asked Questions" },
     ],
   },
   "washington-dc": {
@@ -1249,9 +1245,7 @@ export const EXTRA_STATES: Record<string, StateData> = {
         "Whether you live in Shaw, Brookland, Anacostia, or another Washington, DC neighborhood, an ESA letter is available through our telehealth platform across the District.",
       ],
     ]),
-    faqTitle: "Frequently Asked Questions About ESA Letters in District of Columbia",
-    faqSubtitle:
-      "Find answers to common questions about getting an ESA letter in District of Columbia, including eligibility, evaluation requirements, and housing protections.",
+    faqTitle: "Frequently Asked Questions",
     faqs: [
       {
         q: "How can I get an ESA letter in District of Columbia?",
@@ -1287,7 +1281,7 @@ export const EXTRA_STATES: Record<string, StateData> = {
       { id: "scams", label: "District of Columbia ESA Letter: Facts and Myths" },
       { id: "psd-vs-esa", label: "Psychiatric Service Dogs vs. Emotional Support Animals in District of Columbia" },
       { id: "available-cities", label: "Available Everywhere in Washington, DC" },
-      { id: "faq", label: "Frequently Asked Questions About ESA Letters in District of Columbia" },
+      { id: "faq", label: "Frequently Asked Questions" },
     ],
   },
   "puerto-rico": {
@@ -1422,9 +1416,7 @@ export const EXTRA_STATES: Record<string, StateData> = {
       ["Mayagüez", "Mayagüez includes student housing and rentals on the west coast. Eligible residents can get an ESA letter in Mayagüez through licensed telehealth providers."],
       ["All Other Municipalities", "Whether you live in Arecibo, Dorado, Humacao, or another municipality, an ESA letter is available through our telehealth platform across Puerto Rico."],
     ]),
-    faqTitle: "Frequently Asked Questions About ESA Letters in Puerto Rico",
-    faqSubtitle:
-      "Find answers to common questions about getting an ESA letter in Puerto Rico, including eligibility, evaluation requirements, and housing protections.",
+    faqTitle: "Frequently Asked Questions",
     faqs: [
       {
         q: "How can an emotional support animal benefit my mental health?",
@@ -1460,7 +1452,7 @@ export const EXTRA_STATES: Record<string, StateData> = {
       { id: "scams", label: "Puerto Rico ESA Letter: Facts and Myths" },
       { id: "psd-vs-esa", label: "Psychiatric Service Dogs vs. Emotional Support Animals in Puerto Rico" },
       { id: "available-cities", label: "Available Everywhere in Puerto Rico" },
-      { id: "faq", label: "Frequently Asked Questions About ESA Letters in Puerto Rico" },
+      { id: "faq", label: "Frequently Asked Questions" },
     ],
   },
   "virgin-islands": {
@@ -1591,9 +1583,7 @@ export const EXTRA_STATES: Record<string, StateData> = {
       ["St. John", "St. John's limited housing inventory often comes with pet restrictions. Eligible residents can get an ESA letter in St. John through virtual evaluations."],
       ["Water Island", "Even on Water Island, ESA evaluations are available through our online telehealth platform."],
     ]),
-    faqTitle: "Frequently Asked Questions About ESA Letters in the Virgin Islands",
-    faqSubtitle:
-      "Look at the most frequently asked questions about an emotional support animal letter in the Virgin Islands to get your questions answered.",
+    faqTitle: "Frequently Asked Questions",
     faqs: [
       {
         q: "Can I have more than one ESA in my Virgin Islands residence?",
@@ -1629,7 +1619,7 @@ export const EXTRA_STATES: Record<string, StateData> = {
       { id: "scams", label: "ESA Letters in the Virgin Islands: Facts You Should Know" },
       { id: "psd-vs-esa", label: "Psychiatric Service Dogs vs. Emotional Support Animals in the Virgin Islands" },
       { id: "available-cities", label: "Available Everywhere in the U.S. Virgin Islands" },
-      { id: "faq", label: "Frequently Asked Questions About ESA Letters in the Virgin Islands" },
+      { id: "faq", label: "Frequently Asked Questions" },
     ],
   },
 };

@@ -744,9 +744,6 @@ export function BlogArticleContent({ article, variant = "classic" }: BlogArticle
                 }}
               />
               <h2 className="heading-h2 text-primary">Frequently Asked Questions</h2>
-              {article.faqSectionSubtitle ? (
-                <p className="body-text mt-3 text-body-text">{article.faqSectionSubtitle}</p>
-              ) : null}
               <ArticleFaqAccordion
                 items={article.faqs.map((f) => ({ q: f.q, a: renderFormattedText(f.a) }))}
               />
@@ -754,10 +751,6 @@ export function BlogArticleContent({ article, variant = "classic" }: BlogArticle
           ) : (
           <BlogFaqSection
             title="Frequently Asked Questions"
-            subtitle={
-              article.faqSectionSubtitle ||
-              "Answers from this article about eligibility, housing, and the evaluation."
-            }
             faqs={article.faqs.map((f) => ({ ...f, a: renderFormattedText(f.a) }))}
           />
           )}

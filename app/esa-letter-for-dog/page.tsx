@@ -165,7 +165,6 @@ export default function EsaLetterForDogPage() {
         />
         <FaqSection
           title="Frequently Asked Questions"
-          subtitle=""
           faqs={DOG_FAQS}
           image={{ src: "/esa-dogs/faq-photo.webp", alt: "Woman kneeling beside her yellow Labrador on a forest path" }}
         />

@@ -442,7 +442,6 @@ export function instantVeteransAutismPosts({
         },
       ],
       faqSectionTitle: "Frequently Asked Questions",
-      faqSectionSubtitle: "Get quick answers to your questions about ESA letters for veterans, how they are issued, and how ESAs for veterans are protected accommodations.",
       faqSectionId: "faqs",
       bottomCta,
     },

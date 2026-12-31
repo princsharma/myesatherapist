@@ -121,8 +121,7 @@ export default function EsaGuidePage() {
 
         <FaqSection
           id="faq"
-          title="Frequently Asked Questions About Emotional Support Animals"
-          subtitle=""
+          title="Frequently Asked Questions"
           faqs={esaGuideFaqs}
           bg="bg-background"
         />

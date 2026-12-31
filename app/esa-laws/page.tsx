@@ -74,8 +74,7 @@ export default function EsaLawsPage() {
         <EsaLawsSituationSection />
 
         <FaqSection
-          title="Common Questions About ESA Laws and Housing Accommodations"
-          subtitle="Get clear answers to the most frequently asked questions about emotional support animal laws and regulations."
+          title="Frequently Asked Questions"
           faqs={ESA_LAWS_FAQS}
           bg="bg-background"
         />

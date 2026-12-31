@@ -41,11 +41,8 @@ export function EsaLawsFaqSection() {
       <div className="max-w-[1178px] mx-auto">
         <div className="text-center max-w-[900px] mx-auto mb-10 sm:mb-14 space-y-2">
           <h2 className="heading-h2 font-heading font-bold text-primary tracking-[-0.0066em]">
-            Common Questions About ESA Laws and Housing Accommodations
+            Frequently Asked Questions
           </h2>
-          <p className="text-body-text text-base sm:text-[18px] font-semibold leading-[26px] sm:leading-[30px] font-sans">
-            Get clear answers to the most frequently asked questions about emotional support animal laws and regulations.
-          </p>
         </div>
 
         <div className="flex flex-col lg:flex-row items-center lg:items-start justify-center gap-8 xl:gap-[60px]">

@@ -90,8 +90,7 @@ export default function PricingPage() {
         <PricingWhyTrustSection />
 
         <FaqSection
-          title="Frequently Asked Questions About ESA Letter Pricing and Payment"
-          subtitle="Get answers to common questions about ESA & PSD letter pricing and how payment works."
+          title="Frequently Asked Questions"
           faqs={PRICING_FAQS}
         />
 

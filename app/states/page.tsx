@@ -97,8 +97,7 @@ export default function StatesDirectoryPage() {
         />
 
         <FaqSection
-          title="Frequently Asked Questions About ESA Letters in Your State"
-          subtitle="Explore ESA letter information by state, including local requirements, housing rights, applicable laws, and the process for getting an ESA letter."
+          title="Frequently Asked Questions"
           faqs={STATES_FAQS}
         />
 
