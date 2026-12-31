@@ -630,7 +630,7 @@ export const POLICIES_DATA: PolicyDocument[] = [
     "rawTitle": "Terms of Use | My ESA Therapist — Layout Mockup",
     "eyebrow": "Legal & Service Policies",
     "lede": "The rules and responsibilities that apply when you access My ESA Therapist and use our platform for an ESA evaluation.",
-    "updatedDate": "December 30, 2026",
+    "updatedDate": "December 31, 2026",
     "heroStats": [],
     "relatedLinks": [],
     "tocItems": [
@@ -955,12 +955,12 @@ export const POLICIES_DATA: PolicyDocument[] = [
                 "text": "Refunds are limited and subject to eligibility criteria"
               },
               {
-                "html": "Completed evaluations are non-refundable",
-                "text": "Completed evaluations are non-refundable"
+                "html": "100% refunds if ESA letter is not issued",
+                "text": "100% refunds if ESA letter is not issued"
               },
               {
-                "html": "Non-approval outcomes do not qualify for refunds",
-                "text": "Non-approval outcomes do not qualify for refunds"
+                "html": "Once an ESA letter is issued, no refunds will be provided",
+                "text": "Once an ESA letter is issued, no refunds will be provided"
               }
             ]
           }
@@ -1286,7 +1286,7 @@ export const POLICIES_DATA: PolicyDocument[] = [
       "No outcomes are guaranteed",
       "Transparency, compliance, and ethical standards guide our services"
     ],
-    "reviewerLine": "Content reviewed by Robert Staaf · Last updated: December 30, 2026"
+    "reviewerLine": "Content reviewed by Robert Staaf · Last updated: December 31, 2026"
   },
   {
     "slug": "refund-policy",
@@ -1295,7 +1295,7 @@ export const POLICIES_DATA: PolicyDocument[] = [
     "rawTitle": "Refund & Cancellation Policy | My ESA Therapist — Layout Mockup",
     "eyebrow": "Fees & Refunds",
     "lede": "How eligibility for a refund is determined, when refunds are and aren't available, and how requests are reviewed and processed.",
-    "updatedDate": "December 29, 2026",
+    "updatedDate": "December 31, 2026",
     "heroStats": [],
     "relatedLinks": [],
     "tocItems": [
@@ -1439,8 +1439,8 @@ export const POLICIES_DATA: PolicyDocument[] = [
         "blocks": [
           {
             "type": "paragraph",
-            "html": "Refunds are considered only in limited situations where the evaluation or verification process could not be completed as intended.",
-            "text": "Refunds are considered only in limited situations where the evaluation or verification process could not be completed as intended."
+            "html": "Refunds are considered in the situations listed below.",
+            "text": "Refunds are considered in the situations listed below."
           },
           {
             "type": "note",
@@ -1525,6 +1525,18 @@ export const POLICIES_DATA: PolicyDocument[] = [
                 "text": "Accidental or incorrect transactions confirmed through internal review"
               }
             ]
+          },
+          {
+            "type": "subblock",
+            "tag": "3.5",
+            "title": "ESA Letter Not Issued",
+            "paragraphs": [
+              {
+                "html": "If your evaluation is completed and an ESA letter is not issued, you will receive a 100% refund.",
+                "text": "If your evaluation is completed and an ESA letter is not issued, you will receive a 100% refund."
+              }
+            ],
+            "items": []
           }
         ]
       },
@@ -1553,18 +1565,6 @@ export const POLICIES_DATA: PolicyDocument[] = [
           {
             "type": "subblock",
             "tag": "4.2",
-            "title": "Non-Approval Determination",
-            "paragraphs": [
-              {
-                "html": "If the licensed mental health professional determines that an ESA recommendation is not clinically appropriate, this does not qualify for a refund.",
-                "text": "If the licensed mental health professional determines that an ESA recommendation is not clinically appropriate, this does not qualify for a refund."
-              }
-            ],
-            "items": []
-          },
-          {
-            "type": "subblock",
-            "tag": "4.3",
             "title": "Third-Party Decisions",
             "paragraphs": [
               {
@@ -1576,7 +1576,7 @@ export const POLICIES_DATA: PolicyDocument[] = [
           },
           {
             "type": "subblock",
-            "tag": "4.4",
+            "tag": "4.3",
             "title": "Change of Mind",
             "paragraphs": [
               {
@@ -1588,12 +1588,12 @@ export const POLICIES_DATA: PolicyDocument[] = [
           },
           {
             "type": "subblock",
-            "tag": "4.5",
+            "tag": "4.4",
             "title": "Misunderstanding of ESA Eligibility",
             "paragraphs": [
               {
-                "html": "ESA determinations are based solely on clinical judgment. Expectations regarding approval do not affect refund eligibility.",
-                "text": "ESA determinations are based solely on clinical judgment. Expectations regarding approval do not affect refund eligibility."
+                "html": "ESA determinations are based solely on clinical judgment. Once an ESA letter is issued, no refunds will be provided.",
+                "text": "ESA determinations are based solely on clinical judgment. Once an ESA letter is issued, no refunds will be provided."
               }
             ],
             "items": []
@@ -1767,7 +1767,7 @@ export const POLICIES_DATA: PolicyDocument[] = [
       "Refunds are available at 100% with no provider fee deduction.",
       "Transparency, ethics, and regulatory compliance guide our process."
     ],
-    "reviewerLine": "Content reviewed by Robert Staaf · Last updated: December 29, 2026"
+    "reviewerLine": "Content reviewed by Robert Staaf · Last updated: December 31, 2026"
   },
   {
     "slug": "consent-for-telehealth",
@@ -1776,7 +1776,7 @@ export const POLICIES_DATA: PolicyDocument[] = [
     "rawTitle": "Consent for Telehealth | My ESA Therapist",
     "eyebrow": "Legal & Clinical Consent",
     "lede": "Before your evaluation, please review how telehealth works at My ESA Therapist, what to expect from a video-based clinical session, and the rights you hold as a client.",
-    "updatedDate": "December 30, 2026",
+    "updatedDate": "December 31, 2026",
     "heroStats": [],
     "relatedLinks": [
       {
@@ -2284,8 +2284,12 @@ export const POLICIES_DATA: PolicyDocument[] = [
                 "text": "Late arrivals may result in a shortened session or the need to reschedule"
               },
               {
-                "html": "Completed sessions are generally non-refundable",
-                "text": "Completed sessions are generally non-refundable"
+                "html": "100% refunds if ESA letter is not issued",
+                "text": "100% refunds if ESA letter is not issued"
+              },
+              {
+                "html": "Once an ESA letter is issued, no refunds will be provided",
+                "text": "Once an ESA letter is issued, no refunds will be provided"
               }
             ]
           }
@@ -2327,7 +2331,7 @@ export const POLICIES_DATA: PolicyDocument[] = [
       "Your information is kept confidential, consistent with HIPAA and law",
       "Providers are matched to your state of licensure"
     ],
-    "reviewerLine": "Content reviewed by Robert Staaf · Last updated: December 30, 2026"
+    "reviewerLine": "Content reviewed by Robert Staaf · Last updated: December 31, 2026"
   },
   {
     "slug": "hipaa-compliance",

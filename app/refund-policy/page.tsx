@@ -59,7 +59,7 @@ export default function RefundPolicyPage() {
         "name": "Refund & Cancelation Policy",
         "description":
           "Review the refund policy of My ESA Therapist. Learn about eligibility, conditions, and how refunds are handled for ESA letter evaluations and services.",
-        "dateModified": "2026-12-30",
+        "dateModified": "2026-12-31",
         "isPartOf": {
           "@type": "WebSite",
           "@id": "https://myesatherapist.com/#website",

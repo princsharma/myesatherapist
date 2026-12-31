@@ -61,7 +61,7 @@ export default function TelehealthConsentPage() {
         "name": "Consent for Telehealth | My ESA Therapist",
         "description":
           "Review My ESA Therapist’s telehealth consent information, including virtual care, communication, privacy, and important considerations before receiving services online.",
-        "dateModified": "2026-12-30",
+        "dateModified": "2026-12-31",
         "isPartOf": {
           "@type": "WebSite",
           "@id": "https://myesatherapist.com/#website",
