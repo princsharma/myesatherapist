@@ -238,6 +238,7 @@ export function instantVeteransAutismPosts({
         },
       ],
       faqSectionTitle: "Frequently Asked Questions",
+      faqSectionSubtitle: "Find out what to know about instant ESA letters, online evaluations, and legitimate approval requirements.",
       faqSectionId: "faqs",
       bottomCta,
     },

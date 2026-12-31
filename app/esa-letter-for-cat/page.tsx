@@ -142,7 +142,7 @@ export default function EsaLetterForCatPage() {
         />
         <FaqSection
           title="Frequently Asked Questions"
-          subtitle=""
+          subtitle="Find answers to common questions about ESA letters for cats, eligibility, housing rules, and evaluations."
           faqs={CAT_FAQS}
           image={{
             src: "/blog-images/esa-for-autism/calico-cat-sleeping-on-a-lap.webp",

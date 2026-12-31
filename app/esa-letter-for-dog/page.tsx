@@ -165,7 +165,7 @@ export default function EsaLetterForDogPage() {
         />
         <FaqSection
           title="Frequently Asked Questions"
-          subtitle=""
+          subtitle="Learn about ESA letters for dogs, including eligibility, evaluations, and housing requirements."
           faqs={DOG_FAQS}
           image={{ src: "/esa-dogs/faq-photo.webp", alt: "Woman kneeling beside her yellow Labrador on a forest path" }}
         />
