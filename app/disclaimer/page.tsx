@@ -59,7 +59,7 @@ export default function DisclaimerPage() {
         "name": "Disclaimer | My ESA Therapist",
         "description":
           "Review the My ESA Therapist disclaimer covering website information, educational content, professional services, and important limitations of information provided online.",
-        "dateModified": "2025-12-30",
+        "dateModified": "2026-12-30",
         "isPartOf": {
           "@type": "WebSite",
           "@id": "https://myesatherapist.com/#website",

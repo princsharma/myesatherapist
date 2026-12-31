@@ -229,7 +229,7 @@ export default async function PolicyPage({ params }: PolicyPageProps) {
         "url": `https://myesatherapist.com/policies/${policy.slug}/`,
         "name": policy.pageTitle,
         "description": policy.lede,
-        "dateModified": "2025-12-30",
+        "dateModified": "2026-12-30",
         "isPartOf": {
           "@type": "WebSite",
           "@id": "https://myesatherapist.com/#website",

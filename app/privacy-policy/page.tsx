@@ -59,7 +59,7 @@ export default function PrivacyPolicyPage() {
         "name": "Privacy Policy | My ESA Therapist Data Protection & Security",
         "description":
           "Read the Privacy Policy of My ESA Therapist to learn how we collect, use, and protect your personal and health information with secure data practices.",
-        "dateModified": "2025-12-25",
+        "dateModified": "2026-12-25",
         "isPartOf": {
           "@type": "WebSite",
           "@id": "https://myesatherapist.com/#website",

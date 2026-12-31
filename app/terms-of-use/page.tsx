@@ -59,7 +59,7 @@ export default function TermsOfUsePage() {
         "name": "Terms of Use | My ESA Therapist Legal & Service Policies",
         "description":
           "Read the Terms of Use for My ESA Therapist, including service policies, user responsibilities, payments, and ESA evaluation guidelines.",
-        "dateModified": "2025-12-30",
+        "dateModified": "2026-12-30",
         "isPartOf": {
           "@type": "WebSite",
           "@id": "https://myesatherapist.com/#website",
