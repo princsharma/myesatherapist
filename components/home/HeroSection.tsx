@@ -7,7 +7,6 @@ import { HomeHeroAction } from "@/components/home/HomeHeroAction";
 const statsData = [
   { value: "6,500+", label: "Clients Supported" },
   { value: "7+", label: "Years Serving" },
-  { value: "4.8", label: "Verified Reviews" },
   { value: "100%", label: "Money-Back Guarantee" },
 ];
 
