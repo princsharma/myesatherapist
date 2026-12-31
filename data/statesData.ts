@@ -171,6 +171,7 @@ export interface StateData {
   citiesSubtitle?: string;
   cities: Array<{ name: string; description?: string; icon: string }>;
   faqTitle?: string;
+  faqSubtitle?: string;
   faqs?: Array<{ q: string; a: string }>;
   ctaTitle?: string;
   ctaSubtitle?: string;
@@ -502,6 +503,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "This section addresses common questions about emotional support animals, housing considerations, and the evaluation process in Alabama.",
     faqs: [
       {
         q: "What questions are asked during an ESA evaluation in Alabama?",
@@ -894,6 +896,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "This section addresses common questions about emotional support animals, housing considerations, and the evaluation process in Alaska.",
     faqs: [
       {
         q: "Can I take my ESA on an airline in Alaska?",
@@ -1347,6 +1350,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "We’ve answered some common questions for you in this section.",
     faqs: [
       {
         q: "What happens to my ESA rights when I move to Arizona?",
@@ -1753,6 +1757,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Explore common questions about emotional support animals, documentation requirements, and housing-related protections in Arkansas.",
     faqs: [
       {
         q: "What is HB 1420 law in Arkansas?",
@@ -2133,6 +2138,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Find clear answers to common questions about emotional support animal evaluations, ESA documentation, and California housing laws.",
     faqs: [
       {
         q: "What is the cost of an ESA letter in California?",
@@ -2621,6 +2627,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Find quick, clear answers to the most common questions people have about Emotional Support Animals (ESAs), ESA evaluations, and housing rights in Colorado.",
     faqs: [
       {
         q: "What’s the price for getting ESA documentation here in Colorado?",
@@ -3024,6 +3031,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "This section addresses common questions about emotional support animals, housing considerations, and the evaluation process in Connecticut.",
     faqs: [
       {
         q: "What is an ESA letter in Connecticut?",
@@ -3429,6 +3437,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Find clear and reliable information addressing your questions about obtaining an emotional support animal letter in Delaware.",
     faqs: [
       {
         q: "Does an ESA letter need to be renewed every year in Delaware?",
@@ -3855,6 +3864,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Get answers to the most common questions about Emotional Support Animals (ESAs), ESA evaluations, and housing considerations for Florida residents.",
     faqs: [
       {
         q: "Are online ESA letters valid in Florida?",
@@ -4327,6 +4337,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "This section addresses common questions about emotional support animals, housing considerations, and the ESA evaluation process in Georgia.",
     faqs: [
       {
         q: "Who qualifies for an ESA letter in Georgia?",
@@ -4716,6 +4727,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Understand everything that revolves around emotional support animals in Hawaii!",
     faqs: [
       {
         q: "Can landlords in Hawaii verify my ESA letter directly with the therapist?",
@@ -5106,6 +5118,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Get clear and dependable answers to common questions about emotional support animals in Idaho by reviewing the frequently asked questions provided below.",
     faqs: [
       {
         q: "Can an ESA letter in Idaho have an expiration date?",
@@ -5497,6 +5510,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "This section addresses common questions about emotional support animals, housing considerations, and the evaluation process in Illinois.",
     faqs: [
       {
         q: "Does Illinois recognize emotional support animals (ESAs)?",
@@ -5884,6 +5898,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Get clear, straightforward answers to your questions about securing an emotional support animal letter in Indiana.",
     faqs: [
       {
         q: "Can a landlord deny an ESA in Indiana?",
@@ -6273,6 +6288,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Find clear and reliable answers to your questions about obtaining an emotional support animal letter in Iowa by exploring the frequently asked questions provided below.",
     faqs: [
       {
         q: "Can I use my ESA letter in an Iowa workplace?",
@@ -6662,6 +6678,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Get an idea of everything related to emotional support animals in Kansas!",
     faqs: [
       {
         q: "Are online ESA evaluations valid for Kansas residents?",
@@ -7051,6 +7068,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Clear all your queries by looking at the most-asked questions about an emotional support animal letter Kentucky.",
     faqs: [
       {
         q: "Are online ESA evaluations valid in Kentucky?",
@@ -7440,6 +7458,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Get answers to all your concerns and queries regarding an emotional support animal letter in Louisiana by having a look at the most frequently asked questions below!",
     faqs: [
       {
         q: "Can I bring my ESA to work in Louisiana?",
@@ -7829,6 +7848,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Get answers to all your queries regarding getting an emotional support animal letter in Maine by looking at the most asked questions below!",
     faqs: [
       {
         q: "Are online ESA evaluations valid in Maine?",
@@ -8214,6 +8234,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Explore the frequently asked questions below to gain clearer insight into the steps involved, eligibility criteria, and legal guidelines for obtaining an emotional support animal letter in Maryland.",
     faqs: [
       {
         q: "What type of professional can issue an ESA letter in Maryland?",
@@ -8602,6 +8623,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Get answers to the most frequently asked questions about an emotional support animal letter in Massachusetts!",
     faqs: [
       {
         q: "Can a therapy animal also be an ESA in Massachusetts?",
@@ -8990,6 +9012,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "All your queries and concerns regarding an emotional support animal letter in Michigan will be resolved by quickly going through the most frequently asked questions below!",
     faqs: [
       {
         q: "Can a landlord in Michigan contact the clinician who issued my ESA letter?",
@@ -9376,6 +9399,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Review the commonly asked questions below to better understand the process, requirements, and legal considerations for securing an emotional support animal letter in Minnesota.",
     faqs: [
       {
         q: "Do I need an explicit Minnesota-licensed clinician for an ESA letter?",
@@ -9765,6 +9789,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Find clear and reliable answers to your questions about emotional support animals in Mississippi by exploring the frequently asked questions outlined below.",
     faqs: [
       {
         q: "Can a Mississippi landlord contact my therapist directly to verify my ESA letter?",
@@ -10151,6 +10176,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Find answers to frequently asked questions and clear up any confusion about ESA letters in Missouri.",
     faqs: [
       {
         q: "Can I receive an ESA letter in Missouri if my anxiety only occurs during certain seasons?",
@@ -10538,6 +10564,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Quickly explore the most frequently asked questions to clear up your doubts and concerns regarding the emotional support animal letter in Montana.",
     faqs: [
       {
         q: "Does my ESA letter expire in Montana?",
@@ -10932,6 +10959,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Sit and relax while we answer all your queries related to the emotional support animal letter in Nebraska.",
     faqs: [
       {
         q: "Can a landlord in Nebraska call my therapist to verify my ESA letter?",
@@ -11320,6 +11348,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Find answers to common questions about emotional support animals, housing regulations, and the evaluation process in Nevada.",
     faqs: [
       {
         q: "Can I use a Nevada ESA letter for a rental with a no-pet policy?",
@@ -11701,6 +11730,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Find clear, reliable answers to the most common questions about Emotional Support Animals, ESA documentation, and your housing rights when living with an ESA in NY.",
     faqs: [
       {
         q: "How long does an ESA evaluation letter remain valid in New York?",
@@ -12136,6 +12166,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "This section addresses common questions about emotional support animals, housing considerations, and the evaluation process in Texas.",
     faqs: [
       {
         q: "How much does an ESA letter evaluation cost in Texas?",
@@ -12559,6 +12590,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Get answers to all your queries regarding getting an emotional support animal letter in Washington by looking at the most asked questions below!",
     faqs: [
       {
         q: "Can a Washington ESA letter be used for more than one animal?",
@@ -12953,6 +12985,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Have questions about ESA letters in Wisconsin? Sit back and let us explain it all!",
     faqs: [
       {
         q: "Can my ESA be a non-traditional animal in Wisconsin, like a miniature pig or bird?",
@@ -13344,6 +13377,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Get answers to all your queries regarding getting an emotional support animal letter in Wyoming by looking at the most asked questions below!",
     faqs: [
       {
         q: "Do ESA letters in Wyoming expire?",
@@ -13732,6 +13766,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Have doubts? Worry no more! Clear every confusion with the frequently asked questions about ESA letters in New Hampshire.",
     faqs: [
       {
         q: "Can a landlord in New Hampshire ask for a New ESA letter every year?",
@@ -14121,6 +14156,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Get answers to all your queries and concerns related to emotional support animals in New Jersey by quickly going through the below-mentioned most commonly asked questions.",
     faqs: [
       {
         q: "Can my landlord contact the mental health provider who issued my New Jersey ESA letter?",
@@ -14511,6 +14547,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Sit back and relax when we have got you covered regarding getting all your doubts about an emotional support letter in New Mexico.",
     faqs: [
       {
         q: "How long is an ESA letter valid in New Mexico?",
@@ -14899,6 +14936,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Get answers to all your doubts and queries by looking at the most commonly asked questions about an ESA letter in North Carolina.",
     faqs: [
       {
         q: "Can an ESA letter be used for multiple Housing locations in North Carolina?",
@@ -15287,6 +15325,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Learn more about emotional support animal documentation in North Dakota by reading the commonly asked questions below.",
     faqs: [
       {
         q: "Can an ESA letter issued in North Dakota be used after moving to another state?",
@@ -15675,6 +15714,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Get answers to all your queries regarding getting an emotional support animal letter in Ohio by looking at the most asked questions below!",
     faqs: [
       {
         q: "Does my ESA letter need to be renewed every year in Ohio?",
@@ -16062,6 +16102,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Get answers to all your concerns regarding an emotional support animal letter in Oklahoma!",
     faqs: [
       {
         q: "Can my Oklahoma landlord request a New ESA letter every time I renew my lease?",
@@ -16448,6 +16489,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Find clear answers to the most common queries and concerns about emotional support animals and housing policies across Oregon.",
     faqs: [
       {
         q: "Can a landlord in Oregon charge for damage caused by an ESA?",
@@ -16836,6 +16878,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Find answers to your queries for emotional support animals, evaluation, and documentation process.",
     faqs: [
       {
         q: "Does an emotional support animal replace therapy or medication in Pennsylvania ?",
@@ -17227,6 +17270,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Leave all your South Dakota ESA letter doubts on us! Quickly go through the most commonly asked questions below!",
     faqs: [
       {
         q: "Do ESA letters in South Dakota require in-person appointments?",
@@ -17620,6 +17664,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Let us simplify the details of getting an ESA letter in Utah while you focus on what matters most.",
     faqs: [
       {
         q: "Can a Utah landlord verify my ESA letter directly with the provider?",
@@ -18010,6 +18055,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Clear all your queries regarding an emotional support animal letter in South Carolina.",
     faqs: [
       {
         q: "Can a landlord verify an ESA letter in South Carolina?",
@@ -18397,6 +18443,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "This section addresses common questions about emotional support animals, housing considerations, and the evaluation process in Virginia.",
     faqs: [
       {
         q: "Can emotional support animals be allowed in Virginia homeschool settings?",
@@ -18788,6 +18835,7 @@ export const STATES_DATA: Record<string, StateData> = {
       },
     ],
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Get answers to all your queries regarding an emotional support animal letter in West Virginia.",
     faqs: [
       {
         q: "Can a landlord in West Virginia verify my ESA letter?",

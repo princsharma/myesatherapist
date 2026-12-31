@@ -114,6 +114,7 @@ export default function AboutUsPage() {
         <FaqSection
           bg="bg-background"
           title="Frequently Asked Questions"
+          subtitle="Get answers to common questions about our mission, evaluations, and process."
           faqs={ABOUT_FAQS}
         />
 

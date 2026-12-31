@@ -142,6 +142,7 @@ export default function EsaLetterForCatPage() {
         />
         <FaqSection
           title="Frequently Asked Questions"
+          subtitle=""
           faqs={CAT_FAQS}
           image={{
             src: "/blog-images/esa-for-autism/calico-cat-sleeping-on-a-lap.webp",

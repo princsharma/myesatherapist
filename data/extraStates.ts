@@ -393,6 +393,8 @@ export const EXTRA_STATES: Record<string, StateData> = {
       ],
     ]),
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle:
+      "Get answers to all your queries regarding getting an emotional support animal letter in Vermont by looking at the most asked questions below!",
     faqs: [
       {
         q: "Do Vermont Housing providers have the right to verify an ESA letter?",
@@ -681,6 +683,7 @@ export const EXTRA_STATES: Record<string, StateData> = {
       ],
     ]),
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Relax while we walk you through everything you need to know about ESA letters in Tennessee.",
     faqs: [
       {
         q: "Can a landlord in Tennessee ask for a New ESA letter every year?",
@@ -968,6 +971,7 @@ export const EXTRA_STATES: Record<string, StateData> = {
       ],
     ]),
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle: "Get answers to all your queries regarding emotional support animal letters in Rhode Island!",
     faqs: [
       {
         q: "Can a landlord in Rhode Island ask for additional verification of my ESA letter?",
@@ -1246,6 +1250,8 @@ export const EXTRA_STATES: Record<string, StateData> = {
       ],
     ]),
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle:
+      "Find answers to common questions about getting an ESA letter in District of Columbia, including eligibility, evaluation requirements, and housing protections.",
     faqs: [
       {
         q: "How can I get an ESA letter in District of Columbia?",
@@ -1417,6 +1423,8 @@ export const EXTRA_STATES: Record<string, StateData> = {
       ["All Other Municipalities", "Whether you live in Arecibo, Dorado, Humacao, or another municipality, an ESA letter is available through our telehealth platform across Puerto Rico."],
     ]),
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle:
+      "Find answers to common questions about getting an ESA letter in Puerto Rico, including eligibility, evaluation requirements, and housing protections.",
     faqs: [
       {
         q: "How can an emotional support animal benefit my mental health?",
@@ -1584,6 +1592,8 @@ export const EXTRA_STATES: Record<string, StateData> = {
       ["Water Island", "Even on Water Island, ESA evaluations are available through our online telehealth platform."],
     ]),
     faqTitle: "Frequently Asked Questions",
+    faqSubtitle:
+      "Look at the most frequently asked questions about an emotional support animal letter in the Virgin Islands to get your questions answered.",
     faqs: [
       {
         q: "Can I have more than one ESA in my Virgin Islands residence?",

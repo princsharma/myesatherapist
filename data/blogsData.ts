@@ -236,6 +236,7 @@ export interface BlogArticle {
   disclaimerPosition?: "after-quick-answer";
   aboutAuthor?: BlogAboutAuthor;
   faqSectionTitle?: string;
+  faqSectionSubtitle?: string;
   faqSectionId?: string;
   /** Replaces the shared "Your Next Step" sentence when the article supplies its own. */
   nextStepIntro?: string;
@@ -538,6 +539,7 @@ export const BLOG_POSTS: BlogArticle[] = [
         a: "Yes, a tenant can generally use the same valid ESA letter when moving between rental properties. However, each landlord may review the documentation to confirm that it supports the tenant’s accommodation request. A new evaluation may be needed if the tenant’s circumstances or support needs change.",
       },
     ],
+    faqSectionSubtitle: "Find quick answers about verifying an ESA letter, checking provider credentials, spotting fake documentation, and understanding landlord verification rights.",
   },
 
   {
@@ -910,6 +912,7 @@ export const BLOG_POSTS: BlogArticle[] = [
       },
     ],
     faqSectionTitle: "Frequently Asked Questions",
+    faqSectionSubtitle: "Find quick answers about ESA registration, certificates, government registries, and what documentation is actually required for housing.",
     faqSectionId: "frequently-asked-questions-about-esa-registration",
   },
 
@@ -1256,6 +1259,7 @@ export const BLOG_POSTS: BlogArticle[] = [
         a: "The need for emotional support does not automatically end at age 18. Depending on the housing provider or college, updated documentation may be requested, and the individual may need to complete a new evaluation. This is typical if the 18-year-old is wanting to continue having their ESA in their housing. Completing a new evaluation allows the licensed mental health provider to update the assessment and also allows the individual to consent to their own treatment, rather than a parent/guardian providing that consent.",
       },
     ],
+    faqSectionSubtitle: "Find quick answers about ESA eligibility for children, parental consent, who can sign the letter, and school and housing rights.",
   },
 
   {
@@ -1519,6 +1523,7 @@ export const BLOG_POSTS: BlogArticle[] = [
         a: "Federal law does not require annual renewal of an ESA letter. However, many housing providers prefer documentation issued within the past 12 months, so keeping your letter up to date can help avoid delays during the accommodation process.",
       },
     ],
+    faqSectionSubtitle: "Get quick answers about ESA letter samples, required details, valid documentation, and the difference between legitimate letters and certificates.",
   },
 
   {
@@ -1770,6 +1775,7 @@ export const BLOG_POSTS: BlogArticle[] = [
       },
     ],
     faqSectionTitle: "Frequently Asked Questions",
+    faqSectionSubtitle: "Find quick answers about HUD's 2026 updated ESA guidance, changes to housing protections, landlord responsibilities, and what ESA owners should know.",
     faqSectionId: "frequently-asked-questions",
   },
 
@@ -1965,6 +1971,7 @@ export const BLOG_POSTS: BlogArticle[] = [
       },
     ],
     faqSectionTitle: "Frequently Asked Questions",
+    faqSectionSubtitle: "Get quick answers about when landlords can deny an ESA, valid reasons for rejection, tenant housing rights, and what to do if your request is denied.",
     faqSectionId: "faqs",
     bottomCta: {
       title: "Ready to Explore ESA Evaluation?",
@@ -2402,6 +2409,7 @@ export const BLOG_POSTS: BlogArticle[] = [
       },
     ],
     faqSectionTitle: "Frequently Asked Questions",
+    faqSectionSubtitle: "Get quick answers about emotional support animals, their benefits, eligibility requirements, legal rights, and housing protections.",
     faqSectionId: "faqs",
   },
 
@@ -2617,6 +2625,7 @@ export const BLOG_POSTS: BlogArticle[] = [
       "a": "Yes. Co-occurring conditions, such as PTSD and depression, or ADHD and anxiety can both be reflected in a single ESA letter when clinically relevant. ESA letters do not typically disclose the specific diagnosis or condition a person has but rather the symptoms they struggle with and how the ESA assists in symptom management."
     }
   ],
+  "faqSectionSubtitle": "Find quick answers about conditions that may qualify for an ESA, eligibility requirements, professional evaluations, and housing protections.",
 },
 
   {
@@ -2842,6 +2851,7 @@ export const BLOG_POSTS: BlogArticle[] = [
       "a": "There is no fixed expiry date for an ESA letter for anxiety. However, most landlords ask for updated documentation issued within the last 12 months to ensure the most current need for an ESA."
     }
   ],
+  "faqSectionSubtitle": "Find quick answers about ESA eligibility for anxiety, emotional support benefits, evaluation requirements, and housing protections.",
 },
   {
   "id": "8-basic-obedience-commands-every-esa-should-know",
@@ -3037,6 +3047,7 @@ export const BLOG_POSTS: BlogArticle[] = [
       "a": "Yes. A well-trained animal may respond more reliably to commands when you are stressed. Calm, predictable behavior can also make the human-animal bond easier to maintain."
     }
   ],
+  "faqSectionSubtitle": "Learn the 8 essential obedience commands that can help your ESA develop good manners, respond to instructions, and behave calmly in everyday situations.",
 },
 {
   "id": "esa-for-depression",
@@ -3272,6 +3283,7 @@ export const BLOG_POSTS: BlogArticle[] = [
   ],
   "faqSectionId": "frequently-asked-questions",
   "faqSectionTitle": "Frequently Asked Questions",
+  "faqSectionSubtitle": "Find quick answers about ESA eligibility for depression, evaluation requirements, emotional support benefits, and housing protections.",
   schema: esaForDepressionSchema,
   disclaimer: conditionDisclaimer("A major depressive disorder (MDD)", "MDD", "their MDD"),
 },
@@ -3500,6 +3512,7 @@ export const BLOG_POSTS: BlogArticle[] = [
     }
   ],
   faqSectionTitle: "Frequently Asked Questions",
+  faqSectionSubtitle: "Find quick answers about ESA eligibility for PTSD, emotional support benefits, evaluation requirements, and housing protections.",
   faqSectionId: "frequently-asked-questions",
   schema: esaForPtsdSchema,
   disclaimer: ptsdDisclaimer,
@@ -3715,6 +3728,7 @@ export const BLOG_POSTS: BlogArticle[] = [
     ],
     faqSectionId: "frequently-asked-questions",
     faqSectionTitle: "Frequently Asked Questions",
+    faqSectionSubtitle: "Find quick answers about preparing your ESA for rental housing, behavior expectations, moving tips, and responsible pet care.",
     schema: prepareEsaForRentalHousingSchema,
   },
   {
@@ -3912,6 +3926,7 @@ export const BLOG_POSTS: BlogArticle[] = [
       }
     ],
     faqSectionTitle: "Frequently Asked Questions",
+    faqSectionSubtitle: "Explore common misconceptions about ESA training and learn what training an emotional support animal actually needs.",
     faqSectionId: "frequently-asked-questions",
     schema: esaTrainingMythsSchema,
   },

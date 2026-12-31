@@ -144,6 +144,7 @@ export default function EsaRenewalPage() {
         <FaqSection
           id="faq"
           title="Frequently Asked Questions"
+          subtitle="Answers to the most common ESA renewal questions"
           faqs={esaRenewalFaqs}
           bg="bg-background"
         />

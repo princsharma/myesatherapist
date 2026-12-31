@@ -147,6 +147,7 @@ export default function PsdLetterPage() {
         <FaqSection
           bg="bg-white"
           title="Frequently Asked Questions"
+          subtitle="Everything you need to know about psychiatric service dog letters, the consultation process, and what to expect."
           faqs={PSD_FAQS}
         />
 

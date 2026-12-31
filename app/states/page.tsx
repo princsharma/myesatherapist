@@ -98,6 +98,7 @@ export default function StatesDirectoryPage() {
 
         <FaqSection
           title="Frequently Asked Questions"
+          subtitle="Explore ESA letter information by state, including local requirements, housing rights, applicable laws, and the process for getting an ESA letter."
           faqs={STATES_FAQS}
         />
 

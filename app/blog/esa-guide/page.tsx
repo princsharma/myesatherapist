@@ -122,6 +122,7 @@ export default function EsaGuidePage() {
         <FaqSection
           id="faq"
           title="Frequently Asked Questions"
+          subtitle=""
           faqs={esaGuideFaqs}
           bg="bg-background"
         />
